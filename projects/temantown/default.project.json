@@ -1,0 +1,21 @@
+{
+  "name": "TemanTown",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "TemanTown": {
+        "$path": "src/ReplicatedStorage/TemanTown"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "TemanTown": {
+        "$path": "src/ServerScriptService/TemanTown"
+      },
+      "TemanTownServer": {
+        "$path": "src/ServerScriptService/TemanTownServer.server.luau"
+      }
+    }
+  }
+}

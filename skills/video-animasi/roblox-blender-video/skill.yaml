@@ -1,0 +1,5 @@
+name: roblox-blender-video
+title: "Roblox Blender Video — produksi video animasi 3D Roblox di Blender"
+description: "Pipeline produksi video animasi 3D Roblox lewat Blender end to end: konsep & hook, storyboard, shot list, karakter Roblox ke Blender, akting, kamera, lighting EEVEE/Cycles, render per shot, rakit MP4, lip sync, sampai upload Shorts/TikTok/YouTube."
+category: "video-animasi"
+include_in_prompt: false

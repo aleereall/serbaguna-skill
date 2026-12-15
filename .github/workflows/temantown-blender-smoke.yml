@@ -1,0 +1,73 @@
+name: TemanTown — Blender Smoke Test
+
+# Memasang Blender headless di runner Linux dan menjalankan skrip pemeriksa
+# skill roblox-blender-animation dan roblox-blender-video. Dijalankan manual
+# lewat "Run workflow". Tidak merender apa pun: hanya memastikan skrip jalan
+# sampai selesai di Blender yang bersih.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  BLENDER_VERSION: "4.2.23"
+  BLENDER_SERIES: "4.2"
+
+jobs:
+  smoke:
+    name: Blender Headless Smoke Test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pasang library yang dibutuhkan Blender headless
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libxi6 libxrender1 libxkbcommon0 libsm6 libgl1 libxfixes3 \
+            libxxf86vm1 libx11-6 libxext6 libxrandr2 libxcursor1 libxinerama1
+
+      - name: Unduh Blender dan cek checksum resmi
+        run: |
+          base="https://download.blender.org/release/Blender${BLENDER_SERIES}"
+          name="blender-${BLENDER_VERSION}-linux-x64"
+          curl -fsSLO "${base}/${name}.tar.xz"
+          curl -fsSLO "${base}/${name}.sha256"
+          sha256sum -c "${name}.sha256" --ignore-missing
+          tar -xJf "${name}.tar.xz"
+          echo "$PWD/${name}" >> "$GITHUB_PATH"
+
+      - name: Versi Blender dan Python bawaannya
+        run: |
+          blender -b --factory-startup --python-expr \
+            "import bpy, sys; print('BLENDER', bpy.app.version_string); print('PY', sys.version)"
+
+      - name: Jalankan skrip setup scene pada scene kosong
+        run: |
+          blender -b --factory-startup --python skills/video-animasi/roblox-blender-animation/scripts/blender_setup_scene.py
+
+      - name: Jalankan pemeriksa rig pada scene kosong
+        run: |
+          blender -b --factory-startup --python skills/video-animasi/roblox-blender-animation/scripts/blender_validate_rig.py
+
+      - name: Jalankan audit action pada scene kosong
+        run: |
+          blender -b --factory-startup --python skills/video-animasi/roblox-blender-animation/scripts/blender_audit_action.py
+
+      - name: Jalankan preflight video pada scene kosong
+        run: |
+          blender -b --factory-startup --python-exit-code 1 \
+            --python skills/video-animasi/roblox-blender-video/scripts/blender_video_preflight.py
+
+      - name: Jalankan render-shots pada scene tanpa marker (harus berhenti sendiri)
+        run: |
+          blender -b --factory-startup --python-exit-code 1 \
+            --python skills/video-animasi/roblox-blender-video/scripts/blender_render_shots.py
+
+      - name: Jalankan camera-shake pada scene tanpa kamera (harus berhenti sendiri)
+        run: |
+          blender -b --factory-startup --python-exit-code 1 \
+            --python skills/video-animasi/roblox-blender-video/scripts/blender_camera_shake.py

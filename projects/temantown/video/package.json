@@ -1,0 +1,30 @@
+{
+  "name": "teman-video",
+  "version": "1.0.0",
+  "description": "Video Teman_Dilambai (9:16, 10 detik) — Remotion + React Three Fiber, mengikuti skill roblox-blender-video",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render src/index.ts TemanHalo out/Teman_Halo_v01.mp4 --gl=swangle --codec=h264 --crf=18",
+    "render:gpu": "remotion render src/index.ts TemanHalo out/Teman_Halo_v01.mp4 --gl=angle --codec=h264 --crf=18",
+    "still": "remotion still src/index.ts TemanHalo out/frame.png --gl=swangle --frame=30",
+    "lint": "tsc"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.2.0",
+    "@remotion/cli": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "three": "0.178.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.170.0",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  }
+}

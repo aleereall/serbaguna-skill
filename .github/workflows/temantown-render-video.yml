@@ -1,0 +1,72 @@
+name: TemanTown — Render Video (Remotion)
+
+# Render video Remotion (9:16, 10 detik) di runner GitHub — tanpa GPU.
+# Dijalankan manual lewat "Run workflow"; hasilnya diunduh dari halaman run
+# (artifact "teman-halo-mp4").
+
+on:
+  workflow_dispatch:
+    inputs:
+      frame:
+        description: "Render satu still saja (nomor frame global, mis. 30). Kosong = video penuh."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+env:
+  VIDEO_DIR: projects/temantown/video
+
+jobs:
+  render:
+    name: Render Remotion Video
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Pasang library Chrome Headless
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 \
+            libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 \
+            libgbm-dev libcups2 libcairo2 libpango-1.0-0 libatk-bridge2.0-0
+
+      - name: Pasang dependency
+        working-directory: ${{ env.VIDEO_DIR }}
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install
+          fi
+
+      - name: Typecheck
+        working-directory: ${{ env.VIDEO_DIR }}
+        run: npm run lint
+
+      - name: Render
+        working-directory: ${{ env.VIDEO_DIR }}
+        run: |
+          mkdir -p out
+          if [ -n "${{ inputs.frame }}" ]; then
+            npx remotion still src/index.ts TemanHalo "out/frame_${{ inputs.frame }}.png" \
+              --gl=swangle --frame="${{ inputs.frame }}"
+          else
+            npx remotion render src/index.ts TemanHalo out/Teman_Halo_v01.mp4 \
+              --gl=swangle --codec=h264 --crf=18
+          fi
+
+      - name: Unggah hasil
+        uses: actions/upload-artifact@v4
+        with:
+          name: teman-halo-mp4
+          path: projects/temantown/video/out/
+          if-no-files-found: error
+          retention-days: 30
