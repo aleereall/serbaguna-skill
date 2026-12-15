@@ -358,7 +358,6 @@ function main() {
       "<!-- BADGES:START -->",
       `![Total Skills](https://img.shields.io/badge/skills-${totalSkills}-blue?style=flat-square)`,
       `![Kategori](https://img.shields.io/badge/kategori-${catalog.length}-informational?style=flat-square)`,
-      "![Projects](https://img.shields.io/badge/projects-1-purple?style=flat-square)",
       "![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)",
       "<!-- BADGES:END -->",
     ].join("\n");

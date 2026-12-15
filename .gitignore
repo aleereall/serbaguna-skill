@@ -11,25 +11,3 @@ __pycache__/
 venv/
 node_modules/
 *.log
-
-# Roblox / Rojo (projects/temantown)
-*.rbxl
-*.rbxlx
-*.rbxm
-*.rbxmx
-*.rbxl.lock
-*.rbxlx.lock
-projects/temantown/build/
-
-# Aset biner & render besar (projects/temantown)
-projects/temantown/assets/**/*.blend
-projects/temantown/assets/**/*.blend1
-projects/temantown/assets/**/*.rbxanim
-projects/temantown/assets/**/render/
-projects/temantown/assets/**/out/
-projects/temantown/assets/**/*.mp4
-projects/temantown/assets/**/*.mov
-
-# Remotion video output
-projects/temantown/video/node_modules/
-projects/temantown/video/out/

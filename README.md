@@ -3,11 +3,10 @@
 <!-- BADGES:START -->
 ![Total Skills](https://img.shields.io/badge/skills-224-blue?style=flat-square)
 ![Kategori](https://img.shields.io/badge/kategori-10-informational?style=flat-square)
-![Projects](https://img.shields.io/badge/projects-1-purple?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 <!-- BADGES:END -->
 
-Koleksi terkurasi berisi **custom skills, workflow, playbook, dan project referensi** serbaguna untuk AI agent — mencakup produksi video & animasi 3D, software engineering, produktivitas, desain, game dev, audio, hingga keamanan.
+Koleksi terkurasi berisi **custom skills, workflow, dan playbook** serbaguna untuk AI agent — mencakup produksi video & animasi 3D, software engineering, produktivitas, desain, game dev, audio, hingga keamanan.
 
 ## Struktur Repo
 
@@ -24,11 +23,10 @@ serbaguna-skill/
 │   ├── keamanan/
 │   ├── penulisan-konten/
 │   └── lainnya/
-├── projects/               # Contoh project & template siap pakai
-│   └── temantown/          # NPC town Roblox (R15) + pipeline Blender & Remotion
 ├── scripts/
 │   └── build-catalog.mjs   # Generator & validator otomatis katalog skill
-├── .github/workflows/      # CI validasi skill + workflow render/smoke TemanTown
+├── .github/workflows/
+│   └── validate-skills.yml # CI validasi skill & sinkronisasi katalog
 └── CATALOG.md              # Indeks lengkap semua skill (searchable)
 ```
 
@@ -49,12 +47,6 @@ serbaguna-skill/
 | [Lainnya](skills/lainnya/) | 5 | Utilitas dan eksperimen lintas kategori |
 | **Total** | **224** | [Lihat katalog lengkap semua skill →](CATALOG.md) |
 <!-- CATALOG:END -->
-
-## Project Referensi
-
-| Project | Deskripsi | Lokasi |
-|---|---|---|
-| **TemanTown** | NPC town Roblox (R15) lengkap dengan modul Luau/Rojo, resep animasi Blender → Studio, dan project video Remotion 9:16 tanpa GPU | [`projects/temantown/`](projects/temantown/) |
 
 ## Cara Pakai
 
@@ -86,18 +78,16 @@ Untuk memvalidasi struktur dan memastikan tidak ada file sampah atau secret yang
 node scripts/build-catalog.mjs --check
 ```
 
-## GitHub Actions Workflows
+## GitHub Actions Workflow
 
 | Workflow | Trigger | Fungsi |
 |---|---|---|
-| [`validate-skills.yml`](.github/workflows/validate-skills.yml) | Otomatis saat `push` / `pull_request` | Memvalidasi kelengkapan `SKILL.md` + `skill.yaml`, cek secret/file sampah, dan memastikan katalog sinkron |
-| [`temantown-blender-smoke.yml`](.github/workflows/temantown-blender-smoke.yml) | Manual (`workflow_dispatch`) | Smoke test headless Blender untuk skrip skill `roblox-blender-animation` & `roblox-blender-video` |
-| [`temantown-render-video.yml`](.github/workflows/temantown-render-video.yml) | Manual (`workflow_dispatch`) | Render video Remotion 9:16 `projects/temantown/video/` di runner Linux tanpa GPU |
+| [`validate-skills.yml`](.github/workflows/validate-skills.yml) | Otomatis saat `push` / `pull_request` | Memvalidasi kelengkapan `SKILL.md` + `skill.yaml`, cek file sampah/secret, dan memastikan katalog selalu sinkron |
 
 ## Catatan
 
 - Tiap `SKILL.md` mencantumkan sumber aslinya (repo GitHub / dokumentasi / referensi). Tool pihak ketiga tetap mengikuti lisensinya masing-masing.
-- Jangan menaruh secret (API key, token, private key) di dalam file skill atau project.
+- Jangan menaruh secret (API key, token, private key) di dalam file skill.
 
 ## Lisensi
 
