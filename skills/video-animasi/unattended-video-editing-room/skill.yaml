@@ -1,0 +1,5 @@
+name: unattended-video-editing-room
+title: Unattended Local Video Editing Room (VAD, WhisperX, OTIO & NLE MCP)
+description: Pipeline post-production lokal otomatis untuk potong jeda sunyi, caption per kata, deteksi scene, inspeksi frame visual, dan ekspor lewat OTIO/NLE MCP/FFmpeg.
+category: Video & Animasi
+include_in_prompt: false

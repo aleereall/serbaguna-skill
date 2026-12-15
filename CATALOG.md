@@ -1,24 +1,24 @@
 # Katalog Lengkap — Serbaguna Skill
 
-Total **224 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/build-catalog.mjs`).
+Total **231 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/build-catalog.mjs`).
 
 ## Daftar Isi
 
-- [Video & Animasi](#video-animasi) (96 skill) — Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
+- [Video & Animasi](#video-animasi) (99 skill) — Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 - [Pengembangan Software](#pengembangan-software) (48 skill) — Coding workflow, arsitektur, testing, tooling, dan automasi
 - [Produktivitas](#produktivitas) (27 skill) — Riset, catatan, dokumentasi, dan alur kerja harian
 - [Desain Grafis](#desain-grafis) (19 skill) — UI/UX, aset visual, ilustrasi, dan sistem desain
 - [Bisnis & Pemasaran](#bisnis-pemasaran) (7 skill) — Strategi produk, riset pasar, dan growth
 - [Musik & Audio](#musik-audio) (7 skill) — Produksi audio, musik, dan pemrosesan suara
 - [Game Dev](#game-dev) (5 skill) — Pengembangan game, pipeline aset, dan tooling
-- [Keamanan](#keamanan) (5 skill) — Audit keamanan, hardening, dan praktik aman
+- [Keamanan](#keamanan) (9 skill) — Audit keamanan, hardening, dan praktik aman
 - [Penulisan & Konten](#penulisan-konten) (5 skill) — Copywriting, skrip, dan alur konten
 - [Lainnya](#lainnya) (5 skill) — Utilitas dan eksperimen lintas kategori
 
 ---
 
 <a id="video-animasi"></a>
-## Video & Animasi (96)
+## Video & Animasi (99)
 
 > Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 
@@ -37,6 +37,7 @@ Total **224 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`blender-skills`](skills/video-animasi/blender-skills/) | 28 tested Blender 5.3 agent skills: modeling, UVs, PBR, baking, rigging, animation, export (Roblox/Unity/Unreal/Godot), rendering and QA. Guide only on this VM (needs Blender… |
 | [`camera-shakify`](skills/video-animasi/camera-shakify/) | Add-on Blender untuk camera shake dari data motion-capture asli. Kode GPL-3.0, data shake CC0. v0.5.1 perbaiki bug API Blender 5.0. Panduan saja, pakai di laptop. |
 | [`cinetic`](skills/video-animasi/cinetic/) | Agent skill that directs cinematic launch films and update videos in Remotion or HyperFrames, with copy checks, music-led sound, and strict QA gates. |
+| [`code-first-launch-film-stack`](skills/video-animasi/code-first-launch-film-stack/) | Workflow end-to-end membuat video launch komersial berbasis kode (Remotion, HyperFrames, Motionsites-AI, Three.js, anti-slop polish gates, dan FFmpeg). |
 | [`color-grade-ai`](skills/video-animasi/color-grade-ai/) | Skill Claude Code: analisis frame dengan color science klasik, tulis koreksi sebagai LUT .cube untuk Resolve/Premiere/ffmpeg. MIT. Python + Ruby + ffmpeg, jalan di VM. Repo k… |
 | [`comfyui`](skills/video-animasi/comfyui/) | Generate images, video, and audio via diffusion workflows. |
 | [`d3`](skills/video-animasi/d3/) | D3.js v7: visualisasi data kustom (scale, shape, force graph, axis) untuk grafik bergerak di Shorts edukasi; ISC; SVG-native; pakai sebagai fungsi murni dari t, jangan d3.tra… |
@@ -56,6 +57,7 @@ Total **224 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`leomoon-lightstudio`](skills/video-animasi/leomoon-lightstudio/) | Sistem lighting studio Blender: light profile, per-lampu, light linking, export EXR HDRI. GPL-3.0, gratis penuh (Blender Market hanya donasi), dites di Blender 5.1.1. Panduan… |
 | [`librosa`](skills/video-animasi/librosa/) | Analisis audio Python (tempo/beat/onset) untuk menghasilkan beats.json; CPU-only, hanya untuk video bermusik — dites jalan di VM ini via venv. |
 | [`livelinkface-arkit-receiver`](skills/video-animasi/livelinkface-arkit-receiver/) | Blender add-on: streams 52 ARKit blendshapes from iPhone Live Link Face to shape keys in real time. Guide only on this VM (needs iPhone TrueDepth + Blender 4.5/5.1 on laptop). |
+| [`local-ai-video-dubbing-clipping`](skills/video-animasi/local-ai-video-dubbing-clipping/) | Pipeline lokal penuh untuk voice cloning, pembersihan audio, lip-sync, terjemahan video otomatis, dan pemotongan video panjang jadi Shorts/Reels. |
 | [`lottie`](skills/video-animasi/lottie/) | Render animasi After Effects/Bodymovin JSON di web (SVG/Canvas); player runtime, bukan encoder MP4 — opsional untuk Shorts. |
 | [`ltx-video`](skills/video-animasi/ltx-video/) | Model AI video DiT Lightricks v0.9.x (LEGACY, diganti LTX-2/2.5): text-to-video, image-to-video, video hingga 60 detik. Panduan saja — tidak jalan di VM; model 2B distilled j… |
 | [`lygia`](skills/video-animasi/lygia/) | LYGIA shader library: granular reusable functions in GLSL, HLSL, Metal, WGSL, WESL and CUDA. Guide only on this VM (shaders need a GPU to execute). Note: Prosperity License —… |
@@ -110,6 +112,7 @@ Total **224 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`triposr`](skills/video-animasi/triposr/) | Ubah satu gambar menjadi model 3D dengan cepat memakai TripoSR (VAST-AI). Panduan saja — butuh GPU 6 GB lokal, atau coba HF Space dulu. |
 | [`tweakpane`](skills/video-animasi/tweakpane/) | Compact GUI for fine-tuning scene parameters live in the browser preview; remove before final render. |
 | [`ucupaint`](skills/video-animasi/ucupaint/) | Add-on Blender untuk texture layers, baking, decal, UDIM, dan VDM. GPL-3.0, 2.357 stars, aktif (Nov 2026) dengan perbaikan eksplisit Blender 5.3. Panduan saja, pakai di lapto… |
+| [`unattended-video-editing-room`](skills/video-animasi/unattended-video-editing-room/) | Pipeline post-production lokal otomatis untuk potong jeda sunyi, caption per kata, deteksi scene, inspeksi frame visual, dan ekspor lewat OTIO/NLE MCP/FFmpeg. |
 | [`unirig`](skills/video-animasi/unirig/) | Auto-rigging karakter 3D (skeleton + skinning weights) dengan model UniRig (VAST-AI). Panduan saja — butuh GPU CUDA ≥8 GB VRAM. |
 | [`uvgami`](skills/video-animasi/uvgami/) | Add-on Blender untuk auto UV unwrap (OptCuts, xatlas, PartUV). GPL-3.0, CI diuji di Blender 5.3. Peringatan: PartUV tidak boleh dipakai komersial (lisensi NVIDIA). Panduan sa… |
 | [`vid2anim`](skills/video-animasi/vid2anim/) | Open-source video-to-3D-animation: MediaPipe/DWPose/GVHMR pose estimation retargeted to Mixamo/VRM/Rigify rigs, Blender add-on + CLI. Guide only on this VM (needs Python 3.10… |
@@ -283,15 +286,19 @@ Total **224 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`unity-mcp`](skills/game-dev/unity-mcp/) | Hubungkan coding agent ke Unity lewat MCP: edit scene, script, dan proyek. Panduan saja — laptop + Unity, pin commit/tag (default beta). |
 
 <a id="keamanan"></a>
-## Keamanan (5)
+## Keamanan (9)
 
 > Audit keamanan, hardening, dan praktik aman
 
 | Skill | Deskripsi |
 |---|---|
+| [`agentic-bug-hunter-workflow`](skills/keamanan/agentic-bug-hunter-workflow/) | Metodologi bug bounty 5 fase ketat (Scope Lock, Recon, Targeted Hunt, Validation, CVSS/PoC Report) untuk riset keamanan yang sah/authorized. |
 | [`amass`](skills/keamanan/amass/) | Petakan subdomain dan infrastruktur sebuah domain (mode pasif dulu) untuk recon bug bounty in-scope. |
+| [`anti-slop-security-triage`](skills/keamanan/anti-slop-security-triage/) | Skill verifikasi berlapis untuk menyaring false positive scanner AI, memvalidasi root cause di kode, dan memastikan hanya temuan terverifikasi yang dilaporkan. |
 | [`bug-bounty-environment-setup`](skills/keamanan/bug-bounty-environment-setup/) | Set up a full Web3 & recon bug bounty research environment. |
 | [`bug-bounty-latest`](skills/keamanan/bug-bounty-latest/) | Use when hunting bugs or learning attack vectors. |
+| [`pr-appsec-verification-loop`](skills/keamanan/pr-appsec-verification-loop/) | Alur audit keamanan otomatis di setiap Pull Request (SAST, secret scan, dependency/IaC, API fuzzing, dan laporan untested surface sebelum merge). |
+| [`sandboxed-multi-agent-security-assessment`](skills/keamanan/sandboxed-multi-agent-security-assessment/) | Arsitektur asesmen keamanan multi-agent terisolasi (Planner + Worker sandbox, shared knowledge graph, dan checklist domain terstruktur untuk pengujian authorized). |
 | [`spiderfoot`](skills/keamanan/spiderfoot/) | Kumpulkan data OSINT otomatis dari banyak sumber; panduan saja (v4.0 dari 2022); modul aktif hanya in-scope. |
 | [`webcheck`](skills/keamanan/webcheck/) | Cek DNS, SSL, hosting, dan header keamanan sebuah website lewat layanan hosted, untuk recon awal. |
 

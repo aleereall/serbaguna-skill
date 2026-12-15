@@ -1,0 +1,5 @@
+name: local-ai-video-dubbing-clipping
+title: Local AI Video Dubbing, Lip-Sync & Long-to-Short Clipping
+description: Pipeline lokal penuh untuk voice cloning, pembersihan audio, lip-sync, terjemahan video otomatis, dan pemotongan video panjang jadi Shorts/Reels.
+category: Video & Animasi
+include_in_prompt: false

@@ -2,7 +2,7 @@
 
 > Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 
-Total skill di kategori ini: **96**.
+Total skill di kategori ini: **99**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -19,6 +19,7 @@ Total skill di kategori ini: **96**.
 | [`blender-skills`](blender-skills/) | 28 tested Blender 5.3 agent skills: modeling, UVs, PBR, baking, rigging, animation, export (Roblox/Unity/Unreal/Godot), rendering and QA. Guide only on this VM (needs Blender… |
 | [`camera-shakify`](camera-shakify/) | Add-on Blender untuk camera shake dari data motion-capture asli. Kode GPL-3.0, data shake CC0. v0.5.1 perbaiki bug API Blender 5.0. Panduan saja, pakai di laptop. |
 | [`cinetic`](cinetic/) | Agent skill that directs cinematic launch films and update videos in Remotion or HyperFrames, with copy checks, music-led sound, and strict QA gates. |
+| [`code-first-launch-film-stack`](code-first-launch-film-stack/) | Workflow end-to-end membuat video launch komersial berbasis kode (Remotion, HyperFrames, Motionsites-AI, Three.js, anti-slop polish gates, dan FFmpeg). |
 | [`color-grade-ai`](color-grade-ai/) | Skill Claude Code: analisis frame dengan color science klasik, tulis koreksi sebagai LUT .cube untuk Resolve/Premiere/ffmpeg. MIT. Python + Ruby + ffmpeg, jalan di VM. Repo k… |
 | [`comfyui`](comfyui/) | Generate images, video, and audio via diffusion workflows. |
 | [`d3`](d3/) | D3.js v7: visualisasi data kustom (scale, shape, force graph, axis) untuk grafik bergerak di Shorts edukasi; ISC; SVG-native; pakai sebagai fungsi murni dari t, jangan d3.tra… |
@@ -38,6 +39,7 @@ Total skill di kategori ini: **96**.
 | [`leomoon-lightstudio`](leomoon-lightstudio/) | Sistem lighting studio Blender: light profile, per-lampu, light linking, export EXR HDRI. GPL-3.0, gratis penuh (Blender Market hanya donasi), dites di Blender 5.1.1. Panduan… |
 | [`librosa`](librosa/) | Analisis audio Python (tempo/beat/onset) untuk menghasilkan beats.json; CPU-only, hanya untuk video bermusik — dites jalan di VM ini via venv. |
 | [`livelinkface-arkit-receiver`](livelinkface-arkit-receiver/) | Blender add-on: streams 52 ARKit blendshapes from iPhone Live Link Face to shape keys in real time. Guide only on this VM (needs iPhone TrueDepth + Blender 4.5/5.1 on laptop). |
+| [`local-ai-video-dubbing-clipping`](local-ai-video-dubbing-clipping/) | Pipeline lokal penuh untuk voice cloning, pembersihan audio, lip-sync, terjemahan video otomatis, dan pemotongan video panjang jadi Shorts/Reels. |
 | [`lottie`](lottie/) | Render animasi After Effects/Bodymovin JSON di web (SVG/Canvas); player runtime, bukan encoder MP4 — opsional untuk Shorts. |
 | [`ltx-video`](ltx-video/) | Model AI video DiT Lightricks v0.9.x (LEGACY, diganti LTX-2/2.5): text-to-video, image-to-video, video hingga 60 detik. Panduan saja — tidak jalan di VM; model 2B distilled j… |
 | [`lygia`](lygia/) | LYGIA shader library: granular reusable functions in GLSL, HLSL, Metal, WGSL, WESL and CUDA. Guide only on this VM (shaders need a GPU to execute). Note: Prosperity License —… |
@@ -92,6 +94,7 @@ Total skill di kategori ini: **96**.
 | [`triposr`](triposr/) | Ubah satu gambar menjadi model 3D dengan cepat memakai TripoSR (VAST-AI). Panduan saja — butuh GPU 6 GB lokal, atau coba HF Space dulu. |
 | [`tweakpane`](tweakpane/) | Compact GUI for fine-tuning scene parameters live in the browser preview; remove before final render. |
 | [`ucupaint`](ucupaint/) | Add-on Blender untuk texture layers, baking, decal, UDIM, dan VDM. GPL-3.0, 2.357 stars, aktif (Nov 2026) dengan perbaikan eksplisit Blender 5.3. Panduan saja, pakai di lapto… |
+| [`unattended-video-editing-room`](unattended-video-editing-room/) | Pipeline post-production lokal otomatis untuk potong jeda sunyi, caption per kata, deteksi scene, inspeksi frame visual, dan ekspor lewat OTIO/NLE MCP/FFmpeg. |
 | [`unirig`](unirig/) | Auto-rigging karakter 3D (skeleton + skinning weights) dengan model UniRig (VAST-AI). Panduan saja — butuh GPU CUDA ≥8 GB VRAM. |
 | [`uvgami`](uvgami/) | Add-on Blender untuk auto UV unwrap (OptCuts, xatlas, PartUV). GPL-3.0, CI diuji di Blender 5.3. Peringatan: PartUV tidak boleh dipakai komersial (lisensi NVIDIA). Panduan sa… |
 | [`vid2anim`](vid2anim/) | Open-source video-to-3D-animation: MediaPipe/DWPose/GVHMR pose estimation retargeted to Mixamo/VRM/Rigify rigs, Blender add-on + CLI. Guide only on this VM (needs Python 3.10… |

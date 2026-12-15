@@ -1,0 +1,5 @@
+name: sandboxed-multi-agent-security-assessment
+title: Sandboxed Multi-Agent Security Assessment & Domain Checklists
+description: Arsitektur asesmen keamanan multi-agent terisolasi (Planner + Worker sandbox, shared knowledge graph, dan checklist domain terstruktur untuk pengujian authorized).
+category: Keamanan
+include_in_prompt: false

@@ -1,7 +1,7 @@
 # Serbaguna Skill
 
 <!-- BADGES:START -->
-![Total Skills](https://img.shields.io/badge/skills-224-blue?style=flat-square)
+![Total Skills](https://img.shields.io/badge/skills-231-blue?style=flat-square)
 ![Kategori](https://img.shields.io/badge/kategori-10-informational?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 <!-- BADGES:END -->
@@ -23,6 +23,8 @@ serbaguna-skill/
 │   ├── keamanan/
 │   ├── penulisan-konten/
 │   └── lainnya/
+├── workflows/              # Workflow end-to-end terstruktur per kategori (video & keamanan)
+├── reports/                # Digest riset tren skill & workflow berkala dari X
 ├── scripts/
 │   └── build-catalog.mjs   # Generator & validator otomatis katalog skill
 ├── .github/workflows/
@@ -35,17 +37,17 @@ serbaguna-skill/
 <!-- CATALOG:START -->
 | Kategori | Jumlah | Cakupan |
 |---|---:|---|
-| [Video & Animasi](skills/video-animasi/) | 96 | Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video |
+| [Video & Animasi](skills/video-animasi/) | 99 | Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video |
 | [Pengembangan Software](skills/pengembangan-software/) | 48 | Coding workflow, arsitektur, testing, tooling, dan automasi |
 | [Produktivitas](skills/produktivitas/) | 27 | Riset, catatan, dokumentasi, dan alur kerja harian |
 | [Desain Grafis](skills/desain-grafis/) | 19 | UI/UX, aset visual, ilustrasi, dan sistem desain |
 | [Bisnis & Pemasaran](skills/bisnis-pemasaran/) | 7 | Strategi produk, riset pasar, dan growth |
 | [Musik & Audio](skills/musik-audio/) | 7 | Produksi audio, musik, dan pemrosesan suara |
 | [Game Dev](skills/game-dev/) | 5 | Pengembangan game, pipeline aset, dan tooling |
-| [Keamanan](skills/keamanan/) | 5 | Audit keamanan, hardening, dan praktik aman |
+| [Keamanan](skills/keamanan/) | 9 | Audit keamanan, hardening, dan praktik aman |
 | [Penulisan & Konten](skills/penulisan-konten/) | 5 | Copywriting, skrip, dan alur konten |
 | [Lainnya](skills/lainnya/) | 5 | Utilitas dan eksperimen lintas kategori |
-| **Total** | **224** | [Lihat katalog lengkap semua skill →](CATALOG.md) |
+| **Total** | **231** | [Lihat katalog lengkap semua skill →](CATALOG.md) |
 <!-- CATALOG:END -->
 
 ## Cara Pakai

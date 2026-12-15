@@ -1,0 +1,5 @@
+name: pr-appsec-verification-loop
+title: White-Hat PR AppSec & Sandbox Verification Loop
+description: Alur audit keamanan otomatis di setiap Pull Request (SAST, secret scan, dependency/IaC, API fuzzing, dan laporan untested surface sebelum merge).
+category: Keamanan
+include_in_prompt: false

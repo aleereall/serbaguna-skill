@@ -1,0 +1,5 @@
+name: anti-slop-security-triage
+title: Anti-Slop Security Audit & False-Positive Triage
+description: Skill verifikasi berlapis untuk menyaring false positive scanner AI, memvalidasi root cause di kode, dan memastikan hanya temuan terverifikasi yang dilaporkan.
+category: Keamanan
+include_in_prompt: false
