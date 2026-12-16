@@ -1,24 +1,24 @@
 # Katalog Lengkap — Serbaguna Skill
 
-Total **231 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/build-catalog.mjs`).
+Total **236 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/build-catalog.mjs`).
 
 ## Daftar Isi
 
-- [Video & Animasi](#video-animasi) (99 skill) — Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
+- [Video & Animasi](#video-animasi) (100 skill) — Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 - [Pengembangan Software](#pengembangan-software) (48 skill) — Coding workflow, arsitektur, testing, tooling, dan automasi
 - [Produktivitas](#produktivitas) (27 skill) — Riset, catatan, dokumentasi, dan alur kerja harian
 - [Desain Grafis](#desain-grafis) (19 skill) — UI/UX, aset visual, ilustrasi, dan sistem desain
-- [Bisnis & Pemasaran](#bisnis-pemasaran) (7 skill) — Strategi produk, riset pasar, dan growth
+- [Bisnis & Pemasaran](#bisnis-pemasaran) (9 skill) — Strategi produk, riset pasar, dan growth
 - [Musik & Audio](#musik-audio) (7 skill) — Produksi audio, musik, dan pemrosesan suara
 - [Game Dev](#game-dev) (5 skill) — Pengembangan game, pipeline aset, dan tooling
 - [Keamanan](#keamanan) (9 skill) — Audit keamanan, hardening, dan praktik aman
-- [Penulisan & Konten](#penulisan-konten) (5 skill) — Copywriting, skrip, dan alur konten
+- [Penulisan & Konten](#penulisan-konten) (7 skill) — Copywriting, skrip, dan alur konten
 - [Lainnya](#lainnya) (5 skill) — Utilitas dan eksperimen lintas kategori
 
 ---
 
 <a id="video-animasi"></a>
-## Video & Animasi (99)
+## Video & Animasi (100)
 
 > Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 
@@ -29,6 +29,7 @@ Total **231 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`anatomy-reveal`](skills/video-animasi/anatomy-reveal/) | Bangun objek fisik jadi figur anatomi isometrik + film reveal MP4 (9:16/16:9, 10 detik). Panduan saja — butuh Node 20+, Chrome, ffmpeg, ImageMagick 7 di laptop. |
 | [`anime-js`](skills/video-animasi/anime-js/) | Anime.js v4: animasi CSS/SVG/DOM/objek JS dengan tween, timeline, dan stagger; MIT; alternatif ringan GSAP di halaman HyperFrames, di-drive per frame via seek. |
 | [`ascii-video`](skills/video-animasi/ascii-video/) | ASCII video: convert video/audio to colored ASCII MP4/GIF. |
+| [`autoclip-shorts-factory`](skills/video-animasi/autoclip-shorts-factory/) | Pipeline cepat memotong video YouTube panjang jadi klip vertikal 9:16 otomatis (AutoClip MCP, MakeMyClip, EditorVideo MCP, dan generator Shorts) siap upload ke YT/IG/TikTok/F… |
 | [`babylon-js`](skills/video-animasi/babylon-js/) | Babylon.js 3D game/rendering engine for the web (WebGL2/WebGPU, physics, audio, GUI, XR). Alternative to three.js, batteries included. Guide only on this VM (needs WebGL/GPU). |
 | [`blender`](skills/video-animasi/blender/) | Blender itu sendiri: modeling, rigging, animasi karakter, simulasi, render Cycles/EEVEE, ekspor GLB. Panduan saja — butuh Blender di laptop, tidak terinstall di VM ini. |
 | [`blender-mcp`](skills/video-animasi/blender-mcp/) | Hubungkan coding agent ke Blender lewat MCP: buat/edit scene, objek, material, dan render dari agent. Panduan saja — butuh Blender 3.0+ di laptop. |
@@ -243,12 +244,14 @@ Total **231 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`upscayl`](skills/desain-grafis/upscayl/) | Panduan aplikasi desktop upscale gambar AI; wajib GPU Vulkan, tidak jalan di VM ini. |
 
 <a id="bisnis-pemasaran"></a>
-## Bisnis & Pemasaran (7)
+## Bisnis & Pemasaran (9)
 
 > Strategi produk, riset pasar, dan growth
 
 | Skill | Deskripsi |
 |---|---|
+| [`creator-outlier-research`](skills/bisnis-pemasaran/creator-outlier-research/) | Riset sistematis konten outlier berkinerja tinggi, pola format viral, dan mining kolom komentar lintas YouTube, TikTok, Instagram, Facebook, dan Reddit. |
+| [`multi-platform-creator-distribution`](skills/bisnis-pemasaran/multi-platform-creator-distribution/) | Sistem distribusi 1 topik pilar menjadi 1 video YouTube panjang + 12-14 klip pendek lintas YT Shorts, TikTok, IG Reels, dan FB Reels lewat API resmi atau Mixpost. |
 | [`openmagpie`](skills/bisnis-pemasaran/openmagpie/) | Social listening lintas platform (self-host, butuh Docker + LLM); proyek sangat muda; panduan saja. |
 | [`praw`](skills/bisnis-pemasaran/praw/) | Baca post dan komentar Reddit lewat API resmi (OAuth) untuk riset non-komersial. |
 | [`trendradar`](skills/bisnis-pemasaran/trendradar/) | Pantau trending dan RSS dengan notifikasi Telegram; fokus platform China; panduan saja di VM ini. |
@@ -303,7 +306,7 @@ Total **231 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`webcheck`](skills/keamanan/webcheck/) | Cek DNS, SSL, hosting, dan header keamanan sebuah website lewat layanan hosted, untuk recon awal. |
 
 <a id="penulisan-konten"></a>
-## Penulisan & Konten (5)
+## Penulisan & Konten (7)
 
 > Copywriting, skrip, dan alur konten
 
@@ -314,6 +317,8 @@ Total **231 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`humanizer`](skills/penulisan-konten/humanizer/) | Humanize text: strip AI-isms and add real voice. |
 | [`llm-wiki`](skills/penulisan-konten/llm-wiki/) | Karpathy's LLM Wiki: build/query interlinked markdown KB. |
 | [`research-paper-writing`](skills/penulisan-konten/research-paper-writing/) | Write ML papers for NeurIPS/ICML/ICLR: design→submit. |
+| [`short-form-hook-scoring`](skills/penulisan-konten/short-form-hook-scoring/) | Skill menyusun hook 3 detik, membersihkan gaya bahasa AI-slop, memilih hashtag terarah, dan memberi skor 0-100 sebelum upload ke TikTok, IG Reels, YT Shorts, dan FB Reels. |
+| [`youtube-retention-scripting`](skills/penulisan-konten/youtube-retention-scripting/) | Blueprint riset niche RPM tinggi, packaging judul-thumbnail CTR, pattern-interrupt hook, dan skrip retensi 45-detik curiosity loop untuk YouTube & Shorts. |
 
 <a id="lainnya"></a>
 ## Lainnya (5)

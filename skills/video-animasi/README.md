@@ -2,7 +2,7 @@
 
 > Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 
-Total skill di kategori ini: **99**.
+Total skill di kategori ini: **100**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -11,6 +11,7 @@ Total skill di kategori ini: **99**.
 | [`anatomy-reveal`](anatomy-reveal/) | Bangun objek fisik jadi figur anatomi isometrik + film reveal MP4 (9:16/16:9, 10 detik). Panduan saja — butuh Node 20+, Chrome, ffmpeg, ImageMagick 7 di laptop. |
 | [`anime-js`](anime-js/) | Anime.js v4: animasi CSS/SVG/DOM/objek JS dengan tween, timeline, dan stagger; MIT; alternatif ringan GSAP di halaman HyperFrames, di-drive per frame via seek. |
 | [`ascii-video`](ascii-video/) | ASCII video: convert video/audio to colored ASCII MP4/GIF. |
+| [`autoclip-shorts-factory`](autoclip-shorts-factory/) | Pipeline cepat memotong video YouTube panjang jadi klip vertikal 9:16 otomatis (AutoClip MCP, MakeMyClip, EditorVideo MCP, dan generator Shorts) siap upload ke YT/IG/TikTok/F… |
 | [`babylon-js`](babylon-js/) | Babylon.js 3D game/rendering engine for the web (WebGL2/WebGPU, physics, audio, GUI, XR). Alternative to three.js, batteries included. Guide only on this VM (needs WebGL/GPU). |
 | [`blender`](blender/) | Blender itu sendiri: modeling, rigging, animasi karakter, simulasi, render Cycles/EEVEE, ekspor GLB. Panduan saja — butuh Blender di laptop, tidak terinstall di VM ini. |
 | [`blender-mcp`](blender-mcp/) | Hubungkan coding agent ke Blender lewat MCP: buat/edit scene, objek, material, dan render dari agent. Panduan saja — butuh Blender 3.0+ di laptop. |
