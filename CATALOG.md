@@ -1,30 +1,32 @@
 # Katalog Lengkap — Serbaguna Skill
 
-Total **236 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/build-catalog.mjs`).
+Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/build-catalog.mjs`).
 
 ## Daftar Isi
 
-- [Video & Animasi](#video-animasi) (100 skill) — Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
+- [Video & Animasi](#video-animasi) (104 skill) — Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 - [Pengembangan Software](#pengembangan-software) (48 skill) — Coding workflow, arsitektur, testing, tooling, dan automasi
 - [Produktivitas](#produktivitas) (27 skill) — Riset, catatan, dokumentasi, dan alur kerja harian
 - [Desain Grafis](#desain-grafis) (19 skill) — UI/UX, aset visual, ilustrasi, dan sistem desain
-- [Bisnis & Pemasaran](#bisnis-pemasaran) (9 skill) — Strategi produk, riset pasar, dan growth
+- [Bisnis & Pemasaran](#bisnis-pemasaran) (10 skill) — Strategi produk, riset pasar, dan growth
 - [Musik & Audio](#musik-audio) (7 skill) — Produksi audio, musik, dan pemrosesan suara
 - [Game Dev](#game-dev) (5 skill) — Pengembangan game, pipeline aset, dan tooling
-- [Keamanan](#keamanan) (9 skill) — Audit keamanan, hardening, dan praktik aman
-- [Penulisan & Konten](#penulisan-konten) (7 skill) — Copywriting, skrip, dan alur konten
+- [Keamanan](#keamanan) (12 skill) — Audit keamanan, hardening, dan praktik aman
+- [Penulisan & Konten](#penulisan-konten) (9 skill) — Copywriting, skrip, dan alur konten
 - [Lainnya](#lainnya) (5 skill) — Utilitas dan eksperimen lintas kategori
 
 ---
 
 <a id="video-animasi"></a>
-## Video & Animasi (100)
+## Video & Animasi (104)
 
 > Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 
 | Skill | Deskripsi |
 |---|---|
 | [`3d-model-anything`](skills/video-animasi/3d-model-anything/) | Scan a room with iPhone LiDAR and rebuild it as an editable Three.js scene with an AI agent skill; needs LiDAR iPhone and Xcode. |
+| [`agentic-video-versioning`](skills/video-animasi/agentic-video-versioning/) | Pola "GitHub untuk video" bagi coding agent (Claude Code, Codex, Antigravity) - setiap versi video disimpan bersama prompt, file, dan komentar feedback agar agent mempelajari… |
+| [`ai-footage-cleanup-restoration`](skills/video-animasi/ai-footage-cleanup-restoration/) | Rangkaian lokal untuk membersihkan footage sebelum edit - hapus objek/watermark sendiri dengan SAM 2 + ProPainter, pisah vokal/musik dengan demucs, hapus latar dengan rembg,… |
 | [`anatomy`](skills/video-animasi/anatomy/) | Skill Claude untuk menjelaskan ide sebagai mesin fisik isometrik interaktif (SVG/WebGL/3D, MIT). PANDUAN SAJA — butuh Node 20.10+ dan Chrome untuk checks; tidak jalan di VM i… |
 | [`anatomy-reveal`](skills/video-animasi/anatomy-reveal/) | Bangun objek fisik jadi figur anatomi isometrik + film reveal MP4 (9:16/16:9, 10 detik). Panduan saja — butuh Node 20+, Chrome, ffmpeg, ImageMagick 7 di laptop. |
 | [`anime-js`](skills/video-animasi/anime-js/) | Anime.js v4: animasi CSS/SVG/DOM/objek JS dengan tween, timeline, dan stagger; MIT; alternatif ringan GSAP di halaman HyperFrames, di-drive per frame via seek. |
@@ -41,6 +43,7 @@ Total **236 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`code-first-launch-film-stack`](skills/video-animasi/code-first-launch-film-stack/) | Workflow end-to-end membuat video launch komersial berbasis kode (Remotion, HyperFrames, Motionsites-AI, Three.js, anti-slop polish gates, dan FFmpeg). |
 | [`color-grade-ai`](skills/video-animasi/color-grade-ai/) | Skill Claude Code: analisis frame dengan color science klasik, tulis koreksi sebagai LUT .cube untuk Resolve/Premiere/ffmpeg. MIT. Python + Ruby + ffmpeg, jalan di VM. Repo k… |
 | [`comfyui`](skills/video-animasi/comfyui/) | Generate images, video, and audio via diffusion workflows. |
+| [`create-logo-motion`](skills/video-animasi/create-logo-motion/) | Skill Codex/Claude open-source untuk animasi logo brand - eksplorasi konsep ImageGen, rekonstruksi path SVG yang bisa diedit, render frame-by-frame Python + FFmpeg (preview 1… |
 | [`d3`](skills/video-animasi/d3/) | D3.js v7: visualisasi data kustom (scale, shape, force graph, axis) untuk grafik bergerak di Shorts edukasi; ISC; SVG-native; pakai sebagai fungsi murni dari t, jangan d3.tra… |
 | [`davinci-mcp`](skills/video-animasi/davinci-mcp/) | MCP server 37 tool untuk DaVinci Resolve: beat grid, color match ke LUT .cube, loudness EBU R128, FCPXML/EDL. Apache-2.0. Butuh Resolve Free + Python 3.10+ (laptop). Repo kec… |
 | [`effectcraft`](skills/video-animasi/effectcraft/) | Compositor motion graphics & VFX open-source gaya After Effects (Rust): 308 efek, Graph Editor, kamera 3D, render queue, Lottie; bisa dikendalikan agen via CLI/MCP. Alpha — p… |
@@ -117,6 +120,7 @@ Total **236 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`unirig`](skills/video-animasi/unirig/) | Auto-rigging karakter 3D (skeleton + skinning weights) dengan model UniRig (VAST-AI). Panduan saja — butuh GPU CUDA ≥8 GB VRAM. |
 | [`uvgami`](skills/video-animasi/uvgami/) | Add-on Blender untuk auto UV unwrap (OptCuts, xatlas, PartUV). GPL-3.0, CI diuji di Blender 5.3. Peringatan: PartUV tidak boleh dipakai komersial (lisensi NVIDIA). Panduan sa… |
 | [`vid2anim`](skills/video-animasi/vid2anim/) | Open-source video-to-3D-animation: MediaPipe/DWPose/GVHMR pose estimation retargeted to Mixamo/VRM/Rigify rigs, Blender add-on + CLI. Guide only on this VM (needs Python 3.10… |
+| [`video-agent-skills`](skills/video-animasi/video-agent-skills/) | Plugin Claude Code open-source (Melvynx/video-agent-skills) untuk Shorts & Reels - skrip/hook, edit klip pendek, caption, transisi, penataan B-roll, dan workflow yang bisa di… |
 | [`video-encoding-quality`](skills/video-animasi/video-encoding-quality/) | Kualitas akhir terukur: skor VMAF (Netflix) untuk menilai encode vs master, dan SVT-AV1 untuk encode AV1 kualitas tertinggi sebelum upload. Panduan saja, ukur & encode di lap… |
 | [`video-production-playbook`](skills/video-animasi/video-production-playbook/) | Alur kerja membuat video dengan agen AI tanpa prompt gacha: pilih jalur generatif atau kode, pecah per segmen 10 detik dengan frame terakhir, ubah satu variabel per iterasi,… |
 | [`video-shotcraft`](skills/video-animasi/video-shotcraft/) | Skill promo sinematik: storyboard dari 124 kartu resep shot (150 shot), animasi Remotion, beat sync, sound design, frame QA, Motion Workbench. Apache-2.0. Butuh Node + Remoti… |
@@ -244,7 +248,7 @@ Total **236 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`upscayl`](skills/desain-grafis/upscayl/) | Panduan aplikasi desktop upscale gambar AI; wajib GPU Vulkan, tidak jalan di VM ini. |
 
 <a id="bisnis-pemasaran"></a>
-## Bisnis & Pemasaran (9)
+## Bisnis & Pemasaran (10)
 
 > Strategi produk, riset pasar, dan growth
 
@@ -257,6 +261,7 @@ Total **236 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`trendradar`](skills/bisnis-pemasaran/trendradar/) | Pantau trending dan RSS dengan notifikasi Telegram; fokus platform China; panduan saja di VM ini. |
 | [`xurl`](skills/bisnis-pemasaran/xurl/) | X/Twitter via xurl CLI: raw post search, posting, DM, media. |
 | [`youtube-content`](skills/bisnis-pemasaran/youtube-content/) | YouTube transcripts to summaries, threads, blogs. |
+| [`youtube-outlier-daily-monitor`](skills/bisnis-pemasaran/youtube-outlier-daily-monitor/) | Agent harian yang memantau 20-30 channel niche lewat YouTube Data API v3, menghitung skor outlier (views vs median channel), mengumpulkan referensi thumbnail, dan mengirim id… |
 | [`youtube-transcript-api`](skills/bisnis-pemasaran/youtube-transcript-api/) | Ambil transcript YouTube tanpa download video, tanpa API key, untuk riset dan ringkasan konten. |
 | [`yt-dlp`](skills/bisnis-pemasaran/yt-dlp/) | Download video, audio, subtitle, dan metadata dari YouTube dan ratusan situs lain via CLI ringan. |
 
@@ -289,24 +294,27 @@ Total **236 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`unity-mcp`](skills/game-dev/unity-mcp/) | Hubungkan coding agent ke Unity lewat MCP: edit scene, script, dan proyek. Panduan saja — laptop + Unity, pin commit/tag (default beta). |
 
 <a id="keamanan"></a>
-## Keamanan (9)
+## Keamanan (12)
 
 > Audit keamanan, hardening, dan praktik aman
 
 | Skill | Deskripsi |
 |---|---|
+| [`agent-skill-supply-chain-vetting`](skills/keamanan/agent-skill-supply-chain-vetting/) | Periksa skill/plugin/MCP agent dari internet sebelum dipercaya (NVIDIA SkillSpector), lalu pasang guardrail perintah destruktif (Safety Net) dan auto-approve bash yang aman (… |
 | [`agentic-bug-hunter-workflow`](skills/keamanan/agentic-bug-hunter-workflow/) | Metodologi bug bounty 5 fase ketat (Scope Lock, Recon, Targeted Hunt, Validation, CVSS/PoC Report) untuk riset keamanan yang sah/authorized. |
 | [`amass`](skills/keamanan/amass/) | Petakan subdomain dan infrastruktur sebuah domain (mode pasif dulu) untuk recon bug bounty in-scope. |
 | [`anti-slop-security-triage`](skills/keamanan/anti-slop-security-triage/) | Skill verifikasi berlapis untuk menyaring false positive scanner AI, memvalidasi root cause di kode, dan memastikan hanya temuan terverifikasi yang dilaporkan. |
+| [`authorized-ai-pentest-roe`](skills/keamanan/authorized-ai-pentest-roe/) | Panduan memilih dan menjalankan framework AI pentest open-source (Strix, Shannon, PentAGI, Decepticon) secara etis - Rules of Engagement tertulis, persetujuan operator per ak… |
 | [`bug-bounty-environment-setup`](skills/keamanan/bug-bounty-environment-setup/) | Set up a full Web3 & recon bug bounty research environment. |
 | [`bug-bounty-latest`](skills/keamanan/bug-bounty-latest/) | Use when hunting bugs or learning attack vectors. |
+| [`cloudflare-security-audit-skill`](skills/keamanan/cloudflare-security-audit-skill/) | Skill audit keamanan multi-fase dari Cloudflare untuk coding agent (Claude Code/Codex/Antigravity) - petakan arsitektur, kirim hunting agent per kelas bug, verifikasi ulang d… |
 | [`pr-appsec-verification-loop`](skills/keamanan/pr-appsec-verification-loop/) | Alur audit keamanan otomatis di setiap Pull Request (SAST, secret scan, dependency/IaC, API fuzzing, dan laporan untested surface sebelum merge). |
 | [`sandboxed-multi-agent-security-assessment`](skills/keamanan/sandboxed-multi-agent-security-assessment/) | Arsitektur asesmen keamanan multi-agent terisolasi (Planner + Worker sandbox, shared knowledge graph, dan checklist domain terstruktur untuk pengujian authorized). |
 | [`spiderfoot`](skills/keamanan/spiderfoot/) | Kumpulkan data OSINT otomatis dari banyak sumber; panduan saja (v4.0 dari 2022); modul aktif hanya in-scope. |
 | [`webcheck`](skills/keamanan/webcheck/) | Cek DNS, SSL, hosting, dan header keamanan sebuah website lewat layanan hosted, untuk recon awal. |
 
 <a id="penulisan-konten"></a>
-## Penulisan & Konten (7)
+## Penulisan & Konten (9)
 
 > Copywriting, skrip, dan alur konten
 
@@ -318,6 +326,8 @@ Total **236 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`llm-wiki`](skills/penulisan-konten/llm-wiki/) | Karpathy's LLM Wiki: build/query interlinked markdown KB. |
 | [`research-paper-writing`](skills/penulisan-konten/research-paper-writing/) | Write ML papers for NeurIPS/ICML/ICLR: design→submit. |
 | [`short-form-hook-scoring`](skills/penulisan-konten/short-form-hook-scoring/) | Skill menyusun hook 3 detik, membersihkan gaya bahasa AI-slop, memilih hashtag terarah, dan memberi skor 0-100 sebelum upload ke TikTok, IG Reels, YT Shorts, dan FB Reels. |
+| [`tutorial-to-editing-skill`](skills/penulisan-konten/tutorial-to-editing-skill/) | Ubah tutorial editing YouTube (Reels, faceless, Shorts) menjadi SKILL.md yang bisa dipakai ulang - ambil transkrip, ekstrak langkah & setting persis, normalisasi jadi resep F… |
+| [`youtube-channel-ops-suite`](skills/penulisan-konten/youtube-channel-ops-suite/) | Loop operasional channel YouTube berbasis agent - skrip dengan 21 formula hook + skor, cut list dari transkrip, comment mining + draf balasan sesuai nada kreator, rencana min… |
 | [`youtube-retention-scripting`](skills/penulisan-konten/youtube-retention-scripting/) | Blueprint riset niche RPM tinggi, packaging judul-thumbnail CTR, pattern-interrupt hook, dan skrip retensi 45-detik curiosity loop untuk YouTube & Shorts. |
 
 <a id="lainnya"></a>

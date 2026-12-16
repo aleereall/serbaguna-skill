@@ -1,0 +1,5 @@
+name: agent-skill-supply-chain-vetting
+title: Agent Skill Supply-Chain Vetting & Guardrails
+description: Periksa skill/plugin/MCP agent dari internet sebelum dipercaya (NVIDIA SkillSpector), lalu pasang guardrail perintah destruktif (Safety Net) dan auto-approve bash yang aman (Dippy) untuk Claude Code/Codex.
+category: Keamanan
+include_in_prompt: false

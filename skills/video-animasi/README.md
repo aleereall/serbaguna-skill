@@ -2,11 +2,13 @@
 
 > Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 
-Total skill di kategori ini: **100**.
+Total skill di kategori ini: **104**.
 
 | Skill | Deskripsi |
 |---|---|
 | [`3d-model-anything`](3d-model-anything/) | Scan a room with iPhone LiDAR and rebuild it as an editable Three.js scene with an AI agent skill; needs LiDAR iPhone and Xcode. |
+| [`agentic-video-versioning`](agentic-video-versioning/) | Pola "GitHub untuk video" bagi coding agent (Claude Code, Codex, Antigravity) - setiap versi video disimpan bersama prompt, file, dan komentar feedback agar agent mempelajari… |
+| [`ai-footage-cleanup-restoration`](ai-footage-cleanup-restoration/) | Rangkaian lokal untuk membersihkan footage sebelum edit - hapus objek/watermark sendiri dengan SAM 2 + ProPainter, pisah vokal/musik dengan demucs, hapus latar dengan rembg,… |
 | [`anatomy`](anatomy/) | Skill Claude untuk menjelaskan ide sebagai mesin fisik isometrik interaktif (SVG/WebGL/3D, MIT). PANDUAN SAJA — butuh Node 20.10+ dan Chrome untuk checks; tidak jalan di VM i… |
 | [`anatomy-reveal`](anatomy-reveal/) | Bangun objek fisik jadi figur anatomi isometrik + film reveal MP4 (9:16/16:9, 10 detik). Panduan saja — butuh Node 20+, Chrome, ffmpeg, ImageMagick 7 di laptop. |
 | [`anime-js`](anime-js/) | Anime.js v4: animasi CSS/SVG/DOM/objek JS dengan tween, timeline, dan stagger; MIT; alternatif ringan GSAP di halaman HyperFrames, di-drive per frame via seek. |
@@ -23,6 +25,7 @@ Total skill di kategori ini: **100**.
 | [`code-first-launch-film-stack`](code-first-launch-film-stack/) | Workflow end-to-end membuat video launch komersial berbasis kode (Remotion, HyperFrames, Motionsites-AI, Three.js, anti-slop polish gates, dan FFmpeg). |
 | [`color-grade-ai`](color-grade-ai/) | Skill Claude Code: analisis frame dengan color science klasik, tulis koreksi sebagai LUT .cube untuk Resolve/Premiere/ffmpeg. MIT. Python + Ruby + ffmpeg, jalan di VM. Repo k… |
 | [`comfyui`](comfyui/) | Generate images, video, and audio via diffusion workflows. |
+| [`create-logo-motion`](create-logo-motion/) | Skill Codex/Claude open-source untuk animasi logo brand - eksplorasi konsep ImageGen, rekonstruksi path SVG yang bisa diedit, render frame-by-frame Python + FFmpeg (preview 1… |
 | [`d3`](d3/) | D3.js v7: visualisasi data kustom (scale, shape, force graph, axis) untuk grafik bergerak di Shorts edukasi; ISC; SVG-native; pakai sebagai fungsi murni dari t, jangan d3.tra… |
 | [`davinci-mcp`](davinci-mcp/) | MCP server 37 tool untuk DaVinci Resolve: beat grid, color match ke LUT .cube, loudness EBU R128, FCPXML/EDL. Apache-2.0. Butuh Resolve Free + Python 3.10+ (laptop). Repo kec… |
 | [`effectcraft`](effectcraft/) | Compositor motion graphics & VFX open-source gaya After Effects (Rust): 308 efek, Graph Editor, kamera 3D, render queue, Lottie; bisa dikendalikan agen via CLI/MCP. Alpha — p… |
@@ -99,6 +102,7 @@ Total skill di kategori ini: **100**.
 | [`unirig`](unirig/) | Auto-rigging karakter 3D (skeleton + skinning weights) dengan model UniRig (VAST-AI). Panduan saja — butuh GPU CUDA ≥8 GB VRAM. |
 | [`uvgami`](uvgami/) | Add-on Blender untuk auto UV unwrap (OptCuts, xatlas, PartUV). GPL-3.0, CI diuji di Blender 5.3. Peringatan: PartUV tidak boleh dipakai komersial (lisensi NVIDIA). Panduan sa… |
 | [`vid2anim`](vid2anim/) | Open-source video-to-3D-animation: MediaPipe/DWPose/GVHMR pose estimation retargeted to Mixamo/VRM/Rigify rigs, Blender add-on + CLI. Guide only on this VM (needs Python 3.10… |
+| [`video-agent-skills`](video-agent-skills/) | Plugin Claude Code open-source (Melvynx/video-agent-skills) untuk Shorts & Reels - skrip/hook, edit klip pendek, caption, transisi, penataan B-roll, dan workflow yang bisa di… |
 | [`video-encoding-quality`](video-encoding-quality/) | Kualitas akhir terukur: skor VMAF (Netflix) untuk menilai encode vs master, dan SVT-AV1 untuk encode AV1 kualitas tertinggi sebelum upload. Panduan saja, ukur & encode di lap… |
 | [`video-production-playbook`](video-production-playbook/) | Alur kerja membuat video dengan agen AI tanpa prompt gacha: pilih jalur generatif atau kode, pecah per segmen 10 detik dengan frame terakhir, ubah satu variabel per iterasi,… |
 | [`video-shotcraft`](video-shotcraft/) | Skill promo sinematik: storyboard dari 124 kartu resep shot (150 shot), animasi Remotion, beat sync, sound design, frame QA, Motion Workbench. Apache-2.0. Butuh Node + Remoti… |

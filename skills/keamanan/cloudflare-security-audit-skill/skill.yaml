@@ -1,0 +1,5 @@
+name: cloudflare-security-audit-skill
+title: Cloudflare Security Audit Skill (Multi-Phase Codebase Audit)
+description: Skill audit keamanan multi-fase dari Cloudflare untuk coding agent (Claude Code/Codex/Antigravity) - petakan arsitektur, kirim hunting agent per kelas bug, verifikasi ulang dengan agent kedua; hanya untuk repo milik sendiri/berizin, jalankan di container.
+category: Keamanan
+include_in_prompt: false

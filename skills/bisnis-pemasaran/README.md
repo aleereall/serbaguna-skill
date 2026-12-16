@@ -2,7 +2,7 @@
 
 > Strategi produk, riset pasar, dan growth
 
-Total skill di kategori ini: **9**.
+Total skill di kategori ini: **10**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -13,6 +13,7 @@ Total skill di kategori ini: **9**.
 | [`trendradar`](trendradar/) | Pantau trending dan RSS dengan notifikasi Telegram; fokus platform China; panduan saja di VM ini. |
 | [`xurl`](xurl/) | X/Twitter via xurl CLI: raw post search, posting, DM, media. |
 | [`youtube-content`](youtube-content/) | YouTube transcripts to summaries, threads, blogs. |
+| [`youtube-outlier-daily-monitor`](youtube-outlier-daily-monitor/) | Agent harian yang memantau 20-30 channel niche lewat YouTube Data API v3, menghitung skor outlier (views vs median channel), mengumpulkan referensi thumbnail, dan mengirim id… |
 | [`youtube-transcript-api`](youtube-transcript-api/) | Ambil transcript YouTube tanpa download video, tanpa API key, untuk riset dan ringkasan konten. |
 | [`yt-dlp`](yt-dlp/) | Download video, audio, subtitle, dan metadata dari YouTube dan ratusan situs lain via CLI ringan. |
 

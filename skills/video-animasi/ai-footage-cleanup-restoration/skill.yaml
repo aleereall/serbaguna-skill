@@ -1,0 +1,5 @@
+name: ai-footage-cleanup-restoration
+title: AI Footage Cleanup & Restoration (Object Removal, Stems, Upscale)
+description: Rangkaian lokal untuk membersihkan footage sebelum edit - hapus objek/watermark sendiri dengan SAM 2 + ProPainter, pisah vokal/musik dengan demucs, hapus latar dengan rembg, upscale Real-ESRGAN, lalu QC FFmpeg; butuh GPU untuk hasil cepat.
+category: Video & Animasi
+include_in_prompt: false

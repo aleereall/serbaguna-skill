@@ -1,7 +1,7 @@
 # Serbaguna Skill
 
 <!-- BADGES:START -->
-![Total Skills](https://img.shields.io/badge/skills-236-blue?style=flat-square)
+![Total Skills](https://img.shields.io/badge/skills-246-blue?style=flat-square)
 ![Kategori](https://img.shields.io/badge/kategori-10-informational?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 <!-- BADGES:END -->
@@ -37,17 +37,17 @@ serbaguna-skill/
 <!-- CATALOG:START -->
 | Kategori | Jumlah | Cakupan |
 |---|---:|---|
-| [Video & Animasi](skills/video-animasi/) | 100 | Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video |
+| [Video & Animasi](skills/video-animasi/) | 104 | Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video |
 | [Pengembangan Software](skills/pengembangan-software/) | 48 | Coding workflow, arsitektur, testing, tooling, dan automasi |
 | [Produktivitas](skills/produktivitas/) | 27 | Riset, catatan, dokumentasi, dan alur kerja harian |
 | [Desain Grafis](skills/desain-grafis/) | 19 | UI/UX, aset visual, ilustrasi, dan sistem desain |
-| [Bisnis & Pemasaran](skills/bisnis-pemasaran/) | 9 | Strategi produk, riset pasar, dan growth |
+| [Bisnis & Pemasaran](skills/bisnis-pemasaran/) | 10 | Strategi produk, riset pasar, dan growth |
 | [Musik & Audio](skills/musik-audio/) | 7 | Produksi audio, musik, dan pemrosesan suara |
 | [Game Dev](skills/game-dev/) | 5 | Pengembangan game, pipeline aset, dan tooling |
-| [Keamanan](skills/keamanan/) | 9 | Audit keamanan, hardening, dan praktik aman |
-| [Penulisan & Konten](skills/penulisan-konten/) | 7 | Copywriting, skrip, dan alur konten |
+| [Keamanan](skills/keamanan/) | 12 | Audit keamanan, hardening, dan praktik aman |
+| [Penulisan & Konten](skills/penulisan-konten/) | 9 | Copywriting, skrip, dan alur konten |
 | [Lainnya](skills/lainnya/) | 5 | Utilitas dan eksperimen lintas kategori |
-| **Total** | **236** | [Lihat katalog lengkap semua skill →](CATALOG.md) |
+| **Total** | **246** | [Lihat katalog lengkap semua skill →](CATALOG.md) |
 <!-- CATALOG:END -->
 
 ## Cara Pakai

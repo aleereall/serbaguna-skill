@@ -1,0 +1,5 @@
+name: agentic-video-versioning
+title: Agentic Video Versioning (v2.video)
+description: Pola "GitHub untuk video" bagi coding agent (Claude Code, Codex, Antigravity) - setiap versi video disimpan bersama prompt, file, dan komentar feedback agar agent mempelajari preferensi edit dan versi publik bisa di-fork; terintegrasi HyperFrames & Remotion.
+category: Video & Animasi
+include_in_prompt: false
