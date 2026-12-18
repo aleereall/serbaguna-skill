@@ -1,3 +1,8 @@
+---
+name: tldraw
+description: "React SDK for infinite-canvas whiteboards and storyboards; free for development only, production needs a paid license key."
+---
+
 # tldraw — Kanvas Tanpa Tepi untuk Merencanakan Setiap Scene
 
 ## Apa itu

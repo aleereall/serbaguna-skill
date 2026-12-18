@@ -1,3 +1,8 @@
+---
+name: glade-mcp
+description: "Agent edit scene, script, physics, dan build game Unity atau Godot lewat MCP (Glade). Panduan saja — repo sangat muda, audit dulu."
+---
+
 # Glade MCP
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh laptop + Unity atau Godot + Node.js/Python (sesuai README repo). Repo sangat muda — audit dulu.**

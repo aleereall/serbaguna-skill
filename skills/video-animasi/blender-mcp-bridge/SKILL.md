@@ -1,3 +1,8 @@
+---
+name: blender-mcp-bridge
+description: "Server MCP Blender alternatif (HTTP streamable): 106 tool modeling/sculpting/arsitektur, record & replay sesi, Blender Studio, design rules + cek/repair mesh 3D-print, ekspor 3MF. Panduan saja — butuh Blender 4.2+ di laptop."
+---
+
 # blender-mcp-bridge — MCP Bridge Blender Alternatif (3D-Print, Arsitektur, Record/Replay)
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh Blender 4.2+ di laptop + Python + `uv`. Jangan coba install atau render di VM ini (tanpa GPU, tanpa Chrome, RAM ~600 MB).**

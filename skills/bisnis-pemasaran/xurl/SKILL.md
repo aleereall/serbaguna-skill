@@ -1,3 +1,8 @@
+---
+name: xurl
+description: "X/Twitter via xurl CLI: raw post search, posting, DM, media."
+---
+
 # xurl — X (Twitter) API via the Official CLI
 
 `xurl` is the X developer platform's official CLI for the X API. It supports shortcut commands for common actions AND raw curl-style access to any v2 endpoint. All commands return JSON to stdout.

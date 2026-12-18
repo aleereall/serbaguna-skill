@@ -1,3 +1,8 @@
+---
+name: motionmaxxing
+description: "Agent skill yang mengubah video motion AI slop jadi film kelas motion designer, dengan aturan terukur dari 53 momen pro + gate otomatis G0-G5. Apache-2.0. Butuh Chrome + ffmpeg (laptop)."
+---
+
 # motionmaxxing — Audit Kualitas Film Motion: dari "Mid" ke "Maxxed"
 
 > **PANDUAN + SCRIPT AUDIT — render butuh Chrome + ffmpeg, jadi jalan di laptop user, bukan di VM ini (tanpa Chrome). Script gate (`look.py`, `lint.mjs`) jalan di mana saja ada Node/Python + ffmpeg.**

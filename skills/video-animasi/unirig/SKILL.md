@@ -1,3 +1,8 @@
+---
+name: unirig
+description: "Auto-rigging karakter 3D (skeleton + skinning weights) dengan model UniRig (VAST-AI). Panduan saja — butuh GPU CUDA ≥8 GB VRAM."
+---
+
 # UniRig
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh GPU CUDA ≥8 GB VRAM.**

@@ -1,3 +1,8 @@
+---
+name: gsap
+description: "GSAP timeline/tween/easing core of the HyperFrames video workflow; paused timeline + seek per frame pattern."
+---
+
 # GSAP — Mesin Animasi (GreenSock Animation Platform)
 
 ## Apa itu

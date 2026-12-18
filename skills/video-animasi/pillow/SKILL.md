@@ -1,3 +1,8 @@
+---
+name: pillow
+description: "Buka, olah, dan simpan gambar (thumbnail, overlay teks, resize/komposit) untuk aset video; terverifikasi 11.3.0 di venv video-env VM ini."
+---
+
 # Pillow — Manipulasi Gambar (Python)
 
 > Status: **TERVERIFIKASI jalan di VM ini (27 Nov 2026).** Pillow 11.3.0

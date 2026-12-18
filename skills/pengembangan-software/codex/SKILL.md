@@ -1,3 +1,8 @@
+---
+name: codex
+description: "Delegate coding to OpenAI Codex CLI (features, PRs)."
+---
+
 # Codex CLI
 
 Delegate coding tasks to [Codex](https://github.com/openai/codex) via the Hermes terminal. Codex is OpenAI's autonomous coding agent CLI.

@@ -1,3 +1,8 @@
+---
+name: geometry-script
+description: "Tulis Geometry Nodes, shader, material, world, dan compositor Blender sebagai kode Python bertipe (@tree, @shader, @material, @compositor) yang di-generate jadi node tree. Butuh Blender 5.2+ di laptop; panduan saja di VM ini."
+---
+
 # geometry-script — API Python untuk Geometry Nodes, Shader & Compositor Blender
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender 5.2 atau lebih baru di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Tool-nya sendiri tidak butuh GPU; render tetap ikut kebutuhan scene seperti biasa.**

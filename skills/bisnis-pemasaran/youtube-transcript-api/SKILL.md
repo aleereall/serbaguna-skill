@@ -1,3 +1,8 @@
+---
+name: youtube-transcript-api
+description: "Ambil transcript YouTube tanpa download video, tanpa API key, untuk riset dan ringkasan konten."
+---
+
 # youtube-transcript-api
 
 ## Apa itu

@@ -1,3 +1,8 @@
+---
+name: simplify-code
+description: "Parallel 4-agent cleanup of recent code changes."
+---
+
 # Simplify Code — Parallel Review & Cleanup
 
 Review your recent code changes with four focused reviewers running in

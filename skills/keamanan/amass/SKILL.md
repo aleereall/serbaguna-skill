@@ -1,3 +1,8 @@
+---
+name: amass
+description: "Petakan subdomain dan infrastruktur sebuah domain (mode pasif dulu) untuk recon bug bounty in-scope."
+---
+
 # OWASP Amass
 
 ## Apa itu

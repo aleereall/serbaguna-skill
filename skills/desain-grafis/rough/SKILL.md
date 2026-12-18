@@ -1,3 +1,8 @@
+---
+name: rough
+description: "Tiny MIT library that draws any shape in a sketchy hand-drawn style on Canvas or SVG; the sketchbook look for diagrams and doodles."
+---
+
 # Rough.js — Gambar Gaya Sketsa Tangan untuk Bentuk Apa Pun
 
 ## Apa itu

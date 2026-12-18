@@ -1,3 +1,8 @@
+---
+name: webcheck
+description: "Cek DNS, SSL, hosting, dan header keamanan sebuah website lewat layanan hosted, untuk recon awal."
+---
+
 # Web-Check
 
 ## Apa itu

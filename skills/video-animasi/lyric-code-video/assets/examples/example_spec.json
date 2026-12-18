@@ -1,0 +1,129 @@
+{
+ "duration": 22,
+ "fps": 30,
+ "theme": "neon",
+ "ambient": {
+  "glow": "#2a0c24",
+  "particles": "hearts"
+ },
+ "file": "pulang.rs",
+ "tab2": "rindu.rs",
+ "breadcrumb": [
+  "user",
+  "src"
+ ],
+ "context": "fn pulang()",
+ "zoom": 2.2,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 2.0,
+   "indent": 0,
+   "code": "use kota::{Malam, Rindu};"
+  },
+  {
+   "t0": 2.3,
+   "t1": 4.2,
+   "indent": 0,
+   "code": "// aku_baik_baik_saja",
+   "erase": {
+    "at": 4.5,
+    "dur": 0.7
+   }
+  },
+  {
+   "t0": 5.3,
+   "t1": 7.1,
+   "indent": 0,
+   "code": "fn pulang() -> Rindu {"
+  },
+  {
+   "t0": 7.6,
+   "t1": 9.9,
+   "indent": 1,
+   "code": "kota.menunggu(aku_pergi);",
+   "popup": {
+    "word": "aku_pergi",
+    "sel": 0,
+    "items": [
+     [
+      "aku_pergi",
+      "fn -> Rindu"
+     ],
+     [
+      "aku_lupa",
+      "unreachable"
+     ],
+     [
+      "aku_ada",
+      "Option"
+     ]
+    ]
+   }
+  },
+  {
+   "t0": 10.4,
+   "t1": 12.6,
+   "indent": 2,
+   "code": ".sambil(hujan.turun());",
+   "error": "hujan",
+   "ghost": {
+    "text": "warning: langit tak janji",
+    "kind": "warn"
+   }
+  },
+  {
+   "t0": 13.2,
+   "t1": 15.3,
+   "indent": 1,
+   "code": "bulan.ikut(pulang_juga);",
+   "popup": {
+    "word": "pulang_juga",
+    "sel": 0,
+    "items": [
+     [
+      "pulang_juga",
+      "Result"
+     ],
+     [
+      "diam_saja",
+      "deprecated"
+     ]
+    ]
+   }
+  },
+  {
+   "t0": 15.9,
+   "t1": 17.8,
+   "indent": 1,
+   "code": "Err(tak_sanggup)",
+   "error": "tak_sanggup",
+   "ghost": {
+    "text": "hati tak sanggup",
+    "kind": "error"
+   }
+  },
+  {
+   "t0": 18.3,
+   "t1": 18.8,
+   "indent": 0,
+   "code": "}"
+  }
+ ],
+ "outro": {
+  "t": 19.3,
+  "dur": 1.6,
+  "prompt": "~/user/pulang main*",
+  "cmd": "cargo run --release",
+  "terminal": [
+   {
+    "text": "   Compiling pulang v0.1.0",
+    "kind": "dim"
+   },
+   {
+    "text": "error: tak_sanggup exited with code 1",
+    "kind": "error"
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+name: map-explainer
+title: "Map Explainer — Video Explainer Peta Satelit 9:16 Berbasis Kode"
+description: "Make a vertical (9:16) animated map explainer for Reels, Shorts, TikTok or X, every frame drawn by code. A satellite world map fills the frame, the camera flies between places, and glowing zones, wind streaks, arrows, highlighted countries, emoji props, big glowing titles, counting numbers and 2-3 word captions land on the narration. Use when the user wants a \"map explainer\", a geography, climate, weather, history, trade or geopolitics short told on a map, a \"satellite map animation\", or a video \"like those map shorts\". Needs a shell with Node, Playwright and ffmpeg."
+category: "video-animasi"
+include_in_prompt: false

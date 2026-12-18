@@ -1,3 +1,8 @@
+---
+name: upscayl
+description: "Panduan aplikasi desktop upscale gambar AI; wajib GPU Vulkan, tidak jalan di VM ini."
+---
+
 # Upscayl — Upscale Gambar AI (Aplikasi Desktop)
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh GPU (wajib Vulkan).**

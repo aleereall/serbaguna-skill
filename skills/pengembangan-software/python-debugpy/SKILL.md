@@ -1,3 +1,8 @@
+---
+name: python-debugpy
+description: "Debug Python: pdb REPL + debugpy remote (DAP)."
+---
+
 # Python Debugger (pdb + debugpy)
 
 ## Overview

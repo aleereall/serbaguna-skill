@@ -1,0 +1,5 @@
+name: coded-diorama-short
+title: "Coded Diorama Short — Diorama 3D Toon Berbasis Kode"
+description: "Make a ~105 s vertical (1080x1920, 30 fps) 3D-toon \"build the perfect home for X\" style Short with zero video/image generation - one small diorama set built from code primitives that starts empty and fills up, timed to a voiceover with word timestamps, flat toon colour + ink outline, a camera move on every sentence, pop-ins, thought-bubble pictograms, name tags and word-pop captions, rendered locally (three.js + headless Chrome/Edge + ffmpeg). Use when the user wants a coded/programmatic 3D explainer Short, a \"rumah ideal untuk hewan\" / setup-builder format, a diorama that fills up step by step, or wants to learn a reference Short's format and make an original one without AI video credits."
+category: "video-animasi"
+include_in_prompt: false

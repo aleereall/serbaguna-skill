@@ -1,3 +1,8 @@
+---
+name: openhue
+description: "Control Philips Hue lights, scenes, rooms via OpenHue CLI."
+---
+
 # OpenHue CLI
 
 Control Philips Hue lights and scenes via a Hue Bridge from the terminal.

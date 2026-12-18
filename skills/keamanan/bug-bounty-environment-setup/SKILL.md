@@ -1,3 +1,8 @@
+---
+name: bug-bounty-environment-setup
+description: "Set up a full Web3 & recon bug bounty research environment."
+---
+
 # Setting Up a Bug Bounty Research Environment
 
 ## Overview

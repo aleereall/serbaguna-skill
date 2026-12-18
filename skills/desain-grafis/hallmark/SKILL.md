@@ -1,3 +1,8 @@
+---
+name: hallmark
+description: "Skill desain yang membangun halaman dari 50 tema material dan melinting hasil di browser nyata agar tidak terlihat hasil AI."
+---
+
 # Hallmark — Skill Desain yang Menolak Terlihat Hasil AI
 
 ## Apa itu

@@ -1,3 +1,8 @@
+---
+name: trellis-2
+description: "Generate aset 3D detail dari gambar/teks dengan model Microsoft TRELLIS.2. Panduan saja — butuh GPU ≥24 GB VRAM, Linux-only."
+---
+
 # TRELLIS.2
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh GPU ≥24 GB VRAM (kelas A100/H100), Linux-only.**

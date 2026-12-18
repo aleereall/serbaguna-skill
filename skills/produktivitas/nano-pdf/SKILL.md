@@ -1,3 +1,8 @@
+---
+name: nano-pdf
+description: "Edit text in existing PDFs via natural-language prompts."
+---
+
 # nano-pdf
 
 Edit PDFs using natural-language instructions. Point it at a page and describe what to change. For structural PDF work (merge, split, forms, watermarks, creation), see the `pdf` skill; for text extraction from scans, see `ocr-and-documents`.

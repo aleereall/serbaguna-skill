@@ -1,3 +1,8 @@
+---
+name: inspecting-hermes-desktop-dom
+description: "Read the live Hermes desktop DOM/CSS over CDP."
+---
+
 # Inspecting the live Hermes desktop DOM
 
 ## Overview

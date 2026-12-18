@@ -1,3 +1,8 @@
+---
+name: vid2anim
+description: "Open-source video-to-3D-animation: MediaPipe/DWPose/GVHMR pose estimation retargeted to Mixamo/VRM/Rigify rigs, Blender add-on + CLI. Guide only on this VM (needs Python 3.10-3.12 on laptop; CPU engine OK)."
+---
+
 # vid2anim — Video jadi Animasi 3D (AI Mocap + Retargeting)
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh Python 3.10–3.12 + (opsional) Blender di laptop/PC user. Engine MediaPipe jalan 100% CPU; engine GVHMR butuh GPU + unduhan ~5,3 GB — JANGAN pakai GVHMR di laptop RTX 3050 sebelum tes MediaPipe dulu.**

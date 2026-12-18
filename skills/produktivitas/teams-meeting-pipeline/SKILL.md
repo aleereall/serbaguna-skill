@@ -1,3 +1,8 @@
+---
+name: teams-meeting-pipeline
+description: "Teams meeting summaries, job replay, Graph subscriptions."
+---
+
 # Teams Meeting Pipeline
 
 Use this skill whenever the user asks about Microsoft Teams meeting summaries, transcripts, recordings, action items, Graph subscriptions, or any operational question about the Teams meeting pipeline. Works in any language — the triggers below are examples, not an exhaustive list.

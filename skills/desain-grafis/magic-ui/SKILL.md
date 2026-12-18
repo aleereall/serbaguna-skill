@@ -1,3 +1,8 @@
+---
+name: magic-ui
+description: "Library komponen UI animasi via registry shadcn: marquee, bento-grid, globe, blur-fade, shiny-button, dan 17 komponen lain untuk React/Next.js + Tailwind."
+---
+
 # Magic UI — Komponen UI Animasi Siap Tempel untuk React/Next.js
 
 ## Apa itu

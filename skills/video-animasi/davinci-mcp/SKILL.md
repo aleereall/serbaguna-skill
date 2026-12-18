@@ -1,3 +1,8 @@
+---
+name: davinci-mcp
+description: "MCP server 37 tool untuk DaVinci Resolve: beat grid, color match ke LUT .cube, loudness EBU R128, FCPXML/EDL. Apache-2.0. Butuh Resolve Free + Python 3.10+ (laptop). Repo kecil (38 stars)."
+---
+
 # davinci-mcp — Agen Mengendalikan DaVinci Resolve (Gratis via File Interchange)
 
 > **PANDUAN SAJA — butuh DaVinci Resolve (Free) terinstall di laptop user + Python 3.10+ + ffmpeg. Repo ini kecil (38 stars): belum teruji luas. Kontrol live butuh Resolve Studio $295 — jalur gratisnya memakai file interchange (FCPXML/EDL/LUT), bukan remote-control.**

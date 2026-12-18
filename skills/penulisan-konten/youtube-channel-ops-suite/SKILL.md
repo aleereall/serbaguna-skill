@@ -1,3 +1,8 @@
+---
+name: youtube-channel-ops-suite
+description: "Loop operasional channel YouTube berbasis agent - skrip dengan 21 formula hook + skor, cut list dari transkrip, comment mining + draf balasan sesuai nada kreator, rencana mingguan 1 long + 1 simple + 3 Shorts, packaging judul-thumbnail, dan scan outlier niche."
+---
+
 # YouTube Channel Ops Suite (Script, Edit List, Comment Mining, Weekly Plan)
 
 Kumpulan perintah skill yang menutup **seluruh loop channel YouTube** — bukan hanya skrip. Polanya diambil dari plugin "youtube agent skill" (11 skill) yang viral di X, ditulis ulang di sini sebagai prosedur yang bisa dijalankan agent mana pun.

@@ -1,3 +1,8 @@
+---
+name: teardown
+description: "Build an interactive 3D simulator of a real machine (engine, landing gear, linkage) as one offline HTML page with live panels, cutaways and an auto tour, then record it frame by frame to 60 fps video. Guide only on this VM (needs laptop + Chromium + GPU)."
+---
+
 # teardown — Simulator 3D Mesin yang Bisa Dibongkar
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh laptop dengan Node.js 20+, Playwright + Chromium, dan GPU (minimal integrated GPU) untuk render video. VM ini tanpa GPU, tanpa Chrome, RAM ~600 MB. Jangan coba install atau render di VM ini.**

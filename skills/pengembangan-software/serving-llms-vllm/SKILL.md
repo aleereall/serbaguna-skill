@@ -1,3 +1,8 @@
+---
+name: serving-llms-vllm
+description: "vLLM: high-throughput LLM serving, OpenAI API, quantization."
+---
+
 # vLLM - High-Performance LLM Serving
 
 ## When to use

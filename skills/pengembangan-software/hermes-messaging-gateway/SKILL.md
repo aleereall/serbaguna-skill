@@ -1,3 +1,8 @@
+---
+name: hermes-messaging-gateway
+description: "Set up or debug a Hermes messaging-gateway connection."
+---
+
 # Hermes Messaging Gateway Setup & Troubleshooting
 
 ## When to use

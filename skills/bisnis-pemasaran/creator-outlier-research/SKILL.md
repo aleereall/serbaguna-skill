@@ -1,3 +1,8 @@
+---
+name: creator-outlier-research
+description: "Riset sistematis konten outlier berkinerja tinggi, pola format viral, dan mining kolom komentar lintas YouTube, TikTok, Instagram, Facebook, dan Reddit."
+---
+
 # Cross-Platform Creator Outlier & Comment Mining Research
 
 Metodologi riset berbasis data untuk menemukan format konten *outlier* (video dengan views jauh di atas rata-rata akun) dan menambang pertanyaan/keberatan nyata audiens di kolom komentar lintas **YouTube, TikTok, Instagram, Facebook, dan Reddit**.

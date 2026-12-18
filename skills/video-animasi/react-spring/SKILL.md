@@ -1,3 +1,8 @@
+---
+name: react-spring
+description: "react-spring / @react-spring/web v10: gerakan UI fisika pegas (useSpring, useTrail, useTransition) untuk React; MIT; prototype rasa gerak untuk Remotion — render final pakai spring() bawaan Remotion agar deterministik."
+---
+
 # react-spring — Gerakan UI Fisika Pegas (React)
 
 ## Apa itu

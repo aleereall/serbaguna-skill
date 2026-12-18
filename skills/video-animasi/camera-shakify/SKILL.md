@@ -1,3 +1,8 @@
+---
+name: camera-shakify
+description: "Add-on Blender untuk camera shake dari data motion-capture asli. Kode GPL-3.0, data shake CC0. v0.5.1 perbaiki bug API Blender 5.0. Panduan saja, pakai di laptop."
+---
+
 # Camera Shakify — Camera Shake Realistis (Hasil Motion-Capture) untuk Blender
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Add-on-nya sendiri tidak butuh GPU.**

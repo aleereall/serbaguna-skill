@@ -1,3 +1,8 @@
+---
+name: video-agent-skills
+description: "Plugin Claude Code open-source (Melvynx/video-agent-skills) untuk Shorts & Reels - skrip/hook, edit klip pendek, caption, transisi, penataan B-roll, dan workflow yang bisa dipakai ulang lintas proyek via /studio-setup."
+---
+
 # Video Agent Skills (Shorts & Reels Studio for Claude Code)
 
 Plugin skill untuk mengubah coding agent menjadi "studio" video pendek: dari skrip dan hook sampai klip 9:16 dengan caption, transisi, dan B-roll — lalu menyimpan workflow tersebut agar bisa dipakai ulang di proyek berikutnya.

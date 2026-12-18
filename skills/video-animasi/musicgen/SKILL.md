@@ -1,3 +1,8 @@
+---
+name: musicgen
+description: "MusicGen (AudioCraft): tulis suasana jadi BGM instrumental; kode MIT tapi WEIGHTS CC-BY-NC 4.0 = NON-KOMERSIAL, jangan untuk Shorts monetisasi; PANDUAN SAJA — butuh GPU 16GB, tidak jalan di VM ini."
+---
+
 # MusicGen — Tulis Suasana, Jadi BGM (Text-to-Music)
 
 > **PANDUAN SAJA — tidak jalan di VM ini. AudioCraft butuh GPU (README: minimal 16 GB VRAM untuk model medium 1.5B; model small 300M butuh ~4 GB). VM ini tanpa GPU dan RAM tersedia hanya ~452 MB. Jalankan di laptop/PC bergpu, sewa GPU cloud, atau pakai demo Hugging Face. Jangan `pip install torch`/audiocraft di VM ini.**

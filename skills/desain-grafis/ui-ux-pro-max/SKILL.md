@@ -1,3 +1,8 @@
+---
+name: ui-ux-pro-max
+description: "Skill desain berbasis data: generator design system dari 194 aturan industri, 80 gaya UI, 194 palet, 74 pasangan font; CLI uipro + search script Python."
+---
+
 # UI UX Pro Max — Mesin Penalaran Desain: 194 Aturan Industri, 80 Gaya, Generator Design System
 
 ## Apa itu

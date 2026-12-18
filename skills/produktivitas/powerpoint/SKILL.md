@@ -1,3 +1,8 @@
+---
+name: powerpoint
+description: "Create, read, edit .pptx decks, slides, notes, templates."
+---
+
 # Powerpoint Skill
 
 Create, read, and edit PowerPoint decks — from-scratch generation with pptxgenjs, template-based editing via direct XML manipulation, speaker notes, charts, and design QA. A `.pptx` is a ZIP archive of XML files.

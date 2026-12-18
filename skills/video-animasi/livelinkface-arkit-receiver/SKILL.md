@@ -1,3 +1,8 @@
+---
+name: livelinkface-arkit-receiver
+description: "Blender add-on: streams 52 ARKit blendshapes from iPhone Live Link Face to shape keys in real time. Guide only on this VM (needs iPhone TrueDepth + Blender 4.5/5.1 on laptop)."
+---
+
 # LiveLinkFace ARKit Receiver — Face Capture iPhone ke Blender
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh iPhone dengan kamera TrueDepth + aplikasi Live Link Face (gratis, Apple) + Blender 4.5/5.1 di laptop user. KALAU USER TIDAK PUNYA iPhone, SKILL INI TIDAK BISA DIPAKAI — jangan buang waktu install; pakai akting manual + shape key (lihat `blender-skills` → `blender-facial-shapekeys`).**

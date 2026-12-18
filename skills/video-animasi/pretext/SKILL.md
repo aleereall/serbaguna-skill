@@ -1,3 +1,8 @@
+---
+name: pretext
+description: "Build creative browser demos with DOM-free text layout."
+---
+
 # Pretext Creative Demos
 
 ## Overview

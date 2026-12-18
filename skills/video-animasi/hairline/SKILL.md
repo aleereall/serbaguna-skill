@@ -1,3 +1,8 @@
+---
+name: hairline
+description: "33 figur garis isometrik yang merespons pointer (MIT, tanpa dependensi) + skill /hairline-create dan /hairline-adopt. Ilustrasi web, bukan video — nilai sebagai aset SVG/still/thumbnail."
+---
+
 # Hairline — Figur Garis Isometrik Interaktif
 
 > Status: **baru dibuat — library ringan, bisa dipakai; validasi screenshot

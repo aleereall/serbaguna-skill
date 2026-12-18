@@ -1,3 +1,8 @@
+---
+name: anime-js
+description: "Anime.js v4: animasi CSS/SVG/DOM/objek JS dengan tween, timeline, dan stagger; MIT; alternatif ringan GSAP di halaman HyperFrames, di-drive per frame via seek."
+---
+
 # Anime.js — Engine Animasi Web Ringan
 
 ## Apa itu

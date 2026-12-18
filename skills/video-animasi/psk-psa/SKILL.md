@@ -1,3 +1,8 @@
+---
+name: psk-psa
+description: "Extension Blender untuk import/export mesh & animasi Unreal PSK/PSA. GPL-3.0, v9.1.3, mendukung Blender 5.0–5.3 eksplisit. Awas: aset game hasil rip bukan aset bebas. Panduan saja, pakai di laptop."
+---
+
 # PSK/PSA — Import & Export Unreal PSK/PSA di Blender
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Add-on-nya sendiri tidak butuh GPU.**

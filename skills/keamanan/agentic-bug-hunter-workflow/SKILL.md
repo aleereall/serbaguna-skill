@@ -1,3 +1,8 @@
+---
+name: agentic-bug-hunter-workflow
+description: "Metodologi bug bounty 5 fase ketat (Scope Lock, Recon, Targeted Hunt, Validation, CVSS/PoC Report) untuk riset keamanan yang sah/authorized."
+---
+
 # Agentic 5-Phase Authorized Bug Bounty Workflow
 
 Kerangka kerja riset bug bounty 5 fase yang disiplin dan *scope-enforced* untuk AI agent & white-hat researcher—memastikan setiap pengujian tetap berada dalam batas izin (*rules of engagement*) dan menghasilkan laporan berkualitas tinggi.

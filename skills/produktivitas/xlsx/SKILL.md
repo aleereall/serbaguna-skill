@@ -1,3 +1,8 @@
+---
+name: xlsx
+description: "Create, read, edit Excel .xlsx spreadsheets and CSVs."
+---
+
 # XLSX Skill
 
 Create, read, and edit Excel workbooks — formulas, formatting, charts, data cleaning, and format conversion. Every formula-bearing output must be recalculated and error-free before delivery.

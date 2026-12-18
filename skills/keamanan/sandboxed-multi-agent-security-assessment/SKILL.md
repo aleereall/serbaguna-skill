@@ -1,3 +1,8 @@
+---
+name: sandboxed-multi-agent-security-assessment
+description: "Arsitektur asesmen keamanan multi-agent terisolasi (Planner + Worker sandbox, shared knowledge graph, dan checklist domain terstruktur untuk pengujian authorized)."
+---
+
 # Sandboxed Multi-Agent Security Assessment & Domain Checklists
 
 Pola arsitektur asesmen keamanan terstruktur menggunakan pembagian peran *Planner + Isolated Worker Agents*, basis pengetahuan bersama untuk mencegah pemindaian duplikat, serta checklist lintas domain untuk pengujian yang sah (*authorized pentest / bug bounty / CTF*).

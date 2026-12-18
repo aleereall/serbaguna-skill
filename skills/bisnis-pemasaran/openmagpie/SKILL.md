@@ -1,3 +1,8 @@
+---
+name: openmagpie
+description: "Social listening lintas platform (self-host, butuh Docker + LLM); proyek sangat muda; panduan saja."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh Docker + LLM + server yang jalan terus
 
 # OpenMagpie

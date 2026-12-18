@@ -1,3 +1,8 @@
+---
+name: comfyui
+description: "Generate images, video, and audio via diffusion workflows."
+---
+
 # ComfyUI
 
 Generate images, video, audio, and 3D content through ComfyUI using the

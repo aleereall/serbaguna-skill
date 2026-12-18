@@ -1,3 +1,8 @@
+---
+name: hermes-telegram-gateway
+description: "Connect Hermes to Telegram as a bot."
+---
+
 # Hermes ↔ Telegram Gateway
 
 Complements the bundled `hermes-agent` skill (which only covers the gateway command

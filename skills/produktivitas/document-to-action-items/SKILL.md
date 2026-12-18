@@ -1,3 +1,8 @@
+---
+name: document-to-action-items
+description: "Extract cited obligations, deadlines, tasks from documents."
+---
+
 # Document to Action Items
 
 Turn documents into cited facts and proposed actions. Extraction is not legal advice, and low-confidence OCR or ambiguous language must remain visible. The `ocr-and-documents` / `pdf` / `docx` skills own extraction mechanics; this skill owns what happens to the extracted content.

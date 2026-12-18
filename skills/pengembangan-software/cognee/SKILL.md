@@ -1,3 +1,8 @@
+---
+name: cognee
+description: "Panduan saja: memori jangka panjang agen AI, full install berat. Cek dulu integrasi Cognee di skill hermes-agent sebelum install terpisah. Pilih satu dari tiga memory/RAG."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh mesin yang lebih besar + LLM
 
 # Cognee — Memori Jangka Panjang untuk Agen AI

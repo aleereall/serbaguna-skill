@@ -1,3 +1,8 @@
+---
+name: roblox-animation
+description: "Animasi Roblox praktis: Shorts blocky R6 di Blender 5.3 (rig, proporsi, wajah/ekspresi, workflow capybluh), animasi in-game di Studio (Animator, KeyframeSequence, FBX, AJU), tool AI resmi, dan daftar asset + lisensi (aman vs abu-abu vs jangan)."
+---
+
 # Roblox Animation — Shorts gaya capybluh di Blender + animasi in-game di Studio
 
 > **Dua dunia, jangan dicampur.** Dunia 1 (jalur utama user): **video Shorts bergaya

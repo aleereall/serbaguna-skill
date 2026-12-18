@@ -1,3 +1,8 @@
+---
+name: short-form-hook-scoring
+description: "Skill menyusun hook 3 detik, membersihkan gaya bahasa AI-slop, memilih hashtag terarah, dan memberi skor 0-100 sebelum upload ke TikTok, IG Reels, YT Shorts, dan FB Reels."
+---
+
 # Short-Form Viral Hook, Anti-Slop Voice & Pre-Upload Scoring
 
 Skill praktis untuk merancang hook 3 detik, menyesuaikan gaya bicara natural (bebas *AI-slop*), dan mengaudit draf video pendek dengan skor objektif **0–100** sebelum diunggah ke **TikTok, Instagram Reels, YouTube Shorts, dan Facebook Reels**.

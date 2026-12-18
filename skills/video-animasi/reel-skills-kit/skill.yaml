@@ -1,0 +1,5 @@
+name: reel-skills-kit
+title: "Reel Skills: Kit + 67 Style Packs — Engine Render 9:16 Node/Chrome/FFmpeg"
+description: "Runtime, local Node/Chrome/FFmpeg renderer, QA validator, starter template, and direct lookup for all 67 reel-skills vertical (9:16) video animation packs. Use when rendering a reel-skills video, copying the starter template, reading a specific style pack's code (story.js / SKILL.md), or running render-video.mjs and qa-video.mjs."
+category: "video-animasi"
+include_in_prompt: false

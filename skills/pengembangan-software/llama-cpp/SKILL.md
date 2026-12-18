@@ -1,3 +1,8 @@
+---
+name: llama-cpp
+description: "llama.cpp local GGUF inference + HF Hub model discovery."
+---
+
 # llama.cpp + GGUF
 
 Use this skill for local GGUF inference, quant selection, or Hugging Face repo discovery for llama.cpp.

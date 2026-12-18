@@ -1,3 +1,8 @@
+---
+name: video-use
+description: "Edit video lewat percakapan: transkrip ElevenLabs Scribe jadi EDL, render ffmpeg, self-eval tiap cut; butuh API key ElevenLabs berbayar."
+---
+
 # video-use — Edit Video dengan Coding Agent
 
 ## Apa itu

@@ -1,3 +1,8 @@
+---
+name: autoclip-shorts-factory
+description: "Pipeline cepat memotong video YouTube panjang jadi klip vertikal 9:16 otomatis (AutoClip MCP, MakeMyClip, EditorVideo MCP, dan generator Shorts) siap upload ke YT/IG/TikTok/FB."
+---
+
 # AutoClip & Short-Form Video Factory (YT → Shorts / Reels / TikTok / FB)
 
 Pipeline praktis berbasis MCP & tool open-source untuk mengubah video YouTube/podcast panjang atau topik singkat menjadi klip vertikal **9:16** lengkap dengan *highlight detection*, subtitle, dan cover siap distribusi ke **YouTube Shorts, TikTok, Instagram Reels, dan Facebook Reels**.

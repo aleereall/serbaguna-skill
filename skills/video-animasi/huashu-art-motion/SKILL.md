@@ -1,3 +1,8 @@
+---
+name: huashu-art-motion
+description: "Animasi seni dengan kode: 36 gaya lukis, 9 tata bahasa explainer (Kurzgesagt/Vox/whiteboard/3Blue1Brown), breakdown referensi, gerbang anti-PPT. MIT. Butuh uv + ffmpeg + Playwright Chromium (laptop)."
+---
+
 # huashu-art-motion — 36 Gaya Seni + 9 Tata Bahasa Explainer, Digambar dengan Kode
 
 > **PANDUAN SAJA — butuh uv + ffmpeg + Playwright Chromium, jadi render jalan di laptop user, bukan di VM ini (tanpa Chrome). Isi skill berbahasa Mandarin; README tersedia juga dalam Bahasa Indonesia (`README.id.md`).**

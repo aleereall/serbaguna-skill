@@ -1,0 +1,5 @@
+name: anatomy-film
+title: "Anatomy Film — Video Explainer Bedah Isometrik 9:16"
+description: "Turn an anatomy-style isometric cutaway figure into a vertical short-form explainer video (TikTok, Instagram Reels, YouTube Shorts; 1080x1920, ~30-40 s) with one uniform AI narrator (Gemini TTS on Vertex), word-synced karaoke captions, a truth-driven animation, synthesized sound design and music, and a critique loop where a model that can watch video (the `agy` CLI, or Gemini on Vertex) judges each cut. Use it whenever someone wants an \"anatomy video\", a \"bedah\"/teardown explainer, a viral science short about how an everyday object works (especially in Indonesian), or wants to reuse the magic com video pipeline, even if they only say \"make another one like the rice cooker video\"."
+category: "video-animasi"
+include_in_prompt: false

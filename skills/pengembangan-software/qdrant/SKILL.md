@@ -1,3 +1,8 @@
+---
+name: qdrant
+description: "Vector database open source untuk pencarian semantik dan RAG: jalan di laptop (bukan VM ini), koleksi kecil, matikan telemetri, jangan expose tanpa auth."
+---
+
 # Qdrant — Vector Database untuk Pencarian Semantik
 
 - Pakai skill ini saat user minta pencarian semantik / RAG: simpan embedding (vektor) lalu cari yang paling mirip — misalnya cari dokumen relevan untuk chatbot.

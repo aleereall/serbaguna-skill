@@ -1,3 +1,8 @@
+---
+name: huginn
+description: "Agen yang memantau sumber lalu bertindak sendiri (email, webhook). Panduan saja; Ruby+DB, ganti login default."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh server + Ruby + database
 
 # Huginn — Agen yang Memantau & Bertindak Sendiri

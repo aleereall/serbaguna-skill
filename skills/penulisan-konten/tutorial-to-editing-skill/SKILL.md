@@ -1,3 +1,8 @@
+---
+name: tutorial-to-editing-skill
+description: "Ubah tutorial editing YouTube (Reels, faceless, Shorts) menjadi SKILL.md yang bisa dipakai ulang - ambil transkrip, ekstrak langkah & setting persis, normalisasi jadi resep FFmpeg/NLE, uji di footage sendiri, dan cantumkan atribusi kreator."
+---
+
 # Tutorial-to-Skill (Turn a YouTube Editing Tutorial into a Reusable Agent Skill)
 
 Pola yang sedang dipakai kreator di X: biarkan agent "menonton" tutorial editing dari awal sampai akhir, ekstrak langkah dan setting persisnya, lalu simpan sebagai **skill** agar gaya edit itu bisa diulang untuk Reels atau video faceless berikutnya.

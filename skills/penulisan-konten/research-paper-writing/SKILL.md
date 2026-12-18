@@ -1,3 +1,8 @@
+---
+name: research-paper-writing
+description: "Write ML papers for NeurIPS/ICML/ICLR: design→submit."
+---
+
 # Research Paper Writing Pipeline
 
 End-to-end pipeline for producing publication-ready ML/AI research papers targeting **NeurIPS, ICML, ICLR, ACL, AAAI, and COLM**. This skill covers the full research lifecycle: experiment design, execution, monitoring, analysis, paper writing, review, revision, and submission.

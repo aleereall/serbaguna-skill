@@ -1,3 +1,8 @@
+---
+name: node-red
+description: "Automation low-code berbasis flow visual; wajib adminAuth sebelum expose ke internet."
+---
+
 # Node-RED — Workflow Visual (Low-Code)
 
 ## Apa itu

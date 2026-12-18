@@ -1,3 +1,8 @@
+---
+name: activepieces
+description: "Sambung aplikasi/webhook/MCP jadi workflow otomatis. Panduan saja; butuh DB/queue, cek LICENSE dulu."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh server + database/queue (PostgreSQL, Redis)
 
 # Activepieces — Automation No-Code (Zapier Open Source)

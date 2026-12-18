@@ -1,3 +1,8 @@
+---
+name: ltx-video
+description: "Model AI video DiT Lightricks v0.9.x (LEGACY, diganti LTX-2/2.5): text-to-video, image-to-video, video hingga 60 detik. Panduan saja — tidak jalan di VM; model 2B distilled jalan di RTX 3050 8 GB."
+---
+
 # LTX-Video — Text/Image-to-Video AI (Lightricks)
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh GPU NVIDIA + CUDA (laptop user) atau layanan cloud. Jangan coba install atau generate di VM ini (tanpa GPU, tanpa Chrome, RAM ~600 MB).**

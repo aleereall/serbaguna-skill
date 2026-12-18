@@ -1,3 +1,8 @@
+---
+name: unattended-video-editing-room
+description: "Pipeline post-production lokal otomatis untuk potong jeda sunyi, caption per kata, deteksi scene, inspeksi frame visual, dan ekspor lewat OTIO/NLE MCP/FFmpeg."
+---
+
 # Unattended Local Video Editing Room
 
 Pipeline post-production otomatis berbasis agen lokal untuk mengubah footage mentah menjadi hasil edit siap tayang (**Footage → silence cut → word timing → scene cuts → grade → render**) tanpa editing manual yang repetitif.

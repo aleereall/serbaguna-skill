@@ -1,3 +1,8 @@
+---
+name: hunyuan3d
+description: "Ubah gambar menjadi aset 3D (shape + tekstur) dengan model Tencent Hunyuan3D-2. Panduan saja — butuh GPU 6 GB (shape) / 16 GB (shape+tekstur)."
+---
+
 # Hunyuan3D
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh GPU 6 GB (shape saja) / 16 GB (shape + tekstur).**

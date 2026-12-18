@@ -1,3 +1,8 @@
+---
+name: d3
+description: "D3.js v7: visualisasi data kustom (scale, shape, force graph, axis) untuk grafik bergerak di Shorts edukasi; ISC; SVG-native; pakai sebagai fungsi murni dari t, jangan d3.transition, agar deterministik."
+---
+
 # D3 — Grafik Bergerak & Visualisasi Data (Data-Driven Documents)
 
 ## Apa itu

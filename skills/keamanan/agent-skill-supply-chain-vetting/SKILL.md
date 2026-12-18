@@ -1,3 +1,8 @@
+---
+name: agent-skill-supply-chain-vetting
+description: "Periksa skill/plugin/MCP agent dari internet sebelum dipercaya (NVIDIA SkillSpector), lalu pasang guardrail perintah destruktif (Safety Net) dan auto-approve bash yang aman (Dippy) untuk Claude Code/Codex."
+---
+
 # Agent Skill Supply-Chain Vetting & Guardrails
 
 Skill dan MCP server sekarang dipasang semudah `npx skills add ...`. Itu juga berarti satu `SKILL.md` atau script bawaan yang jahat bisa membaca `~/.ssh`, mengirim token, atau menjalankan `rm -rf`. Skill ini merangkum pola defensif yang sedang ramai di X: **scan dulu, pasang guardrail, baru beri izin.**

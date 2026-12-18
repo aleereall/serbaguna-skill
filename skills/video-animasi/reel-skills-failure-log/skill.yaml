@@ -1,0 +1,5 @@
+name: reel-skills-failure-log
+title: "Reel Skills: Failure Log — Diagnosa Masalah Render Video Kode"
+description: "Known failures when building and rendering code-driven vertical video, each with symptom, cause and fix. Read when a render looks wrong, a preview differs from the render, or a style looks off. Add new entries when you find one."
+category: "video-animasi"
+include_in_prompt: false

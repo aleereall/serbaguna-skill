@@ -1,3 +1,8 @@
+---
+name: create-logo-motion
+description: "Skill Codex/Claude open-source untuk animasi logo brand - eksplorasi konsep ImageGen, rekonstruksi path SVG yang bisa diedit, render frame-by-frame Python + FFmpeg (preview 1080p60, ekspor 4K 120fps) dengan kontrol config.json."
+---
+
 # Create Logo Motion (SVG Path + FFmpeg Logo Animation)
 
 Skill agent untuk membuat **animasi logo brand** (logo reveal, ripple, stroke draw) tanpa After Effects: konsep visual → path SVG bersih → render deterministik dengan Python + FFmpeg.

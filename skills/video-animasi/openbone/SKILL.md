@@ -1,3 +1,8 @@
+---
+name: openbone
+description: "Animasi karakter 2D berbasis tulang + MCP (Open Bone). Panduan saja — repo sangat muda, 2D saja, audit dulu."
+---
+
 # Open Bone
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh laptop + Node.js/Python (sesuai README repo). Repo sangat muda — audit dulu.**

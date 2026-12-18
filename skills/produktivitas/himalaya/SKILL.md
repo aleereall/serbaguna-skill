@@ -1,3 +1,8 @@
+---
+name: himalaya
+description: "Himalaya CLI: IMAP/SMTP email from terminal."
+---
+
 # Himalaya Email CLI
 
 Himalaya is a CLI email client that lets you manage emails from the terminal using IMAP, SMTP, Notmuch, or Sendmail backends.

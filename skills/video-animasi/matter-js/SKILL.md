@@ -1,3 +1,8 @@
+---
+name: matter-js
+description: "Matter.js 0.20.0: simulasi fisika 2D rigid-body (gravitasi, tabrakan, constraint) untuk shot fisika di HyperFrames; MIT; CPU-only; step manual 1/60 dtk per frame agar deterministik."
+---
+
 # matter-js — Fisika 2D (Jatuh, Mantul, Tabrakan)
 
 ## Apa itu

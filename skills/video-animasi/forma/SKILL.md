@@ -1,3 +1,8 @@
+---
+name: forma
+description: "Forma: engine modeling 3D headless pure-Rust (GPL-3.0) untuk prototyping prop/set blocky via bahasa Forma-Pipe; eval milidetik tanpa GPU, ekspor .glb/.stl/.obj/.step + render PNG dan blueprint SVG; dites di VM via npx (flange + pos ronda, WT=ok NM=0)."
+---
+
 # Forma — Prototyping Prop/Set 3D Tanpa Blender
 
 ## Apa itu

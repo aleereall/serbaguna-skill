@@ -1,3 +1,8 @@
+---
+name: requesting-code-review
+description: "Pre-commit review: security scan, quality gates, auto-fix."
+---
+
 # Pre-Commit Code Verification
 
 Automated verification pipeline before code lands. Static scans, baseline-aware

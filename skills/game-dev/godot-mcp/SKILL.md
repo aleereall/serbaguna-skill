@@ -1,3 +1,8 @@
+---
+name: godot-mcp
+description: "Hubungkan coding agent ke Godot Engine lewat MCP. Panduan saja — build dari source, jangan via npx (npm 0.1.1 tanpa fix keamanan issue #95)."
+---
+
 # Godot MCP
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh laptop + Godot + Node.js (build dari source). Jangan install via npx.**

@@ -1,3 +1,8 @@
+---
+name: remotion
+description: "Programmatic video with React: frame-pure compositions, Studio, render. Guide only on this VM (needs Node + headless Chromium)."
+---
+
 # Remotion — Engine Video dari Kode React
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh Node.js + headless Chromium (~150 MB) + FFmpeg dan RAM/CPU besar untuk render per-frame. VM ini tanpa Chrome dan RAM available ~600 MB. Render di laptop/PC user atau mesin render, bukan di VM ini. Jangan coba install runtime-nya di VM.**

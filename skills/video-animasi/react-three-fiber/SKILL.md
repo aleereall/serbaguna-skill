@@ -1,3 +1,8 @@
+---
+name: react-three-fiber
+description: "React renderer for three.js: build 3D scenes declaratively with JSX components, Canvas, useFrame and pointer events. Layer on top of three.js, not a replacement. Guide only on this VM (needs WebGL/GPU)."
+---
+
 # React Three Fiber — React Renderer untuk three.js
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh browser dengan WebGL/GPU (laptop) dan/atau headless Chrome untuk render frame. Jangan coba install atau render di VM ini (tanpa GPU, tanpa Chrome, RAM ~600 MB).**

@@ -1,3 +1,8 @@
+---
+name: stickman-video-director
+description: "Panduan workflow video animasi stickman via AI agent; butuh budget Google Flow/API + langganan agent, 16 style."
+---
+
 # Stickman Video Director — Video Animasi Stickman via AI Agent
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh budget Google Flow/API + langganan agent.**

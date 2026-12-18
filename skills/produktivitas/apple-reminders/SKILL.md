@@ -1,3 +1,8 @@
+---
+name: apple-reminders
+description: "Apple Reminders via remindctl: add, list, complete."
+---
+
 # Apple Reminders
 
 Use `remindctl` to manage Apple Reminders directly from the terminal. Tasks sync across all Apple devices via iCloud.

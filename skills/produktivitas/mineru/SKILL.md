@@ -1,3 +1,8 @@
+---
+name: mineru
+description: "Konversi PDF kompleks (rumus, tabel) ke Markdown/JSON. Panduan saja; lisensi bersyarat + telemetri on by-default."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh laptop/server + model ML berat
 
 # MinerU — PDF Rumit jadi Markdown/JSON

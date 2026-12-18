@@ -1,3 +1,8 @@
+---
+name: remotion-skills
+description: "Kumpulan resmi 14 skill Remotion (create, markup, studio, render, captions, maps, dst). Video sebagai kode React; render butuh Node + headless Chromium."
+---
+
 # Remotion Skills — 14 Skill Resmi Video Remotion
 
 > Status: **skill Markdown siap dipakai; render Remotion butuh Node.js +

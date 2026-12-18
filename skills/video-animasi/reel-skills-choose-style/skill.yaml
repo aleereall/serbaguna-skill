@@ -1,0 +1,5 @@
+name: reel-skills-choose-style
+title: "Reel Skills: Choose Style — Pemilih 67 Gaya Video Vertikal 9:16"
+description: "Pick a video look from the reel-skills catalogue. Use when the user wants a vertical video but has not chosen a style, asks \"what style should this be\", or gives a topic and wants options. Asks up to four questions, then shows three candidates with their storyboards."
+category: "video-animasi"
+include_in_prompt: false

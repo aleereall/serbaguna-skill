@@ -1,3 +1,8 @@
+---
+name: impeccable
+description: "Perintah desain, critique, audit, dan detektor AI slop deterministik untuk agen coding; tanpa API key."
+---
+
 # Impeccable — Kosakata Desain & Umpan Balik Senior Designer untuk Coding Agent
 
 ## Apa itu

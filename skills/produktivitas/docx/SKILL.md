@@ -1,3 +1,8 @@
+---
+name: docx
+description: "Create, read, edit Word .docx documents and templates."
+---
+
 # DOCX Skill
 
 Create, read, and edit Word documents — reports, memos, letters, letterheads, tables of contents, tracked changes (redlining), and comments. A `.docx` is a ZIP archive of XML files; this skill covers both the high-level creation path and surgical XML editing.

@@ -1,3 +1,8 @@
+---
+name: uvgami
+description: "Add-on Blender untuk auto UV unwrap (OptCuts, xatlas, PartUV). GPL-3.0, CI diuji di Blender 5.3. Peringatan: PartUV tidak boleh dipakai komersial (lisensi NVIDIA). Panduan saja, pakai di laptop."
+---
+
 # UVgami — Automatic UV Unwrapping untuk Blender
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Engine-nya CPU-only, tidak butuh GPU.**

@@ -1,3 +1,8 @@
+---
+name: lygia
+description: "LYGIA shader library: granular reusable functions in GLSL, HLSL, Metal, WGSL, WESL and CUDA. Guide only on this VM (shaders need a GPU to execute). Note: Prosperity License — noncommercial free, commercial use 30-day trial only."
+---
+
 # LYGIA — Library Shader Granular Multi-Bahasa
 
 > **PANDUAN SAJA — ini library berupa file teks shader, bukan aplikasi. Tidak ada yang bisa "dijalankan" di VM ini (shader butuh GPU/browser dengan WebGL/WebGPU untuk dieksekusi; VM ini tanpa GPU, tanpa Chrome, RAM ~600 MB). Yang bisa dilakukan di VM: membaca, me-resolve `#include`, dan membundle kode shader sebagai teks untuk dipakai di laptop.**

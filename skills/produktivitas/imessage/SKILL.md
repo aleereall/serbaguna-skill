@@ -1,3 +1,8 @@
+---
+name: imessage
+description: "Send and receive iMessages/SMS via the imsg CLI on macOS."
+---
+
 # iMessage
 
 Use `imsg` to read and send iMessage/SMS via macOS Messages.app.

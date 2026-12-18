@@ -1,3 +1,8 @@
+---
+name: windmill
+description: "Script Python/TypeScript jadi API, jadwal, dan workflow. Panduan saja; AGPLv3, berat, butuh Docker+DB."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh server berat (Docker + DB) + baca lisensi dulu
 
 # Windmill — Script jadi API, Jadwal & Workflow

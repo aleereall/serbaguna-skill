@@ -1,3 +1,8 @@
+---
+name: ace-step
+description: "Panduan text-to-music open-source; butuh CUDA GPU, tidak jalan di VM ini."
+---
+
 # ACE-Step — Generate Lagu dari Teks (Text-to-Music)
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh CUDA GPU.**

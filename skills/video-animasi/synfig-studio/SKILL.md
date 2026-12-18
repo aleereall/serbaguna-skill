@@ -1,3 +1,8 @@
+---
+name: synfig-studio
+description: "Animasi 2D vector dengan tweening dan bone rigging di Synfig Studio. Panduan saja — laptop, CPU-only."
+---
+
 # Synfig Studio
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh laptop (install desktop).**

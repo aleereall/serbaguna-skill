@@ -1,3 +1,8 @@
+---
+name: crawl4ai
+description: "Ubah website jadi Markdown siap dibaca LLM; panduan saja di VM ini (butuh browser + Docker opsional)."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh Python + browser headless (Playwright) dan, untuk mode server, Docker
 
 # Crawl4AI

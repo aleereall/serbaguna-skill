@@ -1,3 +1,8 @@
+---
+name: scrapling
+description: "Scraping website dinamis dengan output Markdown bersih; panduan saja di VM ini."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh Python + dependensi browser (cek kebutuhan runtime di repo)
 
 # Scrapling

@@ -1,3 +1,8 @@
+---
+name: trendradar
+description: "Pantau trending dan RSS dengan notifikasi Telegram; fokus platform China; panduan saja di VM ini."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh Python + akun Telegram + akses ke NewsNow API
 
 # TrendRadar

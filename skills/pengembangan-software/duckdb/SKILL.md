@@ -1,3 +1,8 @@
+---
+name: duckdb
+description: "Database analitik in-process tanpa server: query CSV, JSON, Parquet, dan Excel langsung dengan SQL lewat CLI atau Python."
+---
+
 # DuckDB — Query CSV/JSON/Parquet Pakai SQL, Tanpa Server
 
 - Pakai skill ini saat user minta analisis data cepat: query file CSV, JSON, Parquet, atau Excel langsung dengan SQL — tanpa install database server.

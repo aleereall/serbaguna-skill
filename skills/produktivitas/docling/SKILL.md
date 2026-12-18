@@ -1,3 +1,8 @@
+---
+name: docling
+description: "Konversi PDF/DOCX/PPTX ke Markdown/JSON terstruktur (tabel ikut kebaca). Panduan saja, butuh RAM 2-8 GB."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh RAM min. 2 GB (praktis 8 GB) + Python
 
 # Docling — Baca Dokumen Lengkap (PDF/DOCX/PPTX)

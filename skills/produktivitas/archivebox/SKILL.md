@@ -1,3 +1,8 @@
+---
+name: archivebox
+description: "Arsip halaman web lengkap untuk referensi jangka panjang; panduan saja di VM ini (disk bloat)."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh Docker + disk besar (arsip membengkak kalau massal)
 
 # ArchiveBox

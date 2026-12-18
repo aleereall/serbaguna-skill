@@ -1,3 +1,8 @@
+---
+name: evaluating-llms-harness
+description: "lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.)."
+---
+
 # lm-evaluation-harness - LLM Benchmarking
 
 ## What's inside

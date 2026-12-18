@@ -1,3 +1,8 @@
+---
+name: searxng
+description: "Mesin pencari self-host yang menggabungkan banyak sumber tanpa tracking; panduan saja di VM ini."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh server + Docker + maintenance instance
 
 # SearXNG

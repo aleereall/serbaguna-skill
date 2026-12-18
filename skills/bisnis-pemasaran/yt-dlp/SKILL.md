@@ -1,3 +1,8 @@
+---
+name: yt-dlp
+description: "Download video, audio, subtitle, dan metadata dari YouTube dan ratusan situs lain via CLI ringan."
+---
+
 # yt-dlp
 
 ## Apa itu

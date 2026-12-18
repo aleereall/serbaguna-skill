@@ -1,3 +1,8 @@
+---
+name: pdf
+description: "Create, merge, split, fill, and secure PDF files."
+---
+
 # PDF Skill
 
 Create, combine, split, transform, and secure PDF files — merging, page manipulation, form filling, watermarks, encryption, and text/table extraction. For heavy text extraction from scanned documents prefer the `ocr-and-documents` skill; for natural-language edits to existing PDF text prefer `nano-pdf`.

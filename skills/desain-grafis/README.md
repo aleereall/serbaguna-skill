@@ -2,13 +2,14 @@
 
 > UI/UX, aset visual, ilustrasi, dan sistem desain
 
-Total skill di kategori ini: **19**.
+Total skill di kategori ini: **20**.
 
 | Skill | Deskripsi |
 |---|---|
 | [`architecture-diagram`](architecture-diagram/) | Dark-themed SVG architecture/cloud/infra diagrams as HTML. |
 | [`ascii-art`](ascii-art/) | ASCII art: pyfiglet, cowsay, boxes, image-to-ascii. |
 | [`baoyu-infographic`](baoyu-infographic/) | Infographics: 21 layouts x 21 styles (信息图, 可视化). |
+| [`brand-intake`](brand-intake/) | The setup step every other skill in this pack reads. A short interview plus 3 to 5 reference frames becomes two files in your project, brand.md (who you are, what you sell, y… |
 | [`claude-design`](claude-design/) | Design one-off HTML artifacts (landing, deck, prototype). |
 | [`design-md`](design-md/) | Author/validate/export Google's DESIGN.md token spec files. |
 | [`excalidraw`](excalidraw/) | Hand-drawn Excalidraw JSON diagrams (arch, flow, seq). |

@@ -1,3 +1,8 @@
+---
+name: video-production-playbook
+description: "Alur kerja membuat video dengan agen AI tanpa prompt gacha: pilih jalur generatif atau kode, pecah per segmen 10 detik dengan frame terakhir, ubah satu variabel per iterasi, lalu finishing dengan upscale, RIFE, FFmpeg dan QC."
+---
+
 # Video Production Playbook — Pilih Jalur, Rantai 10 Detik, Finishing
 
 > Markdown saja, tanpa runtime. Skill ini memilih jalur dan mengatur alurnya; langkah teknis merujuk ke skill lain di kategori ini.

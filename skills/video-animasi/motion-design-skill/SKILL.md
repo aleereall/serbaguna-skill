@@ -1,3 +1,8 @@
+---
+name: motion-design-skill
+description: "Prinsip motion design universal untuk agen AI (LottieFiles, MIT, Markdown saja): timing, easing, koreografi, 12 prinsip Disney adaptasi UI."
+---
+
 # Motion Design Skill — Prinsip Motion untuk Agen AI
 
 > Status: **siap dipakai di VM ini** — Markdown saja, tanpa runtime, tanpa install berat.

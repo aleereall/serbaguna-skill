@@ -1,3 +1,8 @@
+---
+name: ffmpeg
+description: "Resep baku delivery video (mux VO+SFX+musik, loudnorm, 1080x1920/1920x1080, libx264 yuv420p + faststart) dan QC ffprobe; terinstall 8.1.2 di VM."
+---
+
 # FFmpeg — Encoding & Delivery (Resep Baku)
 
 > Verdict: **wajib — fondasi tahap akhir semua video.**

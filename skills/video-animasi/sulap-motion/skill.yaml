@@ -1,0 +1,5 @@
+name: sulap-motion
+title: "Sulap Motion — 90 Gaya Motion Graphics HTML + GSAP ke MP4"
+description: "Skill pembuat video motion graphic lewat percakapan — iklan dan promo produk, opener, intro atau outro kanal, bumper, kinetic typography, demo aplikasi/SaaS, serta video explainer dalam 90 gaya (kartun, sketsa, aksi kontinu, dunia 3D, pixel art, lukisan cat, papan tulis, manga, kuis, grafik data, dan lainnya) dalam rasio 16:9, 9:16, atau 1:1. Dibangun dengan HTML + CSS + GSAP, diberi voiceover dan efek suara ElevenLabs, lalu diekspor menjadi MP4 bersuara (Python + Chrome/Edge + ffmpeg, tanpa Remotion). Pakai saat user meminta video promo/iklan, opener/intro/outro kanal, bumper, kinetic typography, demo aplikasi, explainer bergaya, ingin mengubah animasi web (HTML/GSAP) menjadi MP4, atau merasa animasinya \"kayak PPT\". Untuk video vertikal bergaya katalog reel-skills, pertimbangkan reel-skills-choose-style lebih dulu."
+category: "video-animasi"
+include_in_prompt: false

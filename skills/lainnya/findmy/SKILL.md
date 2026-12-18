@@ -1,3 +1,8 @@
+---
+name: findmy
+description: "Track Apple devices/AirTags via FindMy.app on macOS."
+---
+
 # Find My (Apple)
 
 Track Apple devices and AirTags via the FindMy.app on macOS. Since Apple doesn't

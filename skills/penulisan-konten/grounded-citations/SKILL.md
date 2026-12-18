@@ -1,3 +1,8 @@
+---
+name: grounded-citations
+description: "Ground answers and documents in cited, verifiable sources."
+---
+
 # Grounded Citations
 
 Every claim taken from an outside source gets an inline numbered citation and a

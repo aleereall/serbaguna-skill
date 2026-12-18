@@ -1,3 +1,8 @@
+---
+name: gif-search
+description: "Search/download GIFs from Tenor via curl + jq."
+---
+
 # GIF Search (Tenor API)
 
 Search and download GIFs directly via the Tenor API using curl. No extra tools needed.

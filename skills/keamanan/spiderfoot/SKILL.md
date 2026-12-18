@@ -1,3 +1,8 @@
+---
+name: spiderfoot
+description: "Kumpulkan data OSINT otomatis dari banyak sumber; panduan saja (v4.0 dari 2022); modul aktif hanya in-scope."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh Python + banyak API key; jalankan di lab sendiri
 
 # SpiderFoot

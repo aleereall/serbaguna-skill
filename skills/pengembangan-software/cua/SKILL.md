@@ -1,3 +1,8 @@
+---
+name: cua
+description: "Give agents full desktops and sandboxes with Cua Spaces, Cua Driver, Lume, and the Cua SDK, and choose the right part for the machine in front of you."
+---
+
 # Cua Computer Use Spaces Driver and SDK
 
 - Use this skill when the user asks for full desktops for agents, desktop automation on macOS, Windows, or Linux, sandboxed computers for training and evaluation, or local VMs on Apple Silicon.

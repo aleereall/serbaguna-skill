@@ -1,3 +1,8 @@
+---
+name: moviepy
+description: "Potong, gabung, overlay teks/gambar, dan komposit video lewat Python; terverifikasi 2.2.1 di venv video-env VM ini (render klip tes berhasil)."
+---
+
 # MoviePy — Edit Video dengan Kode Python
 
 > Status: **TERVERIFIKASI jalan di VM ini (27 Nov 2026).** MoviePy 2.2.1

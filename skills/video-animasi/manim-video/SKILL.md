@@ -1,3 +1,8 @@
+---
+name: manim-video
+description: "Manim CE animations: 3Blue1Brown math/algo videos."
+---
+
 # Manim Video Production Pipeline
 
 ## When to use

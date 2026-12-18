@@ -1,3 +1,8 @@
+---
+name: blender-skills
+description: "28 tested Blender 5.3 agent skills: modeling, UVs, PBR, baking, rigging, animation, export (Roblox/Unity/Unreal/Godot), rendering and QA. Guide only on this VM (needs Blender 5.2+ on laptop)."
+---
+
 # blender-skills — 28 Workflow Blender 5.3 sebagai Skill Agen AI
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender 5.2 LTS+ di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Skrip-skripnya jalan di laptop lewat Blender headless atau lewat MCP di Blender yang sedang terbuka.**

@@ -1,3 +1,8 @@
+---
+name: changedetection-io
+description: "Dapat notifikasi tiap halaman web berubah; pantau halaman bounty, docs, dan harga (mode HTML statis)."
+---
+
 # changedetection.io
 
 ## Apa itu

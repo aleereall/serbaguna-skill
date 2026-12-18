@@ -1,3 +1,8 @@
+---
+name: pixelorama
+description: "Gambar pixel art, animasi sprite, dan export sprite sheet untuk game dengan Pixelorama. Laptop, CPU-only, tanpa GPU."
+---
+
 # Pixelorama
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh laptop (install desktop). CPU-only, tanpa GPU — satu-satunya skill di kelompok ini yang bisa jalan di laptop biasa.**

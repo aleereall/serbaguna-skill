@@ -1,3 +1,8 @@
+---
+name: crypto-farming-ops
+description: "Use when tracking or executing crypto farming tasks."
+---
+
 # Crypto Farming Operations
 
 Manage crypto opportunities (testnet, whitelist, waitlist, airdrop, NFT mint) with Excel tracking, wallet generation, RPC endpoints, and bulk execution.

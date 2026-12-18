@@ -1,3 +1,8 @@
+---
+name: design-md
+description: "Author/validate/export Google's DESIGN.md token spec files."
+---
+
 # DESIGN.md Skill
 
 DESIGN.md is Google's open spec (Apache-2.0, `google-labs-code/design.md`) for

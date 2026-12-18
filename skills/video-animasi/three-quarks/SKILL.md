@@ -1,3 +1,8 @@
+---
+name: three-quarks
+description: "three.js particle system and VFX: sparks, smoke, trails, explosions. Guide only on this VM (needs WebGL/GPU)."
+---
+
 # three.quarks — Particle System / VFX untuk three.js
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh browser dengan WebGL/GPU (laptop) dan/atau headless Chrome untuk render frame. Jangan coba install atau render di VM ini (tanpa GPU, tanpa Chrome, RAM ~600 MB).**

@@ -1,3 +1,8 @@
+---
+name: lightrag
+description: "Panduan saja: RAG dokumen + knowledge graph, full install berat. Wajib HOST=127.0.0.1 atau LIGHTRAG_API_KEY — server default bind 0.0.0.0 tanpa auth. Pilih satu dari tiga memory/RAG."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh mesin yang lebih besar + LLM
 
 # LightRAG — RAG Dokumen + Knowledge Graph

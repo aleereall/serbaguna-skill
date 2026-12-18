@@ -1,3 +1,8 @@
+---
+name: taste-skill
+description: "Agent skill that builds professional company websites at figma.com/x.ai level: one design system, real photos and product UI, browser checker and finish gate. Guide only on this VM (needs Node 22+ and Chrome on laptop)."
+---
+
 # taste-skill — Anti-Slop Frontend: Website Perusahaan Setara figma.com / x.ai
 
 > **PANDUAN SAJA — tidak jalan penuh di VM ini. Skill ini butuh Node 22+ dan Chrome/Edge/Chromium untuk checker + finish gate di browser asli; VM ini tanpa Chrome. Panduan desainnya bisa dibaca di VM, tapi build + verifikasi browser harus di laptop.**

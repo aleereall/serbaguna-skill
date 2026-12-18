@@ -1,3 +1,8 @@
+---
+name: tweakpane
+description: "Compact GUI for fine-tuning scene parameters live in the browser preview; remove before final render."
+---
+
 # Tweakpane — Panel Kontrol Live untuk Tuning Parameter Scene
 
 ## Apa itu

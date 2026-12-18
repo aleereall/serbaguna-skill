@@ -1,3 +1,8 @@
+---
+name: supabase
+description: "Backend Postgres + auth + storage lewat Supabase Cloud (bukan self-host): setup project, client, dan RLS dari hari pertama. Jangan tulis service_role key di mana pun."
+---
+
 # Supabase — Backend: Database, Auth, Storage
 
 - Pakai skill ini saat user minta backend cepat: database Postgres, login/auth, storage file, atau API otomatis — tanpa nulis server sendiri.

@@ -1,3 +1,8 @@
+---
+name: tissue
+description: "Add-on Blender untuk tessellate, dual mesh, dan reaction-diffusion (ornamen & pola organik di atas mesh). GPL-3.0, test suite jalan di Blender 5.0–5.2 + beta. Panduan saja, pakai di laptop."
+---
+
 # Tissue — Computational Design untuk Blender (Tessellate, Dual Mesh, Reaction-Diffusion)
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Add-on-nya sendiri tidak butuh GPU (akselerasi Numba opsional, CPU).**

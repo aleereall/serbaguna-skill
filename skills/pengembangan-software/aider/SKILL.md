@@ -1,3 +1,8 @@
+---
+name: aider
+description: "Edit kode bareng AI dari terminal (CLI pair programming, git-centric): install aider-chat, atur API key LLM, dan review diff sebelum commit."
+---
+
 # Aider — Pair Programming di Terminal
 
 - Pakai skill ini saat user minta bantuan coding lewat CLI: edit file bareng AI, commit ke git, atau refactor kode dari terminal.

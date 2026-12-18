@@ -1,3 +1,8 @@
+---
+name: slidev
+description: "Presentasi interaktif dari Markdown + Vue; export PDF butuh Playwright-Chromium. Panduan saja."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh laptop + Node.js + Playwright-Chromium untuk export
 
 # Slidev — Presentasi Markdown + Vue

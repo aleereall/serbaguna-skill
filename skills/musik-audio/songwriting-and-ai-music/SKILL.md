@@ -1,3 +1,8 @@
+---
+name: songwriting-and-ai-music
+description: "Songwriting craft and Suno AI music prompts."
+---
+
 # Songwriting & AI Music Generation
 
 Everything here is a GUIDELINE, not a rule. Art breaks rules on purpose.

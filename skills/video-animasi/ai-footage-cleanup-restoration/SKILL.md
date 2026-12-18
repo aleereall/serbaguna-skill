@@ -1,3 +1,8 @@
+---
+name: ai-footage-cleanup-restoration
+description: "Rangkaian lokal untuk membersihkan footage sebelum edit - hapus objek/watermark sendiri dengan SAM 2 + ProPainter, pisah vokal/musik dengan demucs, hapus latar dengan rembg, upscale Real-ESRGAN, lalu QC FFmpeg; butuh GPU untuk hasil cepat."
+---
+
 # AI Footage Cleanup & Restoration (Object Removal, Stems, Upscale)
 
 Lapisan "polish" yang sering dilewatkan dalam stack editing AI: membersihkan footage **sebelum** dipotong dan diberi caption. Skill ini merangkai tool open-source yang muncul di thread stack editing gratis di X menjadi satu alur yang bisa dijalankan agent.

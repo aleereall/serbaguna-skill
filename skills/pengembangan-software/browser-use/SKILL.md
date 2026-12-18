@@ -1,3 +1,8 @@
+---
+name: browser-use
+description: "Run an AI agent in a real browser with Browser Use, using the cloud agent or a local browser with your own model."
+---
+
 # Browser Use AI Browser Agent
 
 - Use this skill when the user asks an agent to do a multi-step task in a real browser, such as booking, shopping, filling a form, or scraping a site that needs JavaScript.

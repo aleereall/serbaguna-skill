@@ -1,3 +1,8 @@
+---
+name: video-encoding-quality
+description: "Kualitas akhir terukur: skor VMAF (Netflix) untuk menilai encode vs master, dan SVT-AV1 untuk encode AV1 kualitas tertinggi sebelum upload. Panduan saja, ukur & encode di laptop."
+---
+
 # Video Encoding Quality — Ukur & Encode Video Final dengan VMAF + SVT-AV1
 
 > **PANDUAN SAJA — pengukuran dan encode jalan di laptop user.** FFmpeg di VM ini kemungkinan tidak dikompilasi dengan `libvmaf`/`libsvtav1`; jangan andalkan VM untuk langkah ini. Render dan ukur di laptop (Ryzen 5, RTX 3050, 16 GB).

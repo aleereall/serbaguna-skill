@@ -1,3 +1,8 @@
+---
+name: leomoon-lightstudio
+description: "Sistem lighting studio Blender: light profile, per-lampu, light linking, export EXR HDRI. GPL-3.0, gratis penuh (Blender Market hanya donasi), dites di Blender 5.1.1. Panduan saja, pakai di laptop."
+---
+
 # LeoMoon LightStudio — Sistem Lighting Studio untuk Blender
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Setup lighting-nya tidak butuh GPU; render Cycles tetap lebih cepat dengan GPU (RTX 3050 user).**

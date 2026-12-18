@@ -1,3 +1,8 @@
+---
+name: kokoro
+description: "TTS open-source 82M parameter, CPU, Apache 2.0; HANYA voice-over Bahasa Inggris, Bahasa Indonesia tidak didukung."
+---
+
 # Kokoro — Text-to-Speech Ringan (CPU, 82M parameter)
 
 > Status: **bisa jalan di CPU** — runtime tidak dites di VM ini (terlalu

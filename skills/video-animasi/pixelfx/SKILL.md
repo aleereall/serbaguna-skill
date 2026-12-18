@@ -1,3 +1,8 @@
+---
+name: pixelfx
+description: "244 efek pixel art + skill Claude Code + data acting (wind-up, freeze on contact, recovery). Ekspor sprite sheet untuk engine apa pun. MIT, deterministik, tanpa GPU."
+---
+
 # pixelfx — 244 Efek Pixel Art + "Acting": Wind-up, Freeze, Recovery
 
 > **Bisa jalan di VM ini untuk render sprite sheet (Node + canvas CPU, tanpa GPU). Preview interaktif butuh browser; render sheet-nya deterministik dan ringan.**

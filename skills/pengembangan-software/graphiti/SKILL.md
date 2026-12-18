@@ -1,3 +1,8 @@
+---
+name: graphiti
+description: "Panduan saja: knowledge graph temporal untuk memori agen, butuh Neo4j/FalkorDB + LLM. Pilih satu dari tiga memory/RAG: Graphiti ATAU LightRAG ATAU Cognee."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh Neo4j/FalkorDB + mesin yang lebih besar
 
 # Graphiti — Knowledge Graph Temporal untuk Agen

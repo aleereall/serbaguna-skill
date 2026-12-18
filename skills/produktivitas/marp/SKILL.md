@@ -1,3 +1,8 @@
+---
+name: marp
+description: "Ubah Markdown jadi slide HTML/PDF/PPTX dengan Marp CLI."
+---
+
 # Marp — Slide dari Markdown
 
 ## Apa itu

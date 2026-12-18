@@ -1,3 +1,8 @@
+---
+name: computer-use
+description: "'Drive the user''s desktop in the background — clicking, typing,"
+---
+
 # Computer Use (universal, any-model, cross-platform)
 
 You have a `computer_use` tool that drives the user's desktop in the

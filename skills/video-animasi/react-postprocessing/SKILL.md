@@ -1,3 +1,8 @@
+---
+name: react-postprocessing
+description: "Wrapper React untuk library postprocessing: Bloom, Depth of Field, Noise, Vignette di atas scene three.js/R3F. Finishing, bukan konten. Butuh three.js + R3F."
+---
+
 # react-postprocessing
 
 ## Apa itu

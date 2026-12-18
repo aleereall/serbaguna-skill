@@ -1,3 +1,8 @@
+---
+name: openscad
+description: "Buat model 3D parametrik untuk 3D print dengan menulis script CAD di OpenSCAD. Panduan saja — laptop, bukan untuk Roblox."
+---
+
 # OpenSCAD
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh laptop (install desktop). Bukan untuk Roblox.**

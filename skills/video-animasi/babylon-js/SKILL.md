@@ -1,3 +1,8 @@
+---
+name: babylon-js
+description: "Babylon.js 3D game/rendering engine for the web (WebGL2/WebGPU, physics, audio, GUI, XR). Alternative to three.js, batteries included. Guide only on this VM (needs WebGL/GPU)."
+---
+
 # Babylon.js — Game & Rendering Engine 3D untuk Web
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh browser dengan WebGL/WebGPU (laptop) dan/atau headless Chrome untuk render frame. Jangan coba install atau render di VM ini (tanpa GPU, tanpa Chrome, RAM ~600 MB).**

@@ -1,3 +1,8 @@
+---
+name: voicestudio
+description: "Studio suara open-source yang jalan di perangkat sendiri: text-to-speech, voice cloning, voice design, dubbing video, transkripsi, dan server MCP untuk agen. Perlu GPU untuk kecepatan; lisensi model default non-komersial."
+---
+
 # VoiceStudio — Studio Suara Lokal (TTS, Clone Suara, Dubbing, Transkripsi)
 
 > Aplikasi desktop dan server, bukan library kecil. Tidak jalan di VM ini. Pasang di laptop atau PC, atau di Docker di mesin sendiri.

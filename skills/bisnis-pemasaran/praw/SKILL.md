@@ -1,3 +1,8 @@
+---
+name: praw
+description: "Baca post dan komentar Reddit lewat API resmi (OAuth) untuk riset non-komersial."
+---
+
 # PRAW — Python Reddit API Wrapper
 
 ## Apa itu

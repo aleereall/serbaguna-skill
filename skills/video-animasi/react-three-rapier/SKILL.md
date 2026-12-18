@@ -1,3 +1,8 @@
+---
+name: react-three-rapier
+description: "Wrapper React untuk physics engine Rapier (WASM): RigidBody, collider, joint. Wajib manual stepping untuk render deterministik Remotion. Butuh three.js + R3F."
+---
+
 # react-three-rapier
 
 ## Apa itu

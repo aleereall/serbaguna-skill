@@ -1,3 +1,8 @@
+---
+name: multi-platform-creator-distribution
+description: "Sistem distribusi 1 topik pilar menjadi 1 video YouTube panjang + 12-14 klip pendek lintas YT Shorts, TikTok, IG Reels, dan FB Reels lewat API resmi atau Mixpost."
+---
+
 # Multi-Platform Creator Distribution (YT, TikTok, IG & FB)
 
 Alur distribusi konten *create-once, distribute-natively* untuk mengubah **1 topik pilar** menjadi **1 video YouTube long-form + 10–14 klip pendek platform-native** yang terjadwal rapi di **YouTube Shorts, TikTok, Instagram Reels, dan Facebook Reels/Pages**.

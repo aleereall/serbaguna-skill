@@ -1,3 +1,8 @@
+---
+name: baoyu-infographic
+description: "Infographics: 21 layouts x 21 styles (信息图, 可视化)."
+---
+
 # Infographic Generator
 
 Adapted from [baoyu-infographic](https://github.com/JimLiu/baoyu-skills) for Hermes Agent's tool ecosystem.

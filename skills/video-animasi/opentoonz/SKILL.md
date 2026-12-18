@@ -1,3 +1,8 @@
+---
+name: opentoonz
+description: "Animasi 2D frame-by-frame ala anime dengan OpenToonz (Xsheet, onion skin). Panduan saja — laptop, CPU-only."
+---
+
 # OpenToonz
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh laptop (install desktop).**

@@ -1,3 +1,8 @@
+---
+name: threert
+description: "Hardware ray-traced three.js: real-time path tracer (Rust + wgpu) behind a three.js-style API. Guide only on this VM (needs GPU with ray tracing, macOS/iOS client or build from source)."
+---
+
 # ThreeRT — Path Tracing Real-Time dengan API gaya three.js
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh GPU dengan hardware ray tracing (Metal/Vulkan) dan klien macOS 14+ Apple Silicon / iOS 17+, atau build dari source (Rust + Node 24 + Bun). Jangan coba install atau render di VM ini (tanpa GPU, tanpa Chrome, RAM ~600 MB).**

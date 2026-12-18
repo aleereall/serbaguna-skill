@@ -1,3 +1,8 @@
+---
+name: papercraft
+description: "Build games, interactive scenes, web pages, animations and videos in a handcrafted pop-up papercraft style: cardstock pieces on hinges, soft world-tinted shadows, tilt-shift macro lens. Guide only on this VM (needs laptop + browser/GPU + Chrome for rendering)."
+---
+
 # papercraft — Pop-Up Papercraft Style (three.js / Canvas 2D)
 
 > **PANDUAN SAJA — tidak jalan di VM ini untuk render. Template three.js butuh browser + WebGL/GPU, dan `capture.py` butuh Playwright + Chrome + ffmpeg. VM ini tanpa GPU, tanpa Chrome, RAM ~600 MB. Jangan coba render di VM ini; pakai laptop user. Bagian 2D (Canvas/SVG/CSS) bisa dibaca/ditulis di VM, tapi tetap butuh browser untuk melihat hasilnya.**

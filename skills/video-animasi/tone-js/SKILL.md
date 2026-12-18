@@ -1,3 +1,8 @@
+---
+name: tone-js
+description: "Tone.js v15: framework Web Audio (synth, sampler, efek, Transport) untuk jingle/SFX/BGM prosedural; MIT; render offline via Tone.Offline() ke WAV lalu mux dengan FFmpeg — jangan tangkap audio realtime saat render video."
+---
+
 # Tone.js — Synth, Beat & SFX di Browser (Web Audio)
 
 ## Apa itu

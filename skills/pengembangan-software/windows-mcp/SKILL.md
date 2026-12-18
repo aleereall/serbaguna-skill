@@ -1,3 +1,8 @@
+---
+name: windows-mcp
+description: "Drive a Windows 10 or 11 desktop from an AI agent with Windows-MCP, for UI automation, app control, and QA on the user's own Windows machine."
+---
+
 # Windows MCP Desktop Automation
 
 - Use this skill only on a Windows 10 or Windows 11 machine, and only when the user asks an agent to drive that Windows desktop, open apps, click UI elements, or test a Windows app.

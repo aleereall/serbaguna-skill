@@ -1,3 +1,8 @@
+---
+name: mg-styles-15
+description: "15 film motion design 10 detik, satu gaya per film, lengkap dengan prompt penuh, source code, dan rubric review 2 ronde. MIT. Butuh Node 22+ + Chrome + ffmpeg (laptop)."
+---
+
 # mg-styles-15 — 15 Gaya Motion Design: Tonton Filmnya, Salin Prompt-nya, Baca Source-nya
 
 > **PANDUAN + KOLEKSI REFERENSI — render butuh Node 22+ + Chrome + ffmpeg + Python 3.11, jadi jalan di laptop user, bukan di VM ini (tanpa Chrome). Prompt + source-nya bisa dibaca di VM.**

@@ -1,3 +1,8 @@
+---
+name: cinetic
+description: "Agent skill that directs cinematic launch films and update videos in Remotion or HyperFrames, with copy checks, music-led sound, and strict QA gates."
+---
+
 # cinetic — Film Launch Sinematik dari Kode, Disutradarai Agen
 
 ## Apa itu

@@ -1,3 +1,8 @@
+---
+name: notion
+description: "Notion API + ntn CLI: pages, databases, markdown, Workers."
+---
+
 # Notion
 
 Talk to Notion two ways. Same integration token works for both — pick by what's available.

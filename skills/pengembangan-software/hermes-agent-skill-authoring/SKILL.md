@@ -1,3 +1,8 @@
+---
+name: hermes-agent-skill-authoring
+description: "Author in-repo SKILL.md files: frontmatter and structure."
+---
+
 # Authoring Hermes-Agent Skills (in-repo)
 
 ## Overview

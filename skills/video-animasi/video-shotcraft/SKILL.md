@@ -1,3 +1,8 @@
+---
+name: video-shotcraft
+description: "Skill promo sinematik: storyboard dari 124 kartu resep shot (150 shot), animasi Remotion, beat sync, sound design, frame QA, Motion Workbench. Apache-2.0. Butuh Node + Remotion + Chrome (laptop)."
+---
+
 # video-shotcraft — 124 Kartu Resep Shot: Storyboard, Beat Sync, Workbench
 
 > **PANDUAN SAJA — render butuh Node + Remotion + headless Chrome, jadi jalan di laptop user, bukan di VM ini (tanpa Chrome). Kartu resep shot-nya bisa dibaca di VM.**

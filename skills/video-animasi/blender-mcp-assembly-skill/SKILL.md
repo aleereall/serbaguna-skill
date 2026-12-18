@@ -1,3 +1,8 @@
+---
+name: blender-mcp-assembly-skill
+description: "Disiplin assembly geometri Blender via MCP: rencana sambungan dulu, konvensi ukuran, verifikasi bounds/overlap, audit akhir. Panduan saja — lapisan aturan di atas blender-mcp, butuh Blender di laptop."
+---
+
 # blender-mcp-assembly-skill — Aturan Assembly Geometri via MCP (Anti Model "Meledak")
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Ini lapisan aturan kerja di atas `blender-mcp` (server MCP yang sudah ada), bukan server/aplikasi sendiri; butuh Blender di laptop + server MCP yang sudah jalan. Jangan coba di VM ini.**

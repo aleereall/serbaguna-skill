@@ -1,3 +1,8 @@
+---
+name: demucs
+description: "Panduan pemisah stem audio Meta (vokal, drum, bass, other); torch, maintenance melambat, butuh mesin kuat."
+---
+
 # Demucs — Pisah Vokal, Drum, Bass & Instrumen Lain
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh mesin kuat (torch).**

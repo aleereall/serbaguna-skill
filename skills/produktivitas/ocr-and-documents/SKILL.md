@@ -1,3 +1,8 @@
+---
+name: ocr-and-documents
+description: "Extract text from PDFs/scans (pymupdf, marker-pdf)."
+---
+
 # PDF & Document Extraction
 
 For DOCX: see the `docx` skill (create/edit) or use `python-docx` for structured reads.

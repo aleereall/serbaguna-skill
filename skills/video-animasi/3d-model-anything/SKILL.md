@@ -1,3 +1,8 @@
+---
+name: 3d-model-anything
+description: "Scan a room with iPhone LiDAR and rebuild it as an editable Three.js scene with an AI agent skill; needs LiDAR iPhone and Xcode."
+---
+
 # 3D Model Anything — Scan Ruangan iPhone LiDAR Jadi Scene Three.js yang Bisa Diedit
 
 ## Apa itu

@@ -1,3 +1,8 @@
+---
+name: effectcraft
+description: "Compositor motion graphics & VFX open-source gaya After Effects (Rust): 308 efek, Graph Editor, kamera 3D, render queue, Lottie; bisa dikendalikan agen via CLI/MCP. Alpha — panduan saja, jalan di laptop Windows."
+---
+
 # EffectCraft — Compositor Motion Graphics & VFX Gaya After Effects (Rust, Open Source)
 
 > **PANDUAN SAJA — tidak jalan di VM ini.** Aplikasi desktop; render berat jalan di laptop user (Windows x64). Jangan coba install atau render di VM ini (tanpa GPU, tanpa Chrome, RAM ~600 MB).

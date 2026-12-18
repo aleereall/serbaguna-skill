@@ -1,3 +1,8 @@
+---
+name: weights-and-biases
+description: "W&B: log ML experiments, sweeps, model registry, dashboards."
+---
+
 # Weights & Biases: ML Experiment Tracking & MLOps
 
 ## When to Use This Skill

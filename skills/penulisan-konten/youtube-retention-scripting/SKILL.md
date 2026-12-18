@@ -1,3 +1,8 @@
+---
+name: youtube-retention-scripting
+description: "Blueprint riset niche RPM tinggi, packaging judul-thumbnail CTR, pattern-interrupt hook, dan skrip retensi 45-detik curiosity loop untuk YouTube & Shorts."
+---
+
 # YouTube Long-Form & Shorts Retention Scripting Blueprint
 
 Kerangka kerja riset ide, packaging (judul + thumbnail), dan penulisan skrip berorientasi retensi tinggi untuk kreator YouTube (video panjang maupun YouTube Shorts).

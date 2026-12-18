@@ -1,3 +1,8 @@
+---
+name: lottie
+description: "Render animasi After Effects/Bodymovin JSON di web (SVG/Canvas); player runtime, bukan encoder MP4 — opsional untuk Shorts."
+---
+
 # Lottie — Player Animasi Vektor (After Effects → JSON → Web)
 
 > Verdict: **rendah / opsional** — pelengkap, bukan mesin video.

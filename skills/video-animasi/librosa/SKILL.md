@@ -1,3 +1,8 @@
+---
+name: librosa
+description: "Analisis audio Python (tempo/beat/onset) untuk menghasilkan beats.json; CPU-only, hanya untuk video bermusik — dites jalan di VM ini via venv."
+---
+
 # librosa — Deteksi Beat untuk Animasi Sinkron Musik
 
 > Verdict: **sedang — adopsi selektif, hanya untuk video bermusik.**

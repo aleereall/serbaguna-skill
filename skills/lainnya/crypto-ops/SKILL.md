@@ -1,3 +1,8 @@
+---
+name: crypto-ops
+description: "Use for crypto tasks: testnet, whitelist, NFT mint, airdrop."
+---
+
 # Crypto Operations — Testnet, Whitelist, NFT Mint, Airdrop
 
 Manage crypto tasks end-to-end: wallet generation, testnet interaction, whitelist

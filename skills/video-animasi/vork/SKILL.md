@@ -1,3 +1,8 @@
+---
+name: vork
+description: "Engine 3D/VFX headless yang dijalankan agen via kode scene; butuh GPU ray-tracing atau cloud, lisensi preview bukan open source."
+---
+
 # Vork — Engine 3D, VFX dan Motion yang Dijalankan Agen
 
 ## Apa itu

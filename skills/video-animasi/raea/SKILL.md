@@ -1,3 +1,8 @@
+---
+name: raea
+description: "Render engine GPU: video/motion/3D/game sebagai React + TypeScript, lebih cepat dari realtime, + raea check otomatis. FSL-1.1-ALv2. EKSPERIMENTAL, butuh GPU (laptop)."
+---
+
 # raea — Render Anything Engine: Video/3D/Game React di GPU Sendiri
 
 > **EKSPERIMENTAL — PANDUAN SAJA. Butuh GPU (DirectX 12/Vulkan) + app/CLI-nya, jadi HANYA jalan di laptop user, TIDAK jalan di VM ini (tanpa GPU, tanpa Chrome). Repo sendiri menulis: "The app is unstable for now, especially on Linux and Windows: expect rough edges". Jangan jadikan satu-satunya jalur render.**

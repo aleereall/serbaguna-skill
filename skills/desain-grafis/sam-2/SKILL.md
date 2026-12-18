@@ -1,3 +1,8 @@
+---
+name: sam-2
+description: "Panduan segmentasi objek gambar/video Meta SAM 2; butuh GPU, tidak jalan di VM ini."
+---
+
 # SAM 2 — Segmentasi Gambar & Video (Meta)
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh GPU.**

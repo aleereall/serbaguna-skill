@@ -1,3 +1,8 @@
+---
+name: three-js
+description: "Library 3D fondasi untuk scene, kamera, dan camera move di web/Remotion. MIT. Dipakai di claude-animated-shorts."
+---
+
 # three-js
 
 ## Apa itu

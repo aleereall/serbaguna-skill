@@ -1,3 +1,8 @@
+---
+name: bug-bounty-latest
+description: "Use when hunting bugs or learning attack vectors."
+---
+
 # Bug Bounty Latest Techniques & Resources (2025-2026)
 
 ## 1. Web3 / Smart Contract — Trending Attack Vectors

@@ -1,3 +1,8 @@
+---
+name: code-first-launch-film-stack
+description: "Workflow end-to-end membuat video launch komersial berbasis kode (Remotion, HyperFrames, Motionsites-AI, Three.js, anti-slop polish gates, dan FFmpeg)."
+---
+
 # Code-First Launch Film & Commercial Motion Stack
 
 Alur produksi video promosi, launch film, dan motion graphics kelas komersial sepenuhnya lewat kode tanpa After Effects—menggabungkan *design-taste gates* agar hasil tidak terlihat seperti "AI slop".

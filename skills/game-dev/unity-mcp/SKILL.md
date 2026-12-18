@@ -1,3 +1,8 @@
+---
+name: unity-mcp
+description: "Hubungkan coding agent ke Unity lewat MCP: edit scene, script, dan proyek. Panduan saja — laptop + Unity, pin commit/tag (default beta)."
+---
+
 # Unity MCP
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh laptop + Unity + Node.js/Python (sesuai README repo).**

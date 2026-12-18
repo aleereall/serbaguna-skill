@@ -1,3 +1,8 @@
+---
+name: songsee
+description: "Audio spectrograms/features (mel, chroma, MFCC) via CLI."
+---
+
 # songsee
 
 Generate spectrograms and multi-panel audio feature visualizations from audio files.

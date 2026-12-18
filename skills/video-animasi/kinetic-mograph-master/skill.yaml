@@ -1,0 +1,5 @@
+name: kinetic-mograph-master
+title: "Kinetic Mograph Master — Remotion + Alight Motion Physics"
+description: "Master playbook & engine untuk membedah video referensi, menerapkan fisika Additive Keyframe Overlapping (Null-layer estafet ala Alight Motion), dan membangun kinetic motion graphics kelas komersial di Remotion tanpa hasil kaku ala slide PowerPoint. Gunakan saat membuat, meniru, mengaudit, atau memperbaiki kinetic typography / UI mograph / animasi kamera di Remotion, atau saat animasi terasa kaku dan butuh kamera estafet (overlapping keyframe). Untuk video lirik-sebagai-kode pakai lyric-code-video; untuk gaya katalog vertikal pakai reel-skills."
+category: "video-animasi"
+include_in_prompt: false

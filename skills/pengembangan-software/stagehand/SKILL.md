@@ -1,3 +1,8 @@
+---
+name: stagehand
+description: "Extract structured data and drive web pages with Stagehand using observe, act, and extract in TypeScript, Python, or Go."
+---
+
 # Stagehand Browser Agent SDK
 
 - Use this skill when the user asks to pull structured data from a site, drive a logged-in web app, or build a browser agent in TypeScript, Python, or Go.

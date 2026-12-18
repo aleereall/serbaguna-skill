@@ -1,3 +1,8 @@
+---
+name: friction
+description: "Aplikasi motion graphics 2D open-source (GPL-3.0): animasi vektor & raster untuk web dan video, timeline, graph editor, ekspresi, ekspor SVG animasi & video. v1.0 stabil — panduan saja, jalan di laptop Windows."
+---
+
 # Friction — Aplikasi Motion Graphics 2D (Vektor + Raster, Open Source)
 
 > **PANDUAN SAJA — tidak jalan di VM ini.** Aplikasi desktop Qt; render jalan di laptop user (Windows). Jangan coba install atau render di VM ini (tanpa GPU, tanpa Chrome, RAM ~600 MB).

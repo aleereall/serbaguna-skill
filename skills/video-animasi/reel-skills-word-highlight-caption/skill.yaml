@@ -1,0 +1,5 @@
+name: reel-skills-word-highlight-caption
+title: "Reel Skills: Word Highlight Caption — Subtitle Karaoke Sinkron Kata"
+description: "Karaoke-style captions that highlight the spoken word, built from word timestamps. Use for any vertical video with a voice-over. Includes a tested helper (kit/word-captions.js) that groups words into chunks and returns what to draw at time t."
+category: "video-animasi"
+include_in_prompt: false

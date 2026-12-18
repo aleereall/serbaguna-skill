@@ -1,3 +1,8 @@
+---
+name: krita-ai-diffusion
+description: "Panduan plugin generasi gambar AI di Krita + ComfyUI; butuh GPU >=6 GB VRAM, tidak jalan di VM ini."
+---
+
 # Krita AI Diffusion — Generasi Gambar AI di dalam Krita
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh GPU ≥6 GB VRAM.**

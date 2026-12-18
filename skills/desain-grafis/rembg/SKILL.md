@@ -1,3 +1,8 @@
+---
+name: rembg
+description: "Hapus background gambar via CLI/library Python di CPU; wajib pakai model u2netp atau isnet-general-use (aman komersial)."
+---
+
 # rembg — Hapus Background Gambar via CLI (CPU)
 
 > Status: **bisa jalan di VM ini (CPU)** — dites ringan, lihat bagian "Tes di VM".

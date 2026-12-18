@@ -1,3 +1,8 @@
+---
+name: playwright-mcp
+description: "Drive a real browser through the Playwright MCP server using accessibility snapshots, for deterministic web automation and testing."
+---
+
 # Playwright MCP Browser Automation
 
 - Use this skill when the user asks to automate a real browser from a coding agent, test a web page by clicking and typing, or check a page that needs JavaScript and login state.

@@ -1,3 +1,8 @@
+---
+name: youtube-outlier-daily-monitor
+description: "Agent harian yang memantau 20-30 channel niche lewat YouTube Data API v3, menghitung skor outlier (views vs median channel), mengumpulkan referensi thumbnail, dan mengirim ide video + variasi judul tiap pagi; alternatif self-host dari Viktor/TubeLab MCP."
+---
+
 # YouTube Outlier Daily Monitor (Niche Watchlist & Morning Ideas)
 
 Versi **otomatis harian** dari riset outlier: alih-alih mencari ide manual, agent memantau daftar channel kompetitor setiap hari, mendeteksi video yang meledak lebih awal, dan mengirim ringkasan ide + judul setiap pagi.

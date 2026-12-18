@@ -1,3 +1,8 @@
+---
+name: pixijs
+description: "PixiJS v8: render 2D GPU (sprite, Graphics, Text, filter) untuk scene berat di halaman HyperFrames/Remotion; MIT; ticker harus di-drive manual per frame agar deterministik."
+---
+
 # PixiJS — Render 2D Kencang (WebGL/WebGPU, Partikel, 60fps)
 
 ## Apa itu

@@ -1,3 +1,8 @@
+---
+name: motion-canvas
+description: "Buat animasi video dengan kode TypeScript + editor live preview; CPU-only, sinkron voice-over."
+---
+
 # Motion Canvas — Code-to-Video (TypeScript, CPU-only)
 
 > Status (diperbarui 27 Nov 2026 — Fase 1): **scaffold terpasang dan

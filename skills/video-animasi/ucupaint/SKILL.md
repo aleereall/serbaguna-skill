@@ -1,3 +1,8 @@
+---
+name: ucupaint
+description: "Add-on Blender untuk texture layers, baking, decal, UDIM, dan VDM. GPL-3.0, 2.357 stars, aktif (Nov 2026) dengan perbaikan eksplisit Blender 5.3. Panduan saja, pakai di laptop."
+---
+
 # Ucupaint — Texture Layers untuk Eevee & Cycles di Blender
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Add-on-nya sendiri tidak butuh GPU (baking CPU; preview Eevee lebih nyaman dengan GPU tapi tidak wajib).**

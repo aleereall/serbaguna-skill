@@ -1,3 +1,8 @@
+---
+name: reanimate
+description: "Claude Code skill: rekam animasi web (situs/mp4/gif/Lottie), bangun ulang di kode sendiri, buktikan samanya frame-by-frame. MIT. Butuh Bun + Playwright Chromium (laptop)."
+---
+
 # reanimate — Tiru Animasi Web Referensi Frame-by-Frame, Lalu Buktikan Samanya
 
 > **PANDUAN SAJA — butuh Bun + Playwright Chromium (~250 MB), jadi jalan di laptop user, bukan di VM ini (tanpa Chrome, RAM ~600 MB).**

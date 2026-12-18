@@ -1,3 +1,8 @@
+---
+name: blender
+description: "Blender itu sendiri: modeling, rigging, animasi karakter, simulasi, render Cycles/EEVEE, ekspor GLB. Panduan saja — butuh Blender di laptop, tidak terinstall di VM ini."
+---
+
 # Blender
 
 > **PANDUAN SAJA — tidak jalan di VM ini. Blender tidak terinstall di VM ini (`which blender` kosong), VM tanpa GPU, RAM tersedia ~600 MB. Render di laptop/PC yang punya Blender.**

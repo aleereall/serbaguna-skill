@@ -1,3 +1,8 @@
+---
+name: whisperx
+description: "Transkripsi otomatis dengan alignment per kata (model tiny/base CPU int8); verifikasi dulu alignment Bahasa Indonesia."
+---
+
 # WhisperX — Transkrip dengan Timestamp per Kata
 
 > Status: **bisa jalan di CPU (model kecil, int8)** — runtime tidak dites

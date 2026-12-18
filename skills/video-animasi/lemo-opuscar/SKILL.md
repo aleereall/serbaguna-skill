@@ -1,3 +1,8 @@
+---
+name: lemo-opuscar
+description: "Panduan produksi film pendek via Claude Opus 5.5; 1 film ~30-60 menit + token besar, docs CC BY-NC 4.0."
+---
+
 # Lemo OpusCar — Produksi Film Pendek via Claude Opus
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh Claude (Opus 5.5 direkomendasikan), 1 film ~30–60 menit + token besar.**

@@ -1,3 +1,8 @@
+---
+name: pocketbase
+description: "Panduan saja: backend single-file SQLite + auth. Repo GitHub diarsip dan pindah host yang belum diaudit — jangan clone/install sebelum audit. Pilih satu backend: Supabase ATAU PocketBase."
+---
+
 # PANDUAN SAJA — tidak jalan di VM ini, butuh audit host baru + mesin yang lebih besar
 
 > ⚠️ **JANGAN clone atau install dari host baru sebelum audit langsung.** Repo GitHub lama sudah DIARSIP dan pindah host — host baru belum diaudit, jadi jangan percaya begitu saja.

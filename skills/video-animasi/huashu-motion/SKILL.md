@@ -1,3 +1,8 @@
+---
+name: huashu-motion
+description: "Skill launch film kelas komersial: 20 bahasa gerak terukur, komposer musik (notasi ABC + sampel asli), editor tunjuk-frame, check/QA gates. MIT. Butuh Node 22+ + Chrome (laptop, teruji macOS)."
+---
+
 # huashu-motion — Launch Film + Komposer Musik, dengan Editor "Tunjuk Frame-nya"
 
 > **PANDUAN SAJA — butuh Node 22+ + Chrome + FFmpeg, jadi render jalan di laptop user, bukan di VM ini (tanpa Chrome). Repo sejauh ini hanya teruji di macOS — Windows belum teruji resmi, coba dulu di proyek kecil.**

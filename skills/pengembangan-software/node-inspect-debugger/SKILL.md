@@ -1,3 +1,8 @@
+---
+name: node-inspect-debugger
+description: "Debug Node.js via --inspect + Chrome DevTools Protocol CLI."
+---
+
 # Node.js Inspect Debugger
 
 ## Overview

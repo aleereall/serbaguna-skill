@@ -1,3 +1,8 @@
+---
+name: natron
+description: "Compositor video node-based open-source (GPL-2.0): pipeline linear float 32-bit, manajemen warna OpenColorIO/ACES, plugin OpenFX, Curve Editor, render headless. Panduan saja, jalan di laptop Windows."
+---
+
 # Natron — Compositor Video Node-Based (Gaya Nuke/Fusion, Open Source)
 
 > **PANDUAN SAJA — tidak jalan di VM ini.** Aplikasi desktop Qt + OpenGL; render jalan di laptop user (Windows 10+). Jangan coba install atau render di VM ini (tanpa GPU, tanpa Chrome, RAM ~600 MB).

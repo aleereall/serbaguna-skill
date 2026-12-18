@@ -1,3 +1,8 @@
+---
+name: motion-lib
+description: "Library animasi open-source untuk JavaScript, React, Vue (MIT): spring, gesture, layout transition. Bukan renderer video — referensi spring/easing untuk GSAP/Remotion."
+---
+
 # Motion — Library Animasi Web (dulu Framer Motion)
 
 > Status: **baru dibuat — panduan + referensi library**. Motion adalah library

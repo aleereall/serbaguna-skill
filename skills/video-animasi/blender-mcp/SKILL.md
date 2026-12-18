@@ -1,3 +1,8 @@
+---
+name: blender-mcp
+description: "Hubungkan coding agent ke Blender lewat MCP: buat/edit scene, objek, material, dan render dari agent. Panduan saja — butuh Blender 3.0+ di laptop."
+---
+
 # Blender MCP
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh Blender 3.0+ di laptop + Python 3.10+.**

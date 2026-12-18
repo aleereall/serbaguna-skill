@@ -1,0 +1,61 @@
+{
+  "id": "zine-lyric-collage",
+  "family": "paper-and-print",
+  "title": "Zine lyric collage",
+  "tagline": "Creased kraft paper, halftone photo cutouts with masking tape, 4-layer kinetic type, red wax crayon marks and giant photo-masked cutout letters.",
+  "best": "Lyric videos, emotional indie edits, poetic quotes, opinion pieces with rhythmic contrast.",
+  "avoid": "Clean corporate content, dense charts, glossy 3D product demos.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Remotion (SVG clipPath + feTurbulence crayon + audio sync)",
+    "HyperFrames (HTML + GSAP + CSS background-clip text)"
+  ],
+  "cost": "free, local",
+  "motion": "Cutouts and tilted condensed words slap onto creased paper with 10 fps analog jitter; red wax crayon marks draw on smoothly; a quiet handwritten breathing beat sets up staggered photo-masked climax letters and a double-slashed torn black strip.",
+  "rules": [
+    "Warm creased kraft paper base with fiber grain, ink speckles, vignette and fold shadow.",
+    "Corner + registration crosshairs and tilted monospace issue/timestamp header.",
+    "Restrained 3-color palette: kraft paper, photocopy black ink, and red wax crayon accent.",
+    "Giant climax block letters individually tilted and clipped with monochrome halftone photos + tape corners.",
+    "Include one minimal breathing frame before the climax reveal."
+  ],
+  "pitfalls": [
+    "Do not draw clean digital red lines; wax crayon strokes need rough multi-pass texture.",
+    "Keep halftone fills inside cutout letters dark enough to stay readable against kraft paper.",
+    "Keep bottom torn strips above the bottom 20% TikTok/Reels UI safe zone."
+  ],
+  "sources": [
+    "mixed-media analog zine kinetic lyric aesthetic"
+  ],
+  "authorTested": true,
+  "inferred": false,
+  "direction": {
+    "concept": "A six-beat analog zine lyric film structured as Side A -> late-night handwritten note -> Side B Final Cut climax and red-crayon strikethrough.",
+    "palette": [
+      { "hex": "#ddd5c7", "use": "warm kraft newsprint paper" },
+      { "hex": "#cfc5b2", "use": "paper vignette and fold crease" },
+      { "hex": "#151311", "use": "photocopy ink, headlines, torn strip" },
+      { "hex": "#c94a3e", "use": "red wax crayon marks and brush script" },
+      { "hex": "#e8dec6", "use": "translucent masking tape and paper backing" },
+      { "hex": "#28a3b8", "use": "micro cyan registration dot" }
+    ],
+    "type": "Heavy condensed Impact headlines with faded ghost echoes, italic handwritten marker/brush script on quiet beats, distressed Courier New zine headers, and giant photo-masked block cutout letters.",
+    "light": "Flat copy-stand light with soft diagonal/vertical folded-paper shadows and gentle cutout drop shadows.",
+    "material": "Uncoated kraft paper with speckles, monochrome halftone photocopy cutouts with torn edges, translucent beige masking tape, rough wax crayon strokes.",
+    "camera": "Locked copy-stand framing with subtle 1.5% beat creep and 10 fps analog print jitter.",
+    "transition": "Hard cut on the beat, with crisp contrast between dense collages and minimal breathing space.",
+    "sound": "Lo-fi / indie beat at 104 bpm with paper slaps and pencil/snap accents.",
+    "hero": 14.8,
+    "scenes": [
+      { "beat": "sideA", "shot": "ISSUE 09 // SIDE A header, tilted condensed headline, taped halftone cassette with spilled tape", "action": "Headline slaps on, red crayon underline and downward arrow draw in", "camera": "Locked, subtle 1.5% creep" },
+      { "beat": "overpass", "shot": "Bold condensed lyric overlapping faded ghost echo behind taped halftone overpass silhouette", "action": "Ghost echo trails main type, footbridge cutout lands with masking tape", "camera": "Locked" },
+      { "beat": "payphone", "shot": "P. 04 // DO NOT DIAL, key phrase circled in red crayon, red brush script, taped halftone payphone", "action": "Rough red crayon circle draws around text, red script wipes in", "camera": "Locked" },
+      { "beat": "note", "shot": "NOTE // 02:14 AM minimal folded paper canvas with handwritten marker words", "action": "Brief quiet paper pause, handwritten words connect via diagonal red crayon stroke", "camera": "Locked" },
+      { "beat": "climax", "shot": "ISSUE 09 // SIDE B // FINAL CUT, taped sub-line, giant photo-masked cutout letters, red crayon underline, lower lockup", "action": "Cutout letters slap in one-by-one with tape corners, crayon underline sweeps across", "camera": "Locked, slight push" },
+      { "beat": "ending", "shot": "Climax cutout word holds with crop marks, torn black strip at bottom", "action": "Torn black strip slaps in and gets crossed out with double red wax crayon strokes", "camera": "Locked, 0.6s hold" }
+    ]
+  }
+}

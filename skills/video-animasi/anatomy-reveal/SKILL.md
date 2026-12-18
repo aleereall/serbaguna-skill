@@ -1,3 +1,8 @@
+---
+name: anatomy-reveal
+description: "Bangun objek fisik jadi figur anatomi isometrik + film reveal MP4 (9:16/16:9, 10 detik). Panduan saja — butuh Node 20+, Chrome, ffmpeg, ImageMagick 7 di laptop."
+---
+
 # anatomy-reveal
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh Node.js 20+, Google Chrome/Chromium, ffmpeg, dan ImageMagick 7 di laptop. VM ini tanpa Chrome.**

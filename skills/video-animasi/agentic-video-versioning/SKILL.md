@@ -1,3 +1,8 @@
+---
+name: agentic-video-versioning
+description: "Pola \"GitHub untuk video\" bagi coding agent (Claude Code, Codex, Antigravity) - setiap versi video disimpan bersama prompt, file, dan komentar feedback agar agent mempelajari preferensi edit dan versi publik bisa di-fork; terintegrasi HyperFrames & Remotion."
+---
+
 # Agentic Video Versioning (v2.video)
 
 Masalah terbesar editing video dengan agent: setiap sesi mulai dari nol, feedback hilang, dan sulit membandingkan versi. Pola **video versioning** menyimpan setiap versi video bersama *prompt*, file sumber/komposisi, dan komentar feedback — sehingga agent belajar preferensi edit Anda dan versi publik bisa di-*fork* dengan satu prompt.

@@ -1,3 +1,8 @@
+---
+name: openverse
+description: "Cari dan unduh SFX/ambience/musik CC dari Openverse (Freesound/Wikimedia/Jamendo) tanpa API key, dengan SOP lisensi + CREDITS.md."
+---
+
 # Openverse API — SFX / Ambience / Musik Gratis Berlisensi Terbuka
 
 > Verdict: **tinggi — adopsi segera**, dengan SOP lisensi di bawah.

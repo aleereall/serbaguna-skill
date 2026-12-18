@@ -1,3 +1,8 @@
+---
+name: rife
+description: "RIFE (ECCV 2022): tebak frame di antara frame asli untuk 60fps/slowmo halus; MIT; PANDUAN SAJA — butuh GPU + PyTorch/CUDA dan model dari Google Drive, tidak jalan di VM ini."
+---
+
 # RIFE — Interpolasi Frame AI (Slowmo Halus, 30fps → 60fps)
 
 > **PANDUAN SAJA — tidak jalan di VM ini. RIFE butuh GPU + PyTorch/CUDA (README: 30+ FPS untuk interpolasi 2X 720p di GPU 2080Ti). VM ini tanpa GPU, RAM tersedia hanya ~452 MB, dan model pre-trained harus diunduh terpisah dari Google Drive. Jalankan di laptop/PC bergpu atau sewa GPU cloud. Jangan `pip install torch` di VM ini.**

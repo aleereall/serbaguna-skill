@@ -1,3 +1,8 @@
+---
+name: rea-video
+description: "Reverse-engineer video apa pun shot-by-shot (live/AI/3D/kode) ke format VIDEO.md + rencana remake. Apache-2.0. Analisis offline jalan di VM (ffmpeg + Python 3.10+)."
+---
+
 # rea-video — Bedah Video Referensi Shot-by-Shot, Lalu Tiru Caranya
 
 > **Jalan di VM ini untuk analisis offline** (ffmpeg + Python, tanpa model vision). Butuh kunci API model vision (Gemini/Doubao) hanya kalau mau penilaian live/AI/3D yang lebih akurat dan prompt rekayasa balik per shot. Render/remake code-based tetap lewat Remotion/HyperFrames.

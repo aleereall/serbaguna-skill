@@ -1,3 +1,8 @@
+---
+name: triposr
+description: "Ubah satu gambar menjadi model 3D dengan cepat memakai TripoSR (VAST-AI). Panduan saja — butuh GPU 6 GB lokal, atau coba HF Space dulu."
+---
+
 # TripoSR
 
 > **PANDUAN SAJA — tidak jalan di VM ini, butuh GPU 6 GB untuk jalan lokal (atau coba HF Space dulu tanpa install).**

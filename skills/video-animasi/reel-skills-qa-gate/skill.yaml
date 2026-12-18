@@ -1,0 +1,5 @@
+name: reel-skills-qa-gate
+title: "Reel Skills: QA Gate — Validasi Otomatis Format, Loudness & Frame"
+description: "Final check before a vertical video is called done. Runs an automatic probe (format, loudness, frozen picture, black frames) and a short manual checklist (safe area, clipped text, facts, first and last frame). Use after rendering, before showing or posting."
+category: "video-animasi"
+include_in_prompt: false

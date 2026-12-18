@@ -1,3 +1,8 @@
+---
+name: touchdesigner-mcp
+description: "Control TouchDesigner via twozero MCP."
+---
+
 # TouchDesigner Integration (twozero MCP)
 
 ## CRITICAL RULES

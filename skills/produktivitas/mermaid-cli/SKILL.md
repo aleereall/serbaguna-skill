@@ -1,3 +1,8 @@
+---
+name: mermaid-cli
+description: "Render diagram Mermaid (flowchart, sequence, ERD) jadi SVG/PNG/PDF via CLI."
+---
+
 # Mermaid CLI — Diagram dari Teks
 
 ## Apa itu
