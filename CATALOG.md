@@ -1,13 +1,13 @@
 # Katalog Lengkap — Serbaguna Skill
 
-Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/build-catalog.mjs`).
+Total **274 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/build-catalog.mjs`).
 
 ## Daftar Isi
 
-- [Video & Animasi](#video-animasi) (104 skill) — Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
+- [Video & Animasi](#video-animasi) (131 skill) — Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 - [Pengembangan Software](#pengembangan-software) (48 skill) — Coding workflow, arsitektur, testing, tooling, dan automasi
 - [Produktivitas](#produktivitas) (27 skill) — Riset, catatan, dokumentasi, dan alur kerja harian
-- [Desain Grafis](#desain-grafis) (19 skill) — UI/UX, aset visual, ilustrasi, dan sistem desain
+- [Desain Grafis](#desain-grafis) (20 skill) — UI/UX, aset visual, ilustrasi, dan sistem desain
 - [Bisnis & Pemasaran](#bisnis-pemasaran) (10 skill) — Strategi produk, riset pasar, dan growth
 - [Musik & Audio](#musik-audio) (7 skill) — Produksi audio, musik, dan pemrosesan suara
 - [Game Dev](#game-dev) (5 skill) — Pengembangan game, pipeline aset, dan tooling
@@ -18,7 +18,7 @@ Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 ---
 
 <a id="video-animasi"></a>
-## Video & Animasi (104)
+## Video & Animasi (131)
 
 > Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 
@@ -27,20 +27,26 @@ Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`3d-model-anything`](skills/video-animasi/3d-model-anything/) | Scan a room with iPhone LiDAR and rebuild it as an editable Three.js scene with an AI agent skill; needs LiDAR iPhone and Xcode. |
 | [`agentic-video-versioning`](skills/video-animasi/agentic-video-versioning/) | Pola "GitHub untuk video" bagi coding agent (Claude Code, Codex, Antigravity) - setiap versi video disimpan bersama prompt, file, dan komentar feedback agar agent mempelajari… |
 | [`ai-footage-cleanup-restoration`](skills/video-animasi/ai-footage-cleanup-restoration/) | Rangkaian lokal untuk membersihkan footage sebelum edit - hapus objek/watermark sendiri dengan SAM 2 + ProPainter, pisah vokal/musik dengan demucs, hapus latar dengan rembg,… |
-| [`anatomy`](skills/video-animasi/anatomy/) | Skill Claude untuk menjelaskan ide sebagai mesin fisik isometrik interaktif (SVG/WebGL/3D, MIT). PANDUAN SAJA — butuh Node 20.10+ dan Chrome untuk checks; tidak jalan di VM i… |
+| [`anatomy`](skills/video-animasi/anatomy/) | Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a p… |
+| [`anatomy-film`](skills/video-animasi/anatomy-film/) | Turn an anatomy-style isometric cutaway figure into a vertical short-form explainer video (TikTok, Instagram Reels, YouTube Shorts; 1080x1920, ~30-40 s) with one uniform AI n… |
 | [`anatomy-reveal`](skills/video-animasi/anatomy-reveal/) | Bangun objek fisik jadi figur anatomi isometrik + film reveal MP4 (9:16/16:9, 10 detik). Panduan saja — butuh Node 20+, Chrome, ffmpeg, ImageMagick 7 di laptop. |
 | [`anime-js`](skills/video-animasi/anime-js/) | Anime.js v4: animasi CSS/SVG/DOM/objek JS dengan tween, timeline, dan stagger; MIT; alternatif ringan GSAP di halaman HyperFrames, di-drive per frame via seek. |
 | [`ascii-video`](skills/video-animasi/ascii-video/) | ASCII video: convert video/audio to colored ASCII MP4/GIF. |
 | [`autoclip-shorts-factory`](skills/video-animasi/autoclip-shorts-factory/) | Pipeline cepat memotong video YouTube panjang jadi klip vertikal 9:16 otomatis (AutoClip MCP, MakeMyClip, EditorVideo MCP, dan generator Shorts) siap upload ke YT/IG/TikTok/F… |
 | [`babylon-js`](skills/video-animasi/babylon-js/) | Babylon.js 3D game/rendering engine for the web (WebGL2/WebGPU, physics, audio, GUI, XR). Alternative to three.js, batteries included. Guide only on this VM (needs WebGL/GPU). |
+| [`beat-sync-editing`](skills/video-animasi/beat-sync-editing/) | This skill should be used when the user asks to "cut to the beat", "fix the pacing", "edit this sequence", "sync cuts to music/BPM", "add a match cut / J-cut / L-cut", "build… |
 | [`blender`](skills/video-animasi/blender/) | Blender itu sendiri: modeling, rigging, animasi karakter, simulasi, render Cycles/EEVEE, ekspor GLB. Panduan saja — butuh Blender di laptop, tidak terinstall di VM ini. |
 | [`blender-mcp`](skills/video-animasi/blender-mcp/) | Hubungkan coding agent ke Blender lewat MCP: buat/edit scene, objek, material, dan render dari agent. Panduan saja — butuh Blender 3.0+ di laptop. |
 | [`blender-mcp-assembly-skill`](skills/video-animasi/blender-mcp-assembly-skill/) | Disiplin assembly geometri Blender via MCP: rencana sambungan dulu, konvensi ukuran, verifikasi bounds/overlap, audit akhir. Panduan saja — lapisan aturan di atas blender-mcp… |
 | [`blender-mcp-bridge`](skills/video-animasi/blender-mcp-bridge/) | Server MCP Blender alternatif (HTTP streamable): 106 tool modeling/sculpting/arsitektur, record & replay sesi, Blender Studio, design rules + cek/repair mesh 3D-print, ekspor… |
 | [`blender-skills`](skills/video-animasi/blender-skills/) | 28 tested Blender 5.3 agent skills: modeling, UVs, PBR, baking, rigging, animation, export (Roblox/Unity/Unreal/Godot), rendering and QA. Guide only on this VM (needs Blender… |
+| [`blockframe-roblox-story`](skills/video-animasi/blockframe-roblox-story/) | End-to-end AI-directed Roblox storytelling and 3D Blender movie pipeline based on BlockFrame Academy (11 lessons). Covers viral 3-ingredient hooks, Strange-Rule + Problem + P… |
 | [`camera-shakify`](skills/video-animasi/camera-shakify/) | Add-on Blender untuk camera shake dari data motion-capture asli. Kode GPL-3.0, data shake CC0. v0.5.1 perbaiki bug API Blender 5.0. Panduan saja, pakai di laptop. |
+| [`cartoon-audio-short`](skills/video-animasi/cartoon-audio-short/) | Make a vertical animated cartoon short. Offers 10 ideas, writes the script, then turns the user's voiceover into a finished MP4 with music and SFX at half the voice level. Us… |
+| [`cinematic-camera`](skills/video-animasi/cinematic-camera/) | Continuous-scene Remotion camera system with mandatory intake, approved-reference review, anti-neon rules, and first-pass QA. |
 | [`cinetic`](skills/video-animasi/cinetic/) | Agent skill that directs cinematic launch films and update videos in Remotion or HyperFrames, with copy checks, music-led sound, and strict QA gates. |
 | [`code-first-launch-film-stack`](skills/video-animasi/code-first-launch-film-stack/) | Workflow end-to-end membuat video launch komersial berbasis kode (Remotion, HyperFrames, Motionsites-AI, Three.js, anti-slop polish gates, dan FFmpeg). |
+| [`coded-diorama-short`](skills/video-animasi/coded-diorama-short/) | Make a ~105 s vertical (1080x1920, 30 fps) 3D-toon "build the perfect home for X" style Short with zero video/image generation - one small diorama set built from code primiti… |
 | [`color-grade-ai`](skills/video-animasi/color-grade-ai/) | Skill Claude Code: analisis frame dengan color science klasik, tulis koreksi sebagai LUT .cube untuk Resolve/Premiere/ffmpeg. MIT. Python + Ruby + ffmpeg, jalan di VM. Repo k… |
 | [`comfyui`](skills/video-animasi/comfyui/) | Generate images, video, and audio via diffusion workflows. |
 | [`create-logo-motion`](skills/video-animasi/create-logo-motion/) | Skill Codex/Claude open-source untuk animasi logo brand - eksplorasi konsep ImageGen, rekonstruksi path SVG yang bisa diedit, render frame-by-frame Python + FFmpeg (preview 1… |
@@ -49,6 +55,7 @@ Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`effectcraft`](skills/video-animasi/effectcraft/) | Compositor motion graphics & VFX open-source gaya After Effects (Rust): 308 efek, Graph Editor, kamera 3D, render queue, Lottie; bisa dikendalikan agen via CLI/MCP. Alpha — p… |
 | [`ffmpeg`](skills/video-animasi/ffmpeg/) | Resep baku delivery video (mux VO+SFX+musik, loudnorm, 1080x1920/1920x1080, libx264 yuv420p + faststart) dan QC ffprobe; terinstall 8.1.2 di VM. |
 | [`forma`](skills/video-animasi/forma/) | Forma: engine modeling 3D headless pure-Rust (GPL-3.0) untuk prototyping prop/set blocky via bahasa Forma-Pipe; eval milidetik tanpa GPU, ekspor .glb/.stl/.obj/.step + render… |
+| [`formula-film`](skills/video-animasi/formula-film/) | Make a 35-45 second vertical video (TikTok, Instagram Reels, YouTube Shorts; 1080x1920) that rips the printed label off real products and shows what is inside - every ingredi… |
 | [`friction`](skills/video-animasi/friction/) | Aplikasi motion graphics 2D open-source (GPL-3.0): animasi vektor & raster untuk web dan video, timeline, graph editor, ekspresi, ekspor SVG animasi & video. v1.0 stabil — pa… |
 | [`geometry-script`](skills/video-animasi/geometry-script/) | Tulis Geometry Nodes, shader, material, world, dan compositor Blender sebagai kode Python bertipe (@tree, @shader, @material, @compositor) yang di-generate jadi node tree. Bu… |
 | [`gsap`](skills/video-animasi/gsap/) | GSAP timeline/tween/easing core of the HyperFrames video workflow; paused timeline + seek per frame pattern. |
@@ -56,7 +63,9 @@ Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`huashu-art-motion`](skills/video-animasi/huashu-art-motion/) | Animasi seni dengan kode: 36 gaya lukis, 9 tata bahasa explainer (Kurzgesagt/Vox/whiteboard/3Blue1Brown), breakdown referensi, gerbang anti-PPT. MIT. Butuh uv + ffmpeg + Play… |
 | [`huashu-motion`](skills/video-animasi/huashu-motion/) | Skill launch film kelas komersial: 20 bahasa gerak terukur, komposer musik (notasi ABC + sampel asli), editor tunjuk-frame, check/QA gates. MIT. Butuh Node 22+ + Chrome (lapt… |
 | [`hunyuan3d`](skills/video-animasi/hunyuan3d/) | Ubah gambar menjadi aset 3D (shape + tekstur) dengan model Tencent Hunyuan3D-2. Panduan saja — butuh GPU 6 GB (shape) / 16 GB (shape+tekstur). |
-| [`hyperframes`](skills/video-animasi/hyperframes/) | HeyGen HyperFrames: HTML+GSAP compositions rendered to MP4; data-start/duration contract, paused-timeline seek pattern, Rendi 7-step workflow, VM render path without headless… |
+| [`hyperframes`](skills/video-animasi/hyperframes/) | Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clip… |
+| [`kinetic-mograph-master`](skills/video-animasi/kinetic-mograph-master/) | Master playbook & engine untuk membedah video referensi, menerapkan fisika Additive Keyframe Overlapping (Null-layer estafet ala Alight Motion), dan membangun kinetic motion… |
+| [`kinetic-typography`](skills/video-animasi/kinetic-typography/) | This skill should be used when the user asks to "animate a headline", "make a kinetic typography video", "do a split-text reveal", "stagger text by character/word/line", "mak… |
 | [`lemo-opuscar`](skills/video-animasi/lemo-opuscar/) | Panduan produksi film pendek via Claude Opus 5.5; 1 film ~30-60 menit + token besar, docs CC BY-NC 4.0. |
 | [`leomoon-lightstudio`](skills/video-animasi/leomoon-lightstudio/) | Sistem lighting studio Blender: light profile, per-lampu, light linking, export EXR HDRI. GPL-3.0, gratis penuh (Blender Market hanya donasi), dites di Blender 5.1.1. Panduan… |
 | [`librosa`](skills/video-animasi/librosa/) | Analisis audio Python (tempo/beat/onset) untuk menghasilkan beats.json; CPU-only, hanya untuk video bermusik — dites jalan di VM ini via venv. |
@@ -65,12 +74,17 @@ Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`lottie`](skills/video-animasi/lottie/) | Render animasi After Effects/Bodymovin JSON di web (SVG/Canvas); player runtime, bukan encoder MP4 — opsional untuk Shorts. |
 | [`ltx-video`](skills/video-animasi/ltx-video/) | Model AI video DiT Lightricks v0.9.x (LEGACY, diganti LTX-2/2.5): text-to-video, image-to-video, video hingga 60 detik. Panduan saja — tidak jalan di VM; model 2B distilled j… |
 | [`lygia`](skills/video-animasi/lygia/) | LYGIA shader library: granular reusable functions in GLSL, HLSL, Metal, WGSL, WESL and CUDA. Guide only on this VM (shaders need a GPU to execute). Note: Prosperity License —… |
+| [`lyric-code-video`](skills/video-animasi/lyric-code-video/) | Make vertical (9:16) TikTok/Reels/Shorts videos where song lyrics are typed live as code in a dark VS Code-style editor, filmed by a tilted 3D camera that follows the cursor,… |
 | [`malt`](skills/video-animasi/malt/) | Framework render real-time open-source untuk stylized/NPR di Blender (BlenderMalt): toon shading, rim light, light groups, line rendering, shader GLSL + pipeline Python. Pand… |
 | [`manim-video`](skills/video-animasi/manim-video/) | Manim CE animations: 3Blue1Brown math/algo videos. |
+| [`map-explainer`](skills/video-animasi/map-explainer/) | Make a vertical (9:16) animated map explainer for Reels, Shorts, TikTok or X, every frame drawn by code. A satellite world map fills the frame, the camera flies between place… |
 | [`matter-js`](skills/video-animasi/matter-js/) | Matter.js 0.20.0: simulasi fisika 2D rigid-body (gravitasi, tabrakan, constraint) untuk shot fisika di HyperFrames; MIT; CPU-only; step manual 1/60 dtk per frame agar determi… |
 | [`mg-styles-15`](skills/video-animasi/mg-styles-15/) | 15 film motion design 10 detik, satu gaya per film, lengkap dengan prompt penuh, source code, dan rubric review 2 ronde. MIT. Butuh Node 22+ + Chrome + ffmpeg (laptop). |
+| [`motion-art-direction`](skills/video-animasi/motion-art-direction/) | This skill should be used when the user asks to "direct a motion graphics video", "do creative/art direction for a video", "define a motion language", "set the tone and pacin… |
 | [`motion-canvas`](skills/video-animasi/motion-canvas/) | Buat animasi video dengan kode TypeScript + editor live preview; CPU-only, sinkron voice-over. |
 | [`motion-design-skill`](skills/video-animasi/motion-design-skill/) | Prinsip motion design universal untuk agen AI (LottieFiles, MIT, Markdown saja): timing, easing, koreografi, 12 prinsip Disney adaptasi UI. |
+| [`motion-effects`](skills/video-animasi/motion-effects/) | Build any of 16 premium motion effects from scratch in your own brand, as one 8-second looping HTML file with window.seek(seconds) so it exports frame-exact to MP4 or GIF. In… |
+| [`motion-graphics`](skills/video-animasi/motion-graphics/) | Add cached official-asset and product research preflight before reference selection and build authorization. |
 | [`motion-lib`](skills/video-animasi/motion-lib/) | Library animasi open-source untuk JavaScript, React, Vue (MIT): spring, gesture, layout transition. Bukan renderer video — referensi spring/easing untuk GSAP/Remotion. |
 | [`motionmaxxing`](skills/video-animasi/motionmaxxing/) | Agent skill yang mengubah video motion AI slop jadi film kelas motion designer, dengan aturan terukur dari 53 momen pro + gate otomatis G0-G5. Apache-2.0. Butuh Chrome + ffmp… |
 | [`moviepy`](skills/video-animasi/moviepy/) | Potong, gabung, overlay teks/gambar, dan komposit video lewat Python; terverifikasi 2.2.1 di venv video-env VM ini (render klip tes berhasil). |
@@ -93,8 +107,18 @@ Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`react-three-fiber`](skills/video-animasi/react-three-fiber/) | React renderer for three.js: build 3D scenes declaratively with JSX components, Canvas, useFrame and pointer events. Layer on top of three.js, not a replacement. Guide only o… |
 | [`react-three-rapier`](skills/video-animasi/react-three-rapier/) | Wrapper React untuk physics engine Rapier (WASM): RigidBody, collider, joint. Wajib manual stepping untuk render deterministik Remotion. Butuh three.js + R3F. |
 | [`reanimate`](skills/video-animasi/reanimate/) | Claude Code skill: rekam animasi web (situs/mp4/gif/Lottie), bangun ulang di kode sendiri, buktikan samanya frame-by-frame. MIT. Butuh Bun + Playwright Chromium (laptop). |
+| [`reel-skills-choose-style`](skills/video-animasi/reel-skills-choose-style/) | Pick a video look from the reel-skills catalogue. Use when the user wants a vertical video but has not chosen a style, asks "what style should this be", or gives a topic and… |
+| [`reel-skills-failure-log`](skills/video-animasi/reel-skills-failure-log/) | Known failures when building and rendering code-driven vertical video, each with symptom, cause and fix. Read when a render looks wrong, a preview differs from the render, or… |
+| [`reel-skills-host-corner`](skills/video-animasi/reel-skills-host-corner/) | A small mascot or host character in the corner of the frame that idles, reacts and talks, layered over any style pack. Use for listicles, tool roundups and commentary where a… |
+| [`reel-skills-house-rules`](skills/video-animasi/reel-skills-house-rules/) | Baseline rules for any vertical short video (Reels, Shorts, TikTok): format, safe area, captions, audio level, deterministic rendering, facts and assets. Read first, before a… |
+| [`reel-skills-kit`](skills/video-animasi/reel-skills-kit/) | Runtime, local Node/Chrome/FFmpeg renderer, QA validator, starter template, and direct lookup for all 67 reel-skills vertical (9:16) video animation packs. Use when rendering… |
+| [`reel-skills-qa-gate`](skills/video-animasi/reel-skills-qa-gate/) | Final check before a vertical video is called done. Runs an automatic probe (format, loudness, frozen picture, black frames) and a short manual checklist (safe area, clipped… |
+| [`reel-skills-word-highlight-caption`](skills/video-animasi/reel-skills-word-highlight-caption/) | Karaoke-style captions that highlight the spoken word, built from word timestamps. Use for any vertical video with a voice-over. Includes a tested helper (kit/word-captions.j… |
+| [`reference-to-motion`](skills/video-animasi/reference-to-motion/) | Turn references you admire into a scene-by-scene Claude Motion prompt for your own topic and brand. Takes a video for the moves (screenshots, frames or a contact sheet of a r… |
 | [`remotion`](skills/video-animasi/remotion/) | Programmatic video with React: frame-pure compositions, Studio, render. Guide only on this VM (needs Node + headless Chromium). |
+| [`remotion-best-practices`](skills/video-animasi/remotion-best-practices/) | Router for all Remotion skills |
 | [`remotion-skills`](skills/video-animasi/remotion-skills/) | Kumpulan resmi 14 skill Remotion (create, markup, studio, render, captions, maps, dst). Video sebagai kode React; render butuh Node + headless Chromium. |
+| [`reverse-any-video`](skills/video-animasi/reverse-any-video/) | Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame.… |
 | [`rife`](skills/video-animasi/rife/) | RIFE (ECCV 2022): tebak frame di antara frame asli untuk 60fps/slowmo halus; MIT; PANDUAN SAJA — butuh GPU + PyTorch/CUDA dan model dari Google Drive, tidak jalan di VM ini. |
 | [`roblox-animation`](skills/video-animasi/roblox-animation/) | Animasi Roblox praktis: Shorts blocky R6 di Blender 5.3 (rig, proporsi, wajah/ekspresi, workflow capybluh), animasi in-game di Studio (Animator, KeyframeSequence, FBX, AJU),… |
 | [`roblox-blender-animation`](skills/video-animasi/roblox-blender-animation/) | Pipeline produksi animasi karakter Roblox lewat Blender end to end: story/shotlist, modeling R15, rigging & skinning, animasi, export ke Studio (.rbxanim/FBX), publish asset… |
@@ -102,6 +126,8 @@ Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`short-video-content`](skills/video-animasi/short-video-content/) | Alur membuat konten video pendek (YouTube Shorts, TikTok, Reels) dari riset ide & audiens, hook 2 detik pertama, struktur naskah, pemilihan jalur produksi, editing & audio, s… |
 | [`spring-bones`](skills/video-animasi/spring-bones/) | Add-on Blender alpha untuk efek pegas dinamis di pose bone (posisi + rotasi, collision, axis lock). Bukti 5.x: commit 'Updated to Blender 5x' Mar 2026. Tanpa lisensi — pakai… |
 | [`stickman-video-director`](skills/video-animasi/stickman-video-director/) | Panduan workflow video animasi stickman via AI agent; butuh budget Google Flow/API + langganan agent, 16 style. |
+| [`story-studio-gratis`](skills/video-animasi/story-studio-gratis/) | Studio video cerita gratis ala aplikasi 1-klik — dari satu ide jadi naskah, storyboard, voiceover Indonesia, video animasi vertikal 9:16 (atau thumbnail 16:9), judul/deskrips… |
+| [`sulap-motion`](skills/video-animasi/sulap-motion/) | Skill pembuat video motion graphic lewat percakapan — iklan dan promo produk, opener, intro atau outro kanal, bumper, kinetic typography, demo aplikasi/SaaS, serta video expl… |
 | [`sverchok`](skills/video-animasi/sverchok/) | Add-on Blender parametric modeling 600+ node (visual programming geometri). GPL-3.0, 2.591 stars, dukungan 5.2+ (Nov 2026). Bukan tool karakter — untuk prop & set prosedural.… |
 | [`synfig-studio`](skills/video-animasi/synfig-studio/) | Animasi 2D vector dengan tweening dan bone rigging di Synfig Studio. Panduan saja — laptop, CPU-only. |
 | [`taste-skill`](skills/video-animasi/taste-skill/) | Agent skill that builds professional company websites at figma.com/x.ai level: one design system, real photos and product UI, browser checker and finish gate. Guide only on t… |
@@ -122,6 +148,7 @@ Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`vid2anim`](skills/video-animasi/vid2anim/) | Open-source video-to-3D-animation: MediaPipe/DWPose/GVHMR pose estimation retargeted to Mixamo/VRM/Rigify rigs, Blender add-on + CLI. Guide only on this VM (needs Python 3.10… |
 | [`video-agent-skills`](skills/video-animasi/video-agent-skills/) | Plugin Claude Code open-source (Melvynx/video-agent-skills) untuk Shorts & Reels - skrip/hook, edit klip pendek, caption, transisi, penataan B-roll, dan workflow yang bisa di… |
 | [`video-encoding-quality`](skills/video-animasi/video-encoding-quality/) | Kualitas akhir terukur: skor VMAF (Netflix) untuk menilai encode vs master, dan SVT-AV1 untuk encode AV1 kualitas tertinggi sebelum upload. Panduan saja, ukur & encode di lap… |
+| [`video-motion-graphics`](skills/video-animasi/video-motion-graphics/) | Use when creating After Effects compositions, Premiere Pro motion, video titles, explainer videos, or broadcast motion graphics. |
 | [`video-production-playbook`](skills/video-animasi/video-production-playbook/) | Alur kerja membuat video dengan agen AI tanpa prompt gacha: pilih jalur generatif atau kode, pecah per segmen 10 detik dengan frame terakhir, ubah satu variabel per iterasi,… |
 | [`video-shotcraft`](skills/video-animasi/video-shotcraft/) | Skill promo sinematik: storyboard dari 124 kartu resep shot (150 shot), animasi Remotion, beat sync, sound design, frame QA, Motion Workbench. Apache-2.0. Butuh Node + Remoti… |
 | [`video-use`](skills/video-animasi/video-use/) | Edit video lewat percakapan: transkrip ElevenLabs Scribe jadi EDL, render ffmpeg, self-eval tiap cut; butuh API key ElevenLabs berbayar. |
@@ -221,7 +248,7 @@ Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`xlsx`](skills/produktivitas/xlsx/) | Create, read, edit Excel .xlsx spreadsheets and CSVs. |
 
 <a id="desain-grafis"></a>
-## Desain Grafis (19)
+## Desain Grafis (20)
 
 > UI/UX, aset visual, ilustrasi, dan sistem desain
 
@@ -230,6 +257,7 @@ Total **246 skill** dalam **10 kategori** (dihasilkan otomatis oleh `scripts/bui
 | [`architecture-diagram`](skills/desain-grafis/architecture-diagram/) | Dark-themed SVG architecture/cloud/infra diagrams as HTML. |
 | [`ascii-art`](skills/desain-grafis/ascii-art/) | ASCII art: pyfiglet, cowsay, boxes, image-to-ascii. |
 | [`baoyu-infographic`](skills/desain-grafis/baoyu-infographic/) | Infographics: 21 layouts x 21 styles (信息图, 可视化). |
+| [`brand-intake`](skills/desain-grafis/brand-intake/) | The setup step every other skill in this pack reads. A short interview plus 3 to 5 reference frames becomes two files in your project, brand.md (who you are, what you sell, y… |
 | [`claude-design`](skills/desain-grafis/claude-design/) | Design one-off HTML artifacts (landing, deck, prototype). |
 | [`design-md`](skills/desain-grafis/design-md/) | Author/validate/export Google's DESIGN.md token spec files. |
 | [`excalidraw`](skills/desain-grafis/excalidraw/) | Hand-drawn Excalidraw JSON diagrams (arch, flow, seq). |

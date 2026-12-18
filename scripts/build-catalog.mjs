@@ -3,8 +3,9 @@
  * Serbaguna Skill — Catalog Generator & Validator
  *
  * Usage:
- *   node scripts/build-catalog.mjs          # Regenerate README.md, CATALOG.md, and skills/<cat>/README.md
- *   node scripts/build-catalog.mjs --check  # Validate skills & verify generated docs are up to date (CI)
+ *   node scripts/build-catalog.mjs                   # Regenerate README.md, CATALOG.md, and skills/<cat>/README.md
+ *   node scripts/build-catalog.mjs --fix-frontmatter # Add missing YAML frontmatter to SKILL.md (from skill.yaml) + regenerate
+ *   node scripts/build-catalog.mjs --check           # Validate skills, frontmatter & verify generated docs are up to date (CI)
  */
 
 import fs from "node:fs";
@@ -15,6 +16,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const SKILLS_DIR = path.join(ROOT, "skills");
 const CHECK_MODE = process.argv.includes("--check");
+const FIX_FRONTMATTER = process.argv.includes("--fix-frontmatter");
 
 const CATEGORIES = [
   {
@@ -158,12 +160,14 @@ function cleanCell(str, maxLen = 180) {
 
 function scanJunkAndSecrets(dir, errors) {
   const JUNK = new Set([".DS_Store", "Thumbs.db", "desktop.ini"]);
+  const MAX_BYTES = 50 * 1024 * 1024; // 50 MB safety cap (GitHub hard limit is 100 MB)
   const SECRET_PATTERNS = [
     /\bghp_[A-Za-z0-9]{20,}\b/,
     /\bgho_[A-Za-z0-9]{20,}\b/,
     /\bgithub_pat_[A-Za-z0-9_]{20,}\b/,
     /\bAIza[0-9A-Za-z_-]{35}\b/,
   ];
+  const PERSONAL_PATH_PATTERN = /C:\\Users\\Lenovo\b|\/Users\/Lenovo\b/i;
 
   function walk(current) {
     for (const entry of fs.readdirSync(current, { withFileTypes: true })) {
@@ -179,6 +183,10 @@ function scanJunkAndSecrets(dir, errors) {
           errors.push(`File sampah ditemukan: ${path.relative(ROOT, full)}`);
           continue;
         }
+        const stat = fs.statSync(full);
+        if (stat.size > MAX_BYTES) {
+          errors.push(`File terlalu besar (>50 MB): ${path.relative(ROOT, full)} (${(stat.size / 1024 / 1024).toFixed(1)} MB)`);
+        }
         if (/\.(md|yaml|yml|json|py|js|mjs|ts|sh|luau)$/i.test(entry.name)) {
           const content = fs.readFileSync(full, "utf8");
           for (const pat of SECRET_PATTERNS) {
@@ -189,11 +197,21 @@ function scanJunkAndSecrets(dir, errors) {
               errors.push(`Kemungkinan secret/token ditemukan di: ${path.relative(ROOT, full)}`);
             }
           }
+          if (entry.name === "SKILL.md" && PERSONAL_PATH_PATTERN.test(content)) {
+            errors.push(`Path lokal mesin pribadi ditemukan di: ${path.relative(ROOT, full)}`);
+          }
         }
       }
     }
   }
   walk(dir);
+}
+
+function parseFrontmatter(mdText) {
+  const clean = mdText.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n");
+  const match = clean.match(/^---\n([\s\S]*?)\n---/);
+  if (!match) return null;
+  return parseSimpleYaml(match[1]);
 }
 
 function main() {
@@ -250,11 +268,32 @@ function main() {
       }
 
       const yamlData = parseSimpleYaml(fs.readFileSync(yamlPath, "utf8"));
-      const mdText = fs.readFileSync(mdPath, "utf8");
+      let mdText = fs.readFileSync(mdPath, "utf8");
 
       const name = yamlData.name || slug;
       const title = yamlData.title || name;
       let description = yamlData.description || extractSkillMdFallback(mdText);
+
+      let fm = parseFrontmatter(mdText);
+      if (!fm || !fm.name || !fm.description) {
+        if (FIX_FRONTMATTER && !CHECK_MODE) {
+          const cleanBody = mdText.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n");
+          const safeDesc = JSON.stringify((description || title).replace(/\r?\n/g, " ").replace(/\s+/g, " ").trim());
+          if (!fm) {
+            mdText = `---\nname: ${slug}\ndescription: ${safeDesc}\n---\n\n${cleanBody}`;
+          } else {
+            const fmEnd = cleanBody.indexOf("\n---", 3);
+            const rest = cleanBody.slice(fmEnd + 4).replace(/^\n+/, "");
+            const fmName = fm.name || slug;
+            const fmDesc = JSON.stringify((fm.description || description || title).replace(/\r?\n/g, " ").replace(/\s+/g, " ").trim());
+            mdText = `---\nname: ${fmName}\ndescription: ${fmDesc}\n---\n\n${rest}`;
+          }
+          fs.writeFileSync(mdPath, mdText, "utf8");
+          fm = parseFrontmatter(mdText);
+        } else {
+          errors.push(`SKILL.md tidak memiliki YAML frontmatter valid (name + description): skills/${cat.slug}/${slug}/SKILL.md (jalankan: node scripts/build-catalog.mjs --fix-frontmatter)`);
+        }
+      }
 
       if (!yamlData.name) {
         warnings.push(`skills/${cat.slug}/${slug}/skill.yaml tidak memiliki field "name"`);

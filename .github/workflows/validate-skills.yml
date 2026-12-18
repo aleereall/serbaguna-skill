@@ -1,7 +1,8 @@
-name: Validate Skills & Catalog
+name: Validate Skills & Cross-Agent Installer
 
-# Memvalidasi seluruh skill di folder skills/, memeriksa file sampah/secret,
-# dan memastikan README.md, CATALOG.md, serta README tiap kategori selalu sinkron.
+# Memvalidasi seluruh skill di folder skills/ (SKILL.md + YAML frontmatter + skill.yaml),
+# memeriksa file sampah/secret/path pribadi/ukuran file, memastikan katalog sinkron,
+# dan menguji installer universal lintas-agent.
 
 on:
   push:
@@ -14,7 +15,7 @@ permissions:
 
 jobs:
   validate:
-    name: Validate Skills & Sync Catalog
+    name: Validate Skills, Catalog & Cross-Agent Installer
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -26,5 +27,11 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Validate skills and catalog sync
+      - name: Validate skills, frontmatter, secrets, and catalog sync
         run: node scripts/build-catalog.mjs --check
+
+      - name: Smoke-test universal cross-agent installer
+        run: |
+          node scripts/install-skills.mjs --list
+          node scripts/install-skills.mjs --agent all --category desain-grafis --dry-run
+          node scripts/install-skills.mjs --agent antigravity --category video-animasi --scope global --dry-run
