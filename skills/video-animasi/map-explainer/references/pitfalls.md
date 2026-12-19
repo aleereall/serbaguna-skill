@@ -2,7 +2,7 @@
 
 - **Longitude jumps.** Going from lon 170 to lon -170 makes the camera fly the long way round. Write the second one as 190.
 - **Pacific-centred shots.** Use longitudes from 120 to 290 for everything in the shot, camera and layers alike.
-- **Zooming too far.** The map is 4096 px wide. Below `span: 20` it is visibly soft. Stay wider and use a `ring` to point at small places.
+- **Zooming too far on the bundled map.** The map is 4096 px wide; below `span: 20` it is visibly soft. Do not compensate with a big `ring` around a whole country — switch to HD satellite tiles, zoom close so the region fills the frame, and outline its real boundary (Muhammad's standing rules in SKILL.md, 17 Dec 2026). Check imagery licence (Esri needs prior permission for commercial use; Sentinel-2 is the safe alternative) before the final render.
 - **Near the poles.** Past 70 degrees of latitude the map is stretched and the frame can run off the top. Keep the camera between -55 and 60 unless the story is about the Arctic.
 - **Zone sizes are in degrees.** `rx: 40` is a third of the Pacific. Check a still.
 - **Props left behind.** A label from shot 2 drifting through shot 5 looks like a bug. Give every layer an `out` unless it should stay to the end.
