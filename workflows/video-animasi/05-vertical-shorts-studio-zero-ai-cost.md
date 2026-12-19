@@ -10,8 +10,7 @@
   - [`reel-skills-choose-style`](../../skills/video-animasi/reel-skills-choose-style/SKILL.md) + [`reel-skills-kit`](../../skills/video-animasi/reel-skills-kit/SKILL.md) — 67 style packs 9:16 deterministik + [`reel-skills-house-rules`](../../skills/video-animasi/reel-skills-house-rules/SKILL.md) + [`reel-skills-word-highlight-caption`](../../skills/video-animasi/reel-skills-word-highlight-caption/SKILL.md) + [`reel-skills-host-corner`](../../skills/video-animasi/reel-skills-host-corner/SKILL.md)
   - [`anatomy-film`](../../skills/video-animasi/anatomy-film/SKILL.md) & [`anatomy`](../../skills/video-animasi/anatomy/SKILL.md) — Video bedah cara kerja benda/mesin isometrik
   - [`formula-film`](../../skills/video-animasi/formula-film/SKILL.md) — Video kupas label & komposisi bahan produk (murah vs mahal / INCI)
-  - [`cartoon-audio-short`](../../skills/video-animasi/cartoon-audio-short/SKILL.md) & [`coded-diorama-short`](../../skills/video-animasi/coded-diorama-short/SKILL.md) — Cerita kartun 3D & diorama 3D bertahap
-  - [`lyric-code-video`](../../skills/video-animasi/lyric-code-video/SKILL.md) — Video lirik/puisi diketik sebagai kode 3D VS Code
+  - [`coded-diorama-short`](../../skills/video-animasi/coded-diorama-short/SKILL.md) — Cerita kartun 3D & diorama 3D bertahap
   - [`map-explainer`](../../skills/video-animasi/map-explainer/SKILL.md) — Video explainer peta satelit animasi
 - **QA & Troubleshooting:** [`reel-skills-qa-gate`](../../skills/video-animasi/reel-skills-qa-gate/SKILL.md) & [`reel-skills-failure-log`](../../skills/video-animasi/reel-skills-failure-log/SKILL.md)
 
@@ -23,8 +22,8 @@ flowchart TD
     B -->|Explainer 90 Gaya / Promo| C[sulap-motion]
     B -->|Katalog 67 Gaya 9:16| D[reel-skills-choose-style + reel-skills-kit]
     B -->|Bedah Mesin / Produk| E[anatomy-film / formula-film]
-    B -->|Cerita 3D / Diorama| F[cartoon-audio-short / coded-diorama-short]
-    B -->|Lirik Kode / Peta| G[lyric-code-video / map-explainer]
+    B -->|Cerita 3D / Diorama| F[coded-diorama-short]
+    B -->|Peta| G[map-explainer]
     C & D & E & F & G --> H[Contact Sheet & Safe-Area Check]
     H --> I[Render 1080x1920 + Karaoke Caption]
     I --> J[reel-skills-qa-gate: Format, Loudness, Frozen/Black Frame]

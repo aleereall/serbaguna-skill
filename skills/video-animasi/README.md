@@ -2,7 +2,7 @@
 
 > Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video
 
-Total skill di kategori ini: **131**.
+Total skill di kategori ini: **128**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -24,7 +24,6 @@ Total skill di kategori ini: **131**.
 | [`blender-skills`](blender-skills/) | 28 tested Blender 5.3 agent skills: modeling, UVs, PBR, baking, rigging, animation, export (Roblox/Unity/Unreal/Godot), rendering and QA. Guide only on this VM (needs Blender… |
 | [`blockframe-roblox-story`](blockframe-roblox-story/) | End-to-end AI-directed Roblox storytelling and 3D Blender movie pipeline based on BlockFrame Academy (11 lessons). Covers viral 3-ingredient hooks, Strange-Rule + Problem + P… |
 | [`camera-shakify`](camera-shakify/) | Add-on Blender untuk camera shake dari data motion-capture asli. Kode GPL-3.0, data shake CC0. v0.5.1 perbaiki bug API Blender 5.0. Panduan saja, pakai di laptop. |
-| [`cartoon-audio-short`](cartoon-audio-short/) | Make a vertical animated cartoon short. Offers 10 ideas, writes the script, then turns the user's voiceover into a finished MP4 with music and SFX at half the voice level. Us… |
 | [`cinematic-camera`](cinematic-camera/) | Continuous-scene Remotion camera system with mandatory intake, approved-reference review, anti-neon rules, and first-pass QA. |
 | [`cinetic`](cinetic/) | Agent skill that directs cinematic launch films and update videos in Remotion or HyperFrames, with copy checks, music-led sound, and strict QA gates. |
 | [`code-first-launch-film-stack`](code-first-launch-film-stack/) | Workflow end-to-end membuat video launch komersial berbasis kode (Remotion, HyperFrames, Motionsites-AI, Three.js, anti-slop polish gates, dan FFmpeg). |
@@ -46,7 +45,6 @@ Total skill di kategori ini: **131**.
 | [`huashu-motion`](huashu-motion/) | Skill launch film kelas komersial: 20 bahasa gerak terukur, komposer musik (notasi ABC + sampel asli), editor tunjuk-frame, check/QA gates. MIT. Butuh Node 22+ + Chrome (lapt… |
 | [`hunyuan3d`](hunyuan3d/) | Ubah gambar menjadi aset 3D (shape + tekstur) dengan model Tencent Hunyuan3D-2. Panduan saja — butuh GPU 6 GB (shape) / 16 GB (shape+tekstur). |
 | [`hyperframes`](hyperframes/) | Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clip… |
-| [`kinetic-mograph-master`](kinetic-mograph-master/) | Master playbook & engine untuk membedah video referensi, menerapkan fisika Additive Keyframe Overlapping (Null-layer estafet ala Alight Motion), dan membangun kinetic motion… |
 | [`kinetic-typography`](kinetic-typography/) | This skill should be used when the user asks to "animate a headline", "make a kinetic typography video", "do a split-text reveal", "stagger text by character/word/line", "mak… |
 | [`lemo-opuscar`](lemo-opuscar/) | Panduan produksi film pendek via Claude Opus 5.5; 1 film ~30-60 menit + token besar, docs CC BY-NC 4.0. |
 | [`leomoon-lightstudio`](leomoon-lightstudio/) | Sistem lighting studio Blender: light profile, per-lampu, light linking, export EXR HDRI. GPL-3.0, gratis penuh (Blender Market hanya donasi), dites di Blender 5.1.1. Panduan… |
@@ -56,7 +54,6 @@ Total skill di kategori ini: **131**.
 | [`lottie`](lottie/) | Render animasi After Effects/Bodymovin JSON di web (SVG/Canvas); player runtime, bukan encoder MP4 — opsional untuk Shorts. |
 | [`ltx-video`](ltx-video/) | Model AI video DiT Lightricks v0.9.x (LEGACY, diganti LTX-2/2.5): text-to-video, image-to-video, video hingga 60 detik. Panduan saja — tidak jalan di VM; model 2B distilled j… |
 | [`lygia`](lygia/) | LYGIA shader library: granular reusable functions in GLSL, HLSL, Metal, WGSL, WESL and CUDA. Guide only on this VM (shaders need a GPU to execute). Note: Prosperity License —… |
-| [`lyric-code-video`](lyric-code-video/) | Make vertical (9:16) TikTok/Reels/Shorts videos where song lyrics are typed live as code in a dark VS Code-style editor, filmed by a tilted 3D camera that follows the cursor,… |
 | [`malt`](malt/) | Framework render real-time open-source untuk stylized/NPR di Blender (BlenderMalt): toon shading, rim light, light groups, line rendering, shader GLSL + pipeline Python. Pand… |
 | [`manim-video`](manim-video/) | Manim CE animations: 3Blue1Brown math/algo videos. |
 | [`map-explainer`](map-explainer/) | Make a vertical (9:16) animated map explainer for Reels, Shorts, TikTok or X, every frame drawn by code. A satellite world map fills the frame, the camera flies between place… |

@@ -6,7 +6,7 @@
 ## Skill yang Dirangkai
 1. [`brand-intake`](../../skills/desain-grafis/brand-intake/SKILL.md) — Mengunci sistem brand & gerak (`brand.md` + `MOTION.md`)
 2. [`reference-to-motion`](../../skills/video-animasi/reference-to-motion/SKILL.md) atau [`reverse-any-video`](../../skills/video-animasi/reverse-any-video/SKILL.md) — Membedah referensi gerak frame-by-frame
-3. [`motion-art-direction`](../../skills/video-animasi/motion-art-direction/SKILL.md) & [`kinetic-mograph-master`](../../skills/video-animasi/kinetic-mograph-master/SKILL.md) — Menetapkan bahasa gerak, kurva speed-ramp, dan fisika *overlapping keyframe*
+3. [`motion-art-direction`](../../skills/video-animasi/motion-art-direction/SKILL.md) — Menetapkan bahasa gerak, kurva speed-ramp, dan fisika *overlapping keyframe*
 4. [`motion-graphics`](../../skills/video-animasi/motion-graphics/SKILL.md), [`cinematic-camera`](../../skills/video-animasi/cinematic-camera/SKILL.md), [`kinetic-typography`](../../skills/video-animasi/kinetic-typography/SKILL.md), [`motion-effects`](../../skills/video-animasi/motion-effects/SKILL.md), dan [`remotion-best-practices`](../../skills/video-animasi/remotion-best-practices/SKILL.md)
 5. [`beat-sync-editing`](../../skills/video-animasi/beat-sync-editing/SKILL.md) & [`ffmpeg`](../../skills/video-animasi/ffmpeg/SKILL.md) — Sinkronisasi cut ke BPM dan mastering audio/MP4
 
@@ -29,7 +29,7 @@ flowchart LR
 2. **Bedah Referensi & Art Direction (`reference-to-motion` + `motion-art-direction`)**
    - Jika ada video acuan, ekstrak contact sheet dan pecah timing tiap scene.
    - Kunci satu sel *Tone/Energy*, maksimal 2 kurva easing, 1 keluarga transisi (tanpa black flash), dan hierarki 3 tingkat (*Hero / Support / Texture*).
-3. **Implementasi Scene 60 FPS (`motion-graphics` + `cinematic-camera` + `kinetic-typography` + `kinetic-mograph-master`)**
+3. **Implementasi Scene 60 FPS (`motion-graphics` + `cinematic-camera` + `kinetic-typography`)**
    - Bangun dunia kamera kontinu (*shared-world camera* atau *overlapping whip-slide*) agar gerak terasa organik dan tidak kaku seperti slide presentasi.
    - Gunakan `motion-effects` untuk modul antarmuka/grafik 8 detik looping (`window.seek(t)`) dan `remotion-best-practices` untuk kepastian deterministik.
 4. **Beat-Sync & Mastering Audio (`beat-sync-editing` + `ffmpeg`)**

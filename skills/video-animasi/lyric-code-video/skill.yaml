@@ -1,5 +1,0 @@
-name: lyric-code-video
-title: "Lyric Code Video — Video Lirik Diketik Sebagai Kode 9:16"
-description: "Make vertical (9:16) TikTok/Reels/Shorts videos where song lyrics are typed live as code in a dark VS Code-style editor, filmed by a tilted 3D camera that follows the cursor, with autocomplete popups, red squiggles, inline error text, a glossy reflection and a final terminal \"cargo run\" reveal. Use this skill whenever the user wants a lyric video, quote video, poem, confession or story shown as code being typed - e.g. \"bikin video lirik kayak coding\", \"lirik diketik di VS Code\", \"typing lyrics as code\", \"code poetry video\", \"video coding galau\", \"ubah lagu jadi kode Rust\", or shares reference clips of text typed in a code editor - even if they never say \"skill\" or name the exact format."
-category: "video-animasi"
-include_in_prompt: false

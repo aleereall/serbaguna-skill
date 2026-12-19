@@ -1,7 +1,7 @@
 # Serbaguna Skill
 
 <!-- BADGES:START -->
-![Total Skills](https://img.shields.io/badge/skills-274-blue?style=flat-square)
+![Total Skills](https://img.shields.io/badge/skills-271-blue?style=flat-square)
 ![Kategori](https://img.shields.io/badge/kategori-10-informational?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 <!-- BADGES:END -->
@@ -42,7 +42,7 @@ serbaguna-skill/
 <!-- CATALOG:START -->
 | Kategori | Jumlah | Cakupan |
 |---|---:|---|
-| [Video & Animasi](skills/video-animasi/) | 131 | Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video |
+| [Video & Animasi](skills/video-animasi/) | 128 | Blender, 3D/WebGL, Roblox animation, motion design, Remotion, FFmpeg, AI video |
 | [Pengembangan Software](skills/pengembangan-software/) | 48 | Coding workflow, arsitektur, testing, tooling, dan automasi |
 | [Produktivitas](skills/produktivitas/) | 27 | Riset, catatan, dokumentasi, dan alur kerja harian |
 | [Desain Grafis](skills/desain-grafis/) | 20 | UI/UX, aset visual, ilustrasi, dan sistem desain |
@@ -52,7 +52,7 @@ serbaguna-skill/
 | [Keamanan](skills/keamanan/) | 12 | Audit keamanan, hardening, dan praktik aman |
 | [Penulisan & Konten](skills/penulisan-konten/) | 9 | Copywriting, skrip, dan alur konten |
 | [Lainnya](skills/lainnya/) | 5 | Utilitas dan eksperimen lintas kategori |
-| **Total** | **274** | [Lihat katalog lengkap semua skill →](CATALOG.md) |
+| **Total** | **271** | [Lihat katalog lengkap semua skill →](CATALOG.md) |
 <!-- CATALOG:END -->
 
 ## Cara Pasang (Siap Pakai di Semua Agent)
