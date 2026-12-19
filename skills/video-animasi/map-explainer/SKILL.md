@@ -30,7 +30,7 @@ window.FILM = {
 };
 ```
 
-**Camera.** Keyframes. `span` is how many degrees of longitude fit across the frame: 100 shows an ocean, 50 a continent, 30 a country. Do not go below 20, the map gets soft. `rot` tilts the map a few degrees (-4 to 4) so it never looks like an atlas page. `hold: 1.5` makes the move into that keyframe take 1.5 s and start late, which gives a fast "whip" to a new place; without it the camera glides for the whole gap. The engine adds a slow drift on top, so the camera never stops. To centre on the Pacific use longitudes past 180 (for example 200), and keep longitudes continuous between neighbouring keyframes.
+**Camera.** Keyframes. `span` is how many degrees of longitude fit across the frame: 100 shows an ocean, 50 a continent, 30 a country. Below 20 the bundled map gets soft — for a close shot of one region, switch to HD satellite tiles instead of staying wide (see Muhammad's standing rules). `rot` tilts the map a few degrees (-4 to 4) so it never looks like an atlas page. `hold: 1.5` makes the move into that keyframe take 1.5 s and start late, which gives a fast "whip" to a new place; without it the camera glides for the whole gap. The engine adds a slow drift on top, so the camera never stops. To centre on the Pacific use longitudes past 180 (for example 200), and keep longitudes continuous between neighbouring keyframes.
 
 **Layers.** Every layer has `in` and optional `out` (seconds) and fades by itself.
 
@@ -40,7 +40,7 @@ window.FILM = {
 | `country` | a country fills with colour and glows | `name` (string or array, exact names in `references/countries.txt`), `color`, `alpha` |
 | `wind` | streaks that travel along a bent path | `from:[lon,lat] dest:[lon,lat] bend spread count width color speed` |
 | `arrow` | thick arrow that draws itself | `from dest bend color width dur` |
-| `ring` | hand-drawn circle around a place | `lon lat r` (degrees) |
+| `ring` | hand-drawn circle around a place — wide shots only; for one region, outline its real boundary instead (see standing rules) | `lon lat r` (degrees) |
 | `pulse` | expanding rings: something happened here | `lon lat r color` |
 | `icon` | an emoji used as a prop on the map | `emoji`, `lon lat` (or screen `x y` in 0..1), `size`, `spin`, `to:{...}` to move it |
 | `label` | small place name pinned to the map | `text lon lat size dx dy` |
@@ -73,6 +73,17 @@ window.FILM = {
 5. The full render finished and the duration is what you planned.
 
 See `references/recipes.md` for ready-made shots and `references/pitfalls.md` for the mistakes that are easy to make.
+
+## Muhammad's standing rules (confirmed 17 Dec 2026, Nusakambangan)
+
+These override the generic defaults above where they conflict.
+
+- **Frames before render, always.** Send narration for approval, then frames one by one / as a contact sheet, and render only after he confirms **all** frames. If he adds a visual change while confirming (zoom, line, camera, grade), make revised frames and get them confirmed before the final render — do not render the new direction sight-unseen.
+- **HD map, close zoom.** The bundled Blue Marble is only for wide establishing shots. When the story is about one island/city/region, switch to HD satellite tiles so the land itself is sharp and fills the frame; "zoom in kurang deket" means get closer still, not a wider ring. Check tile sharpness on the stills at final resolution.
+- **Line = outline of the region discussed, nothing bigger.** Trace the actual boundary/coastline of that region (e.g. OpenStreetMap coastline/admin data) so the line hugs its real shape. Never a big ring/circle around a whole country to point at a small place inside it. Colour the outline per shot theme.
+- **3D camera + cinematic.** Play zoom in/out between shots, add perspective tilt (about 30-40 degrees, drone-like), pan/orbit along the region, push-in while tilt rises, parallax labels/icons. Cinematic grade per shot: thin letterbox, vignette, film grain, horizon haze, darker grade for dark-history shots. If it is a 2.5D tilt of a flat map (no real terrain/elevation), say so plainly.
+- **Licence gate before the final render.** Check the imagery source's terms for the intended use and state the result before rendering, not after. Esri World Imagery: use beyond personal/internal, including commercial monetisation, needs Esri's prior permission — attribution alone is not enough. Sentinel-2 (Copernicus) is the monetisation-safe alternative: free including commercial use with attribution, but 10 m resolution, so very close zooms soften. Let him choose with that trade-off stated; never present an Esri version as monetisation-safe. Same check for the voiceover's commercial status.
+- **Deliver master + light upload version.** Film grain inflates bitrate (the Nusakambangan master was 48 MB for 39.5 s); also export a compressed ~11 MB version at the same resolution/fps for Shorts/Reels upload, and verify outline, titles, captions and source line stay readable in it.
 
 ## Credits to keep
 
